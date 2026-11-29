@@ -1,65 +1,72 @@
 # Multi-Language Learning OS
 
-A lightweight, offline-first study system you can actually run day to day. Combines realistic scheduling, spaced repetition (SRS), comprehensible input/output, and optional memory-palace techniques for discrete memory tasks.
+Lightweight study system: **one primary language** (learning, 70–80% of effort) + **maintenance mode** for everything else (e.g. maintain French while learning Mandarin). Two interfaces share the **same data store at `/data/`**: a Node.js web app and a Python CLI (`tux.py`).
 
-## What this is
+## Structure
 
-A single-file web app (`index.html`) with no build step, no install, no account, and no paid services. Open it in any browser and it works entirely offline. All data lives in your browser's `localStorage` — export JSON anytime to back it up.
-
-It enforces the hard truths from the spec:
-- **1 primary language** gets 70–80% of effort; others stay in **maintenance mode** (10–15 min/day).
-- Memory palaces are only for arbitrary discrete items (vocab, gender/articles, irregular forms, scripts, phonetics) — never a substitute for input, retrieval, speaking, or listening.
-- Explicit rules for keeping / reducing / pausing / dropping a language.
+| Path | Purpose |
+|------|---------|
+| `src/server.js` | Node.js/Express web server (REST API + static UI) |
+| `src/public/` | Web UI: `index.html`, `style.css`, `app.js` |
+| `tux.py` | Python CLI / optional local API server (shares `/data/store.json`) |
+| `data/` | Shared persistent store (`store.json`) — created on first run, gitignored |
+| `templates/` | Copy-paste spec deliverables (4-week plan, dashboard, SRS schema, palace protocol, weekly review, maintenance rules, first 7 days) |
+| `docs/` | GitHub Pages landing page |
+| `install.sh` | One-time setup (Node check + `npm install`) |
+| `run.sh` | Start the web server (`http://localhost:3000`) |
 
 ## Quick start (under 60 minutes)
 
-1. Open `index.html` in your browser.
-2. **Languages** → add your languages. Mark exactly one as `primary`; the rest `maintenance`.
-3. **Settings** → set your daily minutes and confirm the primary language.
-4. **SRS Cards** → add your first cards (recognition, production, sentence, grammar, pronunciation).
-5. **Memory Palace** → add discrete items only (optional).
-6. **Dashboard** → pick a language, log today's session (SRS / input / output / palace), watch the due-card count.
-7. **7-Day Plan** → follow the concrete day-by-day tasks.
-8. **Weekly Review** → run the scorecard each Sunday; decide keep / reduce / pause / drop.
+```bash
+# 1. Install (requires Node.js >= 18)
+./install.sh
 
-## Files
+# 2. Run the web app
+./run.sh
+# open http://localhost:3000
+```
 
-| File | Purpose |
-|------|---------|
-| `index.html` | The study app (single file, offline, localStorage) |
-| `README.md` | This file |
-| `templates/4-week-starter-plan.md` | Copy-paste 4-week plan |
-| `templates/daily-dashboard-template.md` | Daily log template |
-| `templates/srs-card-schema.md` | SRS card fields & rules |
-| `templates/memory-palace-protocol.md` | Palace build/review/stop rules |
-| `templates/weekly-review-template.md` | Weekly scorecard + decisions |
-| `templates/maintenance-mode-rules.md` | MED rules + interference |
-| `templates/first-7-days.md` | Concrete day-by-day setup |
+Or use the Python CLI (same `/data/store.json`):
+
+```bash
+python tux.py add-language Mandarin --mode primary --minutes 45
+python tux.py add-language French --mode maintenance --minutes 15
+python tux.py log --lang <id> --type srs --minutes 20 --energy 4
+python tux.py dashboard
+python tux.py weekly
+python tux.py export   # backup store.json
+```
+
+## Example: learn Mandarin, maintain French
+
+- **Mandarin (primary):** 30–40 min/day — SRS + graded-reader input + speaking/writing output
+- **French (maintenance):** 10–15 min/day — due SRS cards only + one input task
+- **Memory palace:** Mandarin tones/characters only (discrete items)
+- **Weekly review:** keep / reduce / pause / drop per language
 
 ## Data & backup
 
-- Data is stored in-browser (`localStorage`). It persists until you clear it.
-- Use **Settings → Export data (JSON)** to download a backup. Re-import with **Import data (JSON)**.
-- To move to another device/browser, export → import.
+All data lives in `/data/store.json` — the one shared spot for both the Node.js web app and the Python CLI. The `data/` directory is created on first run and is gitignored so your personal study data is never committed.
+
+Export from the web UI Settings or via `python tux.py export`. Re-import to move between devices.
 
 ## Git
 
-This is a git repo. To back it up to GitHub:
-
 ```bash
 git add .
-git commit -m "Initial release: Multi-Language Learning OS"
+git commit -m "Multi-Language Learning OS: Node.js web app + Python CLI, shared /data/ store"
 git remote add origin git@github.com:YOU/multi-language-learning-os.git
 git push -u origin master
 ```
 
-> Note: SSH/HTTPS push is blocked on this machine per your environment notes. Create the GitHub repo and push from a machine with auth, or use a PAT over HTTPS.
+> SSH/HTTPS push is blocked on this machine per your environment notes. Create the GitHub repo and push from a machine with auth (PAT over HTTPS or SSH key).
 
-## Acceptance criteria (from spec)
+## Acceptance criteria
 
-- [ ] Set up in under 60 minutes — single HTML file, open and go.
-- [ ] Every day has a clear default task — dashboard time blocks + 7-day plan.
-- [ ] Distinguishes primary vs maintenance languages — mode chip on every language.
-- [ ] Memory palaces only where appropriate — discrete items only, with stop rules.
-- [ ] Includes input, output, and retrieval — log types cover SRS/input/output/palace.
-- [ ] Explicit rules for dropping or pausing a language — weekly review scorecard.
+- [ ] Set up in under 60 minutes — `./install.sh` then `./run.sh`
+- [ ] Every day has a clear default task — dashboard time blocks + 7-day plan
+- [ ] Distinguishes primary vs maintenance languages — mode chip on every language
+- [ ] Memory palaces only where appropriate — discrete items only, with stop rules
+- [ ] Includes input, output, and retrieval — log types cover SRS/input/output/palace
+- [ ] Explicit rules for dropping or pausing a language — weekly review scorecard
+- [ ] One shared data store — Node.js web app and Python CLI both use `/data/store.json`

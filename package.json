@@ -1,0 +1,17 @@
+{
+  "name": "multi-language-learning-os",
+  "version": "1.0.0",
+  "description": "Lightweight Multi-Language Learning Operating System — primary language learning + maintenance mode for others. Node.js/Express web app with persistent storage.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

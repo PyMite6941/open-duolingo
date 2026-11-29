@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Multi-Language Learning OS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#f3f4f6;color:#111827;line-height:1.6;padding:24px;max-width:800px;margin:0 auto}
+  header{background:#111827;color:#fff;padding:24px;border-radius:8px;margin-bottom:24px}
+  header h1{font-size:1.5rem;margin-bottom:4px}
+  header p{color:#9ca3af;font-size:0.95rem}
+  .card{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:16px;margin-bottom:16px}
+  h2{font-size:1.1rem;margin-top:0}
+  code{background:#f3f4f6;padding:2px 6px;border-radius:4px;font-size:0.9em}
+  pre{background:#f3f4f6;padding:12px;border-radius:6px;overflow:auto}
+  a{color:#2563eb}
+  .btn{display:inline-block;background:#111827;color:#fff;padding:8px 14px;border-radius:6px;text-decoration:none;margin-right:8px}
+  .btn.secondary{background:#f3f4f6;color:#111827;border:1px solid #d1d5db}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0}
+  .badge{font-size:0.75rem;padding:2px 8px;border-radius:10px;background:#dbeafe;color:#1e40af}
+</style>
+</head>
+<body>
+<header>
+  <h1>Multi-Language Learning OS</h1>
+  <p>Primary language learning + maintenance mode for everything else. One shared data store, two interfaces: Node.js web app and Python CLI.</p>
+</header>
+
+<div class="card">
+  <h2>What it is</h2>
+  <p>A lightweight, offline-capable study system combining realistic scheduling, spaced repetition (SRS), comprehensible input/output, and optional memory-palace techniques for discrete memory tasks.</p>
+  <p>It enforces the hard truths: <b>one primary language</b> gets 70–80% of effort; all others (e.g. maintain French while learning Mandarin) stay in <b>maintenance mode</b> (10–15 min/day). Memory palaces are only for arbitrary discrete items — never a substitute for input, output, or retrieval.</p>
+</div>
+
+<div class="card">
+  <h2>Two interfaces, one data store</h2>
+  <p>Both read and write the same <code>/data/store.json</code>, so you can switch between the web UI and the Python CLI freely.</p>
+  <div class="grid">
+    <div>
+      <span class="badge">Node.js</span>
+      <h3>Web app (Express)</h3>
+      <p>Full dashboard, SRS cards, memory palace, study log, weekly review, 7-day plan.</p>
+      <pre>./install.sh
+./run.sh
+# open http://localhost:3000</pre>
+    </div>
+    <div>
+      <span class="badge">Python</span>
+      <h3>CLI (tux.py)</h3>
+      <p>Add languages, log sessions, export/import, weekly review, or run a local API server.</p>
+      <pre>python tux.py add-language Mandarin --mode primary --minutes 45
+python tux.py add-language French --mode maintenance --minutes 15
+python tux.py log --lang &lt;id&gt; --type srs --minutes 20
+python tux.py dashboard
+python tux.py weekly</pre>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Example: learn Mandarin, maintain French</h2>
+  <ul>
+    <li><b>Mandarin (primary):</b> 30–40 min/day — SRS + graded-reader input + speaking/writing output</li>
+    <li><b>French (maintenance):</b> 10–15 min/day — due SRS cards only + one input task</li>
+    <li><b>Memory palace:</b> Mandarin tones/characters only (discrete items)</li>
+    <li><b>Weekly review:</b> decide keep / reduce / pause / drop per language</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>Quick start</h2>
+  <pre># 1. Install (Node.js >= 18 required)
+./install.sh
+
+# 2. Run the web app
+./run.sh
+# open http://localhost:3000
+
+# 3. Or use the Python CLI
+python tux.py add-language Mandarin --mode primary --minutes 45
+python tux.py add-language French --mode maintenance --minutes 15
+python tux.py dashboard</pre>
+</div>
+
+<div class="card">
+  <h2>Data &amp; backup</h2>
+  <p>All data lives in <code>/data/store.json</code> (created on first run). Export anytime from the web UI Settings or via <code>python tux.py export</code>. Re-import to move between devices.</p>
+</div>
+
+<div class="card">
+  <h2>GitHub Pages</h2>
+  <p>This <code>docs/</code> folder is published via GitHub Pages. The live app runs locally (Node.js or Python) — it is not hosted here because data must stay on your machine.</p>
+</div>
+
+</body>
+</html>
