@@ -3,7 +3,7 @@
 # Usage: ./run.sh
 set -euo pipefail
 
-echo "==> Multi-Language Learning OS — starting server"
+echo "==> Multi-Language Learning OS — starting launcher"
 
 if [ ! -d node_modules ]; then
   echo "   node_modules missing. Run ./install.sh first."
@@ -13,8 +13,8 @@ fi
 PORT="${PORT:-3000}"
 export PORT
 
-echo "   Server: http://localhost:${PORT}"
+echo "   Launcher: http://localhost:${PORT}"
 echo "   Press Ctrl+C to stop."
 echo ""
 
-npm start
+python src/run.py
