@@ -15,8 +15,7 @@ Usage examples:
   python src/tux.py log --lang <id> --type srs --minutes 20 --energy 4
   python src/tux.py dashboard
   python src/tux.py weekly
-  python src/tux.py add-palace --palace "Childhood Home" --locus Kitchen --item "mā (mother)" --encoding "mother cooking in kitchen"
-  python src/tux.py list-palace
+  python src/tux.py fluency-test <id> 85
   python src/tux.py export --out backup.json
   python src/tux.py import backup.json
 """
@@ -35,16 +34,16 @@ STORE_FILE = os.path.join(DATA_DIR, 'store.json')
 def ensure_store():
     os.makedirs(DATA_DIR, exist_ok=True)
     if not os.path.exists(STORE_FILE):
+        seed = {
+            "languages": [],
+            "cards": [],
+            "log": [],
+            "settings": {"primary": "", "minutesPerDay": 60, "srsIntervalBase": 1},
+            "friends": [],
+            "callPartners": []
+        }
         with open(STORE_FILE, 'w', encoding='utf-8') as f:
-            json.dump({
-                "languages": [],
-                "cards": [],
-                "palace": [],
-                "log": [],
-                "settings": {"primary": "", "minutesPerDay": 60, "srsIntervalBase": 1}
-            }, f, indent=2)
-
-
+            json.dump(seed, f, indent=2)
 def load():
     ensure_store()
     with open(STORE_FILE, 'r', encoding='utf-8') as f:
@@ -134,10 +133,35 @@ def cmd_delete_language(args):
     store["languages"] = [l for l in store["languages"] if not (l["id"] == args.id or l["id"].startswith(args.id))]
     remaining_ids = [l["id"] for l in store["languages"]]
     store["cards"] = [c for c in store["cards"] if c["langId"] in remaining_ids]
-    store["palace"] = [p for p in store["palace"] if p["langId"] in remaining_ids]
     store["log"] = [e for e in store["log"] if e["langId"] in remaining_ids]
     save(store)
-    print(f"Deleted language {args.id} and its cards, palace items, and log entries.")
+    print(f"Deleted language {args.id} and its cards and log entries.")
+
+
+def cmd_fluency_test(args):
+    store = load()
+    lang_id, lang_name = resolve_lang(store, args.id)
+    if not lang_id:
+        print(f"Error: language not found: {args.id}")
+        sys.exit(1)
+    score = args.score
+    if score < 0 or score > 100:
+        print("Error: score must be 0-100")
+        sys.exit(1)
+    for l in store["languages"]:
+        if l["id"] == lang_id:
+            l["fluency"] = score
+            if score >= 80 and not l.get("goalReached", False):
+                l["goalReached"] = True
+                l["mode"] = "maintenance"
+                l["minutesPerDay"] = 15
+            save(store)
+            print(f"Fluency test for {lang_name}: {score}/100")
+            if l["goalReached"]:
+                print(f"  GOAL REACHED! {lang_name} moved to maintenance mode (15 min/day).")
+            else:
+                print(f"  Not yet at goal threshold (80). Keep studying as primary.")
+            return
 
 
 def cmd_add_card(args):
@@ -156,7 +180,6 @@ def cmd_add_card(args):
         "audio": args.audio or "",
         "source": args.source or "",
         "tags": args.tags or "",
-        "palaceHook": args.palace or "",
         "nextReview": today_str(),
         "interval": 1,
         "ease": 2.5
@@ -202,46 +225,16 @@ def cmd_due_cards(args):
         print(f"  [{short_id(c['id'])}] {lang_name} ({c['type']}): {c['front']} -> {c['back']}")
 
 
-def cmd_add_palace(args):
-    store = load()
-    entry = {
-        "id": uid(),
-        "palace": args.palace,
-        "locus": args.locus or "",
-        "langId": args.lang or "",
-        "item": args.item,
-        "encoding": args.encoding or "",
-        "nextReview": args.next_review or today_str()
-    }
-    store["palace"].append(entry)
-    save(store)
-    print(f"Added palace item [{short_id(entry['id'])}]: {args.item} @ {args.palace}/{args.locus or '?'}")
-
-
-def cmd_list_palace(args):
-    store = load()
-    palace = store["palace"]
-    if args.due:
-        now = today_str()
-        palace = [p for p in palace if not p.get("nextReview") or p["nextReview"] <= now]
-    if not palace:
-        print("No palace items.")
-        return
-    print(f"{'ID':<10} {'Palace':<16} {'Locus':<12} {'Item':<20} {'Next Review'}")
-    print("-" * 75)
-    for p in palace:
-        print(f"{short_id(p['id']):<10} {p['palace']:<16} {p.get('locus',''):<12} {p['item']:<20} {p.get('nextReview') or 'due'}")
-
-
 def cmd_log(args):
     store = load()
     lang_id, lang_name = resolve_lang(store, args.lang)
     if not lang_id:
         print(f"Error: language not found: {args.lang}")
         sys.exit(1)
+    entry_date = args.date or today_str()
     entry = {
         "id": uid(),
-        "date": args.date or today_str(),
+        "date": entry_date,
         "langId": lang_id,
         "type": args.type,
         "minutes": args.minutes,
@@ -249,8 +242,37 @@ def cmd_log(args):
         "notes": args.notes or ""
     }
     store["log"].append(entry)
+
+    # Streak tracking: consecutive days with at least one log entry
+    for l in store["languages"]:
+        if l["id"] == lang_id:
+            last = l.get("lastLogDate", "")
+            streak = l.get("streak", 0)
+            if entry_date == last:
+                pass  # already logged today
+            elif last:
+                try:
+                    last_date = date.fromisoformat(last)
+                    entry_date_obj = date.fromisoformat(entry_date)
+                    delta = (entry_date_obj - last_date).days
+                    if delta == 1:
+                        streak += 1
+                    elif delta > 1:
+                        streak = 1
+                    else:
+                        streak = 1  # same day edge case
+                except ValueError:
+                    streak = 1
+            else:
+                streak = 1
+            l["streak"] = streak
+            l["lastLogDate"] = entry_date
+            break
+
     save(store)
-    print(f"Logged {args.type} for {lang_name}: {args.minutes} min, energy {args.energy}")
+    streak = next((l.get("streak", 0) for l in store["languages"] if l["id"] == lang_id), 0)
+    streak_str = f" | streak: {streak} day{'s' if streak != 1 else ''}" if streak else ""
+    print(f"Logged {args.type} for {lang_name}: {args.minutes} min, energy {args.energy}{streak_str}")
 
 
 def cmd_export(args):
@@ -272,17 +294,19 @@ def cmd_dashboard(args):
     store = load()
     now = today_str()
     due = [c for c in store["cards"] if c["nextReview"] <= now]
-    palace_due = [p for p in store["palace"] if not p.get("nextReview") or p["nextReview"] <= now]
+    print("Multi-Language Learning OS — Dashboard")
+    print("=" * 45)
     print(f"Languages: {len(store['languages'])}")
     print(f"SRS cards due: {len(due)}")
-    print(f"Palace reviews due: {len(palace_due)}")
     total = sum(l.get("minutesPerDay", 0) for l in store["languages"])
     print(f"Target min/day: {total}")
     print()
     print("Languages:")
     for l in store["languages"]:
         marker = "PRIMARY" if l["mode"] == "primary" else "maint."
-        print(f"  {l['name']} ({l['level']}) - {marker} - {l['minutesPerDay']} min/day")
+        streak = l.get("streak", 0)
+        streak_str = f" | streak: {streak} day{'s' if streak != 1 else ''}" if streak else ""
+        print(f"  {l['name']} ({l['level']}) - {marker} - {l['minutesPerDay']} min/day{streak_str}")
 
 
 def cmd_weekly(args):
@@ -348,6 +372,10 @@ def main():
     p = sub.add_parser("delete-language", help="Delete a language and its data")
     p.add_argument("id", help="Language id (short prefix ok)")
 
+    p = sub.add_parser("fluency-test", help="Record a fluency test score (0-100). Score >= 80 marks goal reached and moves to maintenance.")
+    p.add_argument("id", help="Language id (short prefix ok)")
+    p.add_argument("score", type=int, help="Fluency score 0-100")
+
     p = sub.add_parser("add-card", help="Add an SRS card")
     p.add_argument("--lang", required=True)
     p.add_argument("--type", choices=["recognition", "production", "sentence", "grammar", "pronunciation"], default="recognition")
@@ -357,7 +385,6 @@ def main():
     p.add_argument("--audio", default="")
     p.add_argument("--source", default="")
     p.add_argument("--tags", default="")
-    p.add_argument("--palace", default="")
 
     p = sub.add_parser("list-cards", help="List SRS cards")
     p.add_argument("--lang", help="Filter by language id")
@@ -365,20 +392,9 @@ def main():
 
     p = sub.add_parser("due-cards", help="Show SRS cards due today")
 
-    p = sub.add_parser("add-palace", help="Add a memory-palace item")
-    p.add_argument("--palace", required=True, help="Palace name")
-    p.add_argument("--locus", default="", help="Room/locus within palace")
-    p.add_argument("--lang", default="", help="Language id")
-    p.add_argument("--item", required=True, help="Item to memorize")
-    p.add_argument("--encoding", default="", help="Vivid image encoding")
-    p.add_argument("--next-review", default="", dest="next_review", help="Next review date (YYYY-MM-DD)")
-
-    p = sub.add_parser("list-palace", help="List memory-palace items")
-    p.add_argument("--due", action="store_true", help="Show only due items")
-
     p = sub.add_parser("log", help="Log a study session")
     p.add_argument("--lang", required=True)
-    p.add_argument("--type", required=True, choices=["srs", "input", "output", "palace", "review"])
+    p.add_argument("--type", required=True, choices=["srs", "input", "output", "review"])
     p.add_argument("--minutes", type=int, required=True)
     p.add_argument("--energy", type=int, default=3, help="Energy 1-5")
     p.add_argument("--date", default="")

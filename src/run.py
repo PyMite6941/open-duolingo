@@ -44,7 +44,7 @@ def wait_for_server(timeout=20):
 def run_web():
     """Start the Node web server, wait for it, open the browser."""
     print(f"==> Starting web server on {BASE_URL}")
-    proc = subprocess.Popen(["npm", "start"], cwd=PROJECT_ROOT, env={**os.environ, "PORT": PORT})
+    proc = subprocess.Popen(["node", "src/server.js"], cwd=PROJECT_ROOT, env={**os.environ, "PORT": PORT})
     try:
         if wait_for_server():
             print(f"==> Server ready at {BASE_URL}")
