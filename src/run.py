@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """
-run.py — Multi-Language Learning OS launcher.
+run.py — language-study launcher.
 
-Lets you choose between the web interface (Node.js/Express) and the Python CLI (tux.py),
-then runs the rest. Both interfaces share the same data store at data/store.json.
+Choose the web interface or the terminal client (tux). Both are views over the same server engine,
+which reads the content DB (content/) and the learner DB (data/learner.json).
 
 Usage:
     python src/run.py          # interactive menu
     python src/run.py web      # start the web server and open the browser
     python src/run.py tux      # drop into the Python CLI (passes extra args to tux.py)
-    python src/run.py tux add-language Mandarin --mode primary --minutes 45
+    python src/run.py tux learn --minutes 10
 """
 import os
 import sys
@@ -70,10 +70,10 @@ def run_tux(extra_args):
 
 
 def show_menu():
-    print("Multi-Language Learning OS")
-    print("==========================")
+    print("language-study")
+    print("==============")
     print("1) Web interface  (Node.js + browser at http://localhost:3000)")
-    print("2) CLI / tux      (Python command line)")
+    print("2) Terminal / tux (same lessons in the terminal)")
     print("3) Exit")
     print()
     choice = input("Choose an option [1-3]: ").strip()

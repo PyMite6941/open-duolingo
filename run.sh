@@ -1,20 +1,11 @@
 #!/usr/bin/env bash
-# run.sh — Start the Multi-Language Learning OS web server
-# Usage: ./run.sh
+# run.sh — start language-study (one command). Usage: ./run.sh [web|tux ...]
 set -euo pipefail
-
-echo "==> Multi-Language Learning OS — starting launcher"
-
+cd "$(dirname "$0")"
 if [ ! -d node_modules ]; then
-  echo "   node_modules missing. Run ./install.sh first."
-  exit 1
+  echo "==> First run: installing dependencies"
+  npm install --silent
 fi
-
-PORT="${PORT:-3000}"
-export PORT
-
-echo "   Launcher: http://localhost:${PORT}"
-echo "   Press Ctrl+C to stop."
-echo ""
-
-python src/run.py
+export PORT="${PORT:-3000}"
+PY=python3; command -v python3 >/dev/null 2>&1 || PY=python
+exec "$PY" src/run.py "${@:-web}"
