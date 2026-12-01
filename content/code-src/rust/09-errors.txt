@@ -1,0 +1,192 @@
+@skill errors | Result and the ? operator | B2
+@ref rust-book | Error Handling | https://doc.rust-lang.org/book/ch09-00-error-handling.html
+
+=== predict rs-parse-err
+explain: "abc" isn't a number, so parse returns Err.
+wrong: false | 0 | abc
+---
+let r = "abc".parse::<i32>();
+println!("{}", r.is_err());
+
+=== predict rs-unwrap-or-result
+explain: unwrap_or gives the fallback for an Err.
+wrong: 0 | x | Err
+---
+println!("{}", "x".parse::<i32>().unwrap_or(-1));
+
+=== predict rs-match-result
+explain: "12" parses, so the Ok arm runs.
+wrong: bad | 12 | ok Ok(12)
+ref: rust-book | Recoverable Errors with Result | https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html
+---
+match "12".parse::<u8>() {
+    Ok(n) => println!("ok {n}"),
+    Err(_) => println!("bad"),
+}
+
+=== predict rs-parse-overflow
+explain: u8 only holds 0..=255, so "300" fails to parse.
+wrong: ok 300 | ok 44 | ok 255
+---
+match "300".parse::<u8>() {
+    Ok(n) => println!("ok {n}"),
+    Err(_) => println!("bad"),
+}
+
+=== predict rs-question
+explain: ? unwraps an Ok (or returns the Err early); then the result is wrapped in Ok again.
+wrong: 42 | Ok(21) | Some(42)
+ref: rust-book | The ? Operator | https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html#a-shortcut-for-propagating-errors-the--operator
+---
+fn double(s: &str) -> Result<i32, std::num::ParseIntError> {
+    let n: i32 = s.parse()?;
+    Ok(n * 2)
+}
+
+fn main() {
+    println!("{:?}", double("21"));
+}
+
+=== predict rs-question-err
+explain: parse fails on "x", so ? returns the Err straight away.
+wrong: false | 0 | x
+ref: rust-book | The ? Operator | https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html#a-shortcut-for-propagating-errors-the--operator
+---
+fn double(s: &str) -> Result<i32, std::num::ParseIntError> {
+    let n: i32 = s.parse()?;
+    Ok(n * 2)
+}
+
+fn main() {
+    println!("{}", double("x").is_err());
+}
+
+=== predict rs-result-map
+explain: map changes the Ok value and leaves an Err alone.
+wrong: 4 | Ok(3) | Some(4)
+---
+let r: Result<i32, String> = Ok(3);
+println!("{:?}", r.map(|n| n + 1));
+
+=== predict rs-result-ok
+explain: ok() turns a Result into an Option.
+wrong: Ok(5) | 5 | None
+---
+println!("{:?}", "5".parse::<i32>().ok());
+
+=== predict rs-err-custom
+explain: check(-1) returns Err, and the Err arm prints the message.
+wrong: -1 | negative | Err(negative)
+---
+fn check(age: i32) -> Result<i32, String> {
+    if age < 0 {
+        Err(String::from("negative"))
+    } else {
+        Ok(age)
+    }
+}
+
+fn main() {
+    match check(-1) {
+        Ok(a) => println!("{a}"),
+        Err(e) => println!("error: {e}"),
+    }
+}
+
+=== predict rs-checked-add
+explain: checked_add returns None instead of overflowing past 255.
+wrong: Some(260) | Some(4) | 260
+---
+println!("{:?}", 250u8.checked_add(10));
+
+=== predict rs-collect-results
+explain: Collecting into Result<Vec<_>, _> stops at the first Err, so it isn't ok.
+wrong: true | [1, 2] | Ok([1, 2])
+---
+let v: Result<Vec<i32>, _> = ["1", "2", "x"].iter().map(|s| s.parse::<i32>()).collect();
+println!("{}", v.is_ok());
+
+=== fill rs-fill-question
+task: Pass a parse error up to the caller.
+answer: ?
+wrong: ! | .unwrap | ??
+expect: Ok(10)
+---
+fn ten(s: &str) -> Result<i32, std::num::ParseIntError> {
+    let n: i32 = s.parse()___;
+    Ok(n * 10)
+}
+
+fn main() {
+    println!("{:?}", ten("1"));
+}
+
+=== fill rs-fill-err
+task: Return an error when the name is empty.
+answer: Err
+wrong: Error | None | Fail
+expect: empty
+---
+fn check(name: &str) -> Result<(), String> {
+    if name.is_empty() {
+        return ___(String::from("empty"));
+    }
+    Ok(())
+}
+
+fn main() {
+    if let Err(e) = check("") {
+        println!("{e}");
+    }
+}
+
+=== order rs-order-result
+task: Parse "7", double it, and print the result.
+expect: 14
+---
+let input = "7";
+let n: i32 = input.parse().unwrap();
+let doubled = n * 2;
+println!("{doubled}");
+
+=== bug rs-bug-wrong-ok
+task: Bad input should print not a number.
+expect: not a number
+bug: 4
+fix:         Err(_) => Err(String::from("not a number")),
+why: Failure must be reported as Err; returning Ok(0) hides the error.
+---
+fn parse_age(s: &str) -> Result<u32, String> {
+    match s.parse::<u32>() {
+        Ok(n) => Ok(n),
+        Err(_) => Ok(0),
+    }
+}
+fn main() {
+    match parse_age("abc") {
+        Ok(n) => println!("age {n}"),
+        Err(e) => println!("{e}"),
+    }
+}
+
+=== bug rs-bug-unwrap-panic
+task: This should print 0 when the text isn't a number.
+expect: 0
+bug: 1
+fix: let n: i32 = "ten".parse().unwrap_or(0);
+why: unwrap() panics on Err; unwrap_or gives a fallback.
+---
+let n: i32 = "ten".parse().unwrap();
+println!("{n}");
+
+=== write rs-write-add-strs
+task: Write fn add_strs(a: &str, b: &str) -> Result<i32, std::num::ParseIntError> that parses both and adds them, using ?.
+starter: fn add_strs(a: &str, b: &str) -> Result<i32, std::num::ParseIntError> {\n    \n}
+accept: fn add_strs(a: &str, b: &str) -> Result<i32, std::num::ParseIntError> { let x: i32 = a.parse()?; let y: i32 = b.parse()?; Ok(x + y) } || fn add_strs(a: &str, b: &str) -> Result<i32, std::num::ParseIntError> { let x = a.parse::<i32>()?; let y = b.parse::<i32>()?; Ok(x + y) }
+---
+fn add_strs(a: &str, b: &str) -> Result<i32, std::num::ParseIntError> {
+    Ok(a.parse::<i32>()? + b.parse::<i32>()?)
+}
+--- tests
+assert_eq!(add_strs("2", "3"), Ok(5));
+assert!(add_strs("2", "x").is_err());

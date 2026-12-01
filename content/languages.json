@@ -1,5 +1,5 @@
 {
- "_note": "Language catalogue. code = ISO 639-3 (matches Tatoeba exports). bcp47 = speech-synthesis locale. segment = how sentences split into tokens: 'space', 'cedict' (Mandarin dictionary segmentation) or 'none' (no reliable word boundaries -> word-bank/ordering exercises disabled).",
+ "_note": "Language catalogue. code = ISO 639-3 (matches Tatoeba exports). bcp47 = speech-synthesis locale. segment = how sentences split into tokens: 'space', 'cedict' (Mandarin dictionary segmentation) or 'none' (no reliable word boundaries -> word-bank/ordering exercises disabled). Entries with type 'code' are programming languages (course content in content/code-src/, built by tools/build_code.py); runtime = how the browser runs learner code (null = answer key only).",
  "pivot": "eng",
  "languages": [
   {
@@ -325,6 +325,45 @@
    "script": "Latn",
    "rtl": false,
    "segment": "space"
+  },
+  {
+   "code": "python",
+   "name": "Python",
+   "native": "Python",
+   "type": "code",
+   "runtime": "pyodide",
+   "ext": "py",
+   "regions": [],
+   "bcp47": null,
+   "script": "Latn",
+   "rtl": false,
+   "segment": "none"
+  },
+  {
+   "code": "javascript",
+   "name": "JavaScript",
+   "native": "JavaScript",
+   "type": "code",
+   "runtime": "worker",
+   "ext": "js",
+   "regions": [],
+   "bcp47": null,
+   "script": "Latn",
+   "rtl": false,
+   "segment": "none"
+  },
+  {
+   "code": "rust",
+   "name": "Rust",
+   "native": "Rust",
+   "type": "code",
+   "runtime": null,
+   "ext": "rs",
+   "regions": [],
+   "bcp47": null,
+   "script": "Latn",
+   "rtl": false,
+   "segment": "none"
   }
  ]
 }

@@ -55,6 +55,30 @@ Answers also forgive the usual variants (हिन्दी = हिंदी, h
 
 The rules live in `src/engine/ime.js`, which is shared by the server and the browser. The pickers' dictionaries (`content/ime/`) come from `python tools/build_ime.py`.
 
+## Programming courses
+
+Python, JavaScript and Rust are taught from scratch, with the same adaptive engine (placement, FSRS reviews, weak-spot practice). Five kinds of exercise:
+
+| Exercise | You… |
+|---|---|
+| Predict the output | pick or type what the program prints |
+| Fill the blank | choose the missing keyword or operator |
+| Order the lines | arrange shuffled lines into a working program |
+| Spot the bug | pick the broken line, then see the fix and why |
+| Write the code | solve a plain-English task in an editor, with Run and the tests visible |
+
+Code runs **in your browser only**, inside a Web Worker. Nothing is executed on the server.
+
+| Language | Runtime | Write-the-code is checked by |
+|---|---|---|
+| JavaScript | the browser's own engine | running the tests |
+| Python | [Pyodide](https://pyodide.org) (~10 MB, downloaded the first time you press Run) | running the tests |
+| Rust | none yet | comparing with the reference answers. A different correct solution may be marked wrong, and the feedback says so |
+
+In `tux`, write-the-code is checked against the reference answers.
+
+Every snippet was run with the real toolchain at build time (python, node, rustc), so outputs, bugs and fixes are verified rather than hand-typed. Items are written in `content/code-src/<language>/*.txt`, and `python tools/build_code.py python javascript rust` rebuilds `content/pairs/<language>-eng.json`. The file format is documented at the top of `tools/build_code.py`.
+
 ## Layout
 
 | Path | What |
@@ -67,6 +91,7 @@ The rules live in `src/engine/ime.js`, which is shared by the server and the bro
 | `src/tux.py` | terminal UI |
 | `tools/build_content.py` | builds `content/pairs/` from Tatoeba + CC-CEDICT |
 | `tools/build_ime.py` | builds the typing dictionaries in `content/ime/` |
+| `tools/build_code.py` | builds and verifies the programming courses from `content/code-src/` |
 | `test/` | `npm test` |
 | `docs/` | PRD, architecture, schema, API, algorithm, evaluation, content guide, plan |
 
@@ -75,6 +100,8 @@ The rules live in `src/engine/ime.js`, which is shared by the server and the bro
 - Sentences: [Tatoeba](https://tatoeba.org), **CC BY 2.0 FR** — each item links to its sentence and names its contributor.
 - Mandarin words, pinyin, segmentation: [CC-CEDICT](https://cc-cedict.org), **CC BY-SA 4.0**.
 - Japanese typing dictionary: [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) (EDRDG) via jmdict-simplified, **CC BY-SA 4.0**.
+- Programming exercises: written for this project, **CC BY-SA 4.0**. Each cites the reference page it teaches from: [Python docs](https://docs.python.org/3/tutorial/), [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript), or [The Rust Programming Language](https://doc.rust-lang.org/book/).
+- Python in the browser: [Pyodide](https://pyodide.org), MPL-2.0, loaded from jsDelivr on demand.
 - Code: MIT.
 
 Rebuild content from the sources: `python tools/build_content.py --all` (downloads are cached in `.cache/`). See [docs/CONTENT.md](docs/CONTENT.md) to author, import and review items.

@@ -1,0 +1,149 @@
+@skill dicts | Dictionaries, sets and tuples | A2
+@ref python-docs | Tutorial 5.3–5.5: Tuples, sets and dictionaries | https://docs.python.org/3/tutorial/datastructures.html#dictionaries
+
+=== predict py-dict-get
+explain: d[key] looks up the value stored under that key.
+wrong: age | {'age': 31} | 0
+---
+person = {"name": "Ada", "age": 31}
+print(person["age"])
+
+=== predict py-dict-set
+explain: Assigning to a new key adds it to the dictionary.
+wrong: {'a': 1} | {'b': 2} | {'a': 1, 'b': 1}
+---
+d = {"a": 1}
+d["b"] = 2
+print(d)
+
+=== predict py-dict-get-default
+explain: .get() returns the default instead of raising an error when the key is missing.
+wrong: None | KeyError | 3
+---
+stock = {"apples": 3}
+print(stock.get("pears", 0))
+
+=== predict py-dict-len
+explain: len() counts keys.
+wrong: 6 | 2 | 1
+---
+print(len({"x": 1, "y": 2, "z": 3}))
+
+=== predict py-dict-loop
+explain: Looping over .items() gives (key, value) pairs in insertion order.
+wrong: a\nb | 1\n2 | a b\n1 2
+---
+for k, v in {"a": 1, "b": 2}.items():
+    print(k, v)
+
+=== predict py-dict-in
+explain: in on a dictionary checks the keys, not the values.
+wrong: True | 1 | error
+---
+print(1 in {"one": 1})
+
+=== predict py-dict-overwrite
+explain: A key can only appear once; the later value wins.
+wrong: {'k': 1, 'k': 2} | {'k': 1} | 1
+---
+d = {"k": 1, "k": 2}
+print(d)
+
+=== predict py-set-dedupe
+explain: A set keeps one copy of each value.
+wrong: 5 | 4 | 2
+---
+print(len(set([1, 2, 2, 3, 3])))
+
+=== predict py-set-ops
+explain: & gives the values that are in both sets.
+wrong: {1, 2, 3, 4} | {1, 4} | set()
+---
+print({1, 2, 3} & {2, 3, 4})
+
+=== predict py-tuple-unpack
+explain: Unpacking puts each value of the tuple into its own name.
+wrong: (3, 4) | 3 | 4 3
+---
+point = (3, 4)
+x, y = point
+print(x, y)
+
+=== predict py-swap
+explain: a, b = b, a swaps two values in one step.
+wrong: 1 2 | 2 2 | 1 1
+---
+a, b = 1, 2
+a, b = b, a
+print(a, b)
+
+=== predict py-tuple-one
+explain: A one-item tuple needs a trailing comma; (5) is just the number 5.
+wrong: <class 'tuple'> | 5 | <class 'list'>
+---
+print(type((5)))
+
+=== fill py-fill-items
+task: Loop over keys and values together.
+answer: items
+wrong: pairs | entries | keys
+expect: a=1\nb=2
+---
+for k, v in {"a": 1, "b": 2}.___():
+    print(f"{k}={v}")
+
+=== fill py-fill-keys
+task: Print the keys as a list.
+answer: keys
+wrong: names | index | values
+expect: ['x', 'y']
+---
+print(list({"x": 1, "y": 2}.___()))
+
+=== order py-order-count-words
+task: Count how often each word appears, then print the count for "a".
+expect: 2
+---
+counts = {}
+for word in ["a", "b", "a"]:
+    counts[word] = counts.get(word, 0) + 1
+print(counts["a"])
+
+=== bug py-bug-keyerror
+task: This should print 0 for a missing colour.
+expect: 0
+bug: 2
+fix: print(colours.get("blue", 0))
+why: d["blue"] raises KeyError when the key is missing; .get() with a default does not.
+---
+colours = {"red": 2}
+print(colours["blue"])
+
+=== bug py-bug-tuple-assign
+task: This should print (9, 2).
+expect: (9, 2)
+bug: 2
+fix: t = (9,) + t[1:]
+why: Tuples can't be changed in place; build a new tuple instead.
+---
+t = (1, 2)
+t[0] = 9
+print(t)
+
+=== write py-write-invert
+task: Write invert(d) that swaps keys and values, so {"a": 1} becomes {1: "a"}.
+---
+def invert(d):
+    return {v: k for k, v in d.items()}
+--- tests
+assert invert({"a": 1, "b": 2}) == {1: "a", 2: "b"}
+assert invert({}) == {}
+
+=== write py-write-unique
+task: Write unique_count(xs) that returns how many different values are in the list.
+---
+def unique_count(xs):
+    return len(set(xs))
+--- tests
+assert unique_count([1, 1, 2]) == 2
+assert unique_count([]) == 0

@@ -130,3 +130,22 @@ th { color: var(--muted); font-weight: 600; }
 .key.sel { background: var(--accent); color: var(--bg); }
 .typing-bar .key { min-width: 30px; min-height: 32px; font-size: 1rem; padding: 2px 6px; }
 @media (max-width: 480px) { .key { min-width: 28px; padding: 4px; font-size: 1rem; } }
+
+/* programming courses */
+.task { margin: 4px 0 10px; font-size: 1.05rem; }
+pre.code, pre.run-out { margin: 0; padding: 12px 14px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; overflow-x: auto;
+  font: 14px/1.55 ui-monospace, "Cascadia Code", "Fira Code", Consolas, Menlo, monospace; tab-size: 4; }
+pre.code .ln, .mono-choice .ln { display: inline-block; width: 2.2em; color: var(--muted); user-select: none; }
+code.mono, .code-tile code { font: 14px/1.4 ui-monospace, "Cascadia Code", Consolas, Menlo, monospace; white-space: pre; }
+.mono-choice { white-space: pre; overflow-x: auto; }
+.lines-pick .choice { padding: 6px 10px; margin-bottom: 4px; }
+.code-input { width: 100%; font: 14px/1.55 ui-monospace, "Cascadia Code", Consolas, Menlo, monospace; padding: 10px 12px; border: 2px solid var(--line); border-radius: 10px; background: var(--surface); tab-size: 4; resize: vertical; }
+.code-input:focus { border-color: var(--accent); outline: none; }
+.answer-line.code-lines, .bank.code-lines { display: flex; flex-direction: column; align-items: stretch; gap: 4px; }
+.answer-line.code-lines { min-height: 80px; }
+.code-tile { text-align: left; }
+pre.run-out { margin-top: 8px; white-space: pre-wrap; }
+pre.run-out.ok { border-color: var(--good); }
+pre.run-out.no { border-color: var(--bad); }
+.run-out.muted { margin-top: 8px; }
+.code-lines .tile { white-space: pre; text-align: left; font: 14px/1.4 ui-monospace, "Cascadia Code", Consolas, Menlo, monospace; }

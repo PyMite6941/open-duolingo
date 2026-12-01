@@ -1,0 +1,134 @@
+@skill strings | Text (strings) | A1
+@ref python-docs | Tutorial 3.1.2: Text | https://docs.python.org/3/tutorial/introduction.html#text
+
+=== predict py-str-concat
+explain: + joins two strings into one, with no space added.
+wrong: ab cd | ab + cd | abcd
+---
+print("ab" + "cd")
+
+=== predict py-str-repeat
+explain: A string times a number repeats it.
+wrong: ha3 | ha ha ha | hahaha3
+---
+print("ha" * 3)
+
+=== predict py-str-len
+explain: len() counts characters, and the space counts too.
+wrong: 4 | 5 | 6
+---
+print(len("hi you"))
+
+=== predict py-str-index
+explain: Indexes start at 0, so [1] is the second character.
+wrong: P | t | Py
+---
+s = "Python"
+print(s[1])
+
+=== predict py-str-negative
+explain: Negative indexes count from the end: [-1] is the last character.
+wrong: P | o | -1
+---
+s = "Python"
+print(s[-1])
+
+=== predict py-str-slice
+explain: [1:4] takes positions 1, 2 and 3; the end position is left out.
+wrong: ytho | Pyt | yth4
+---
+s = "Python"
+print(s[1:4])
+
+=== predict py-str-upper
+explain: .upper() returns a new string in capitals.
+wrong: hello | Hello | hELLO
+---
+print("hello".upper())
+
+=== predict py-fstring
+explain: An f-string replaces {name} with the variable's value.
+wrong: Hi {name} | Hi name | f"Hi Ada"
+---
+name = "Ada"
+print(f"Hi {name}")
+
+=== predict py-fstring-expr
+explain: Any expression can go inside the braces of an f-string.
+wrong: 2 + 3 = 2 + 3 | {2 + 3} | 2 + 3 = 23
+---
+print(f"2 + 3 = {2 + 3}")
+
+=== predict py-str-split
+explain: .split(",") cuts the string at every comma and gives a list.
+wrong: a b c | ('a', 'b', 'c') | ['a,b,c']
+---
+print("a,b,c".split(","))
+
+=== predict py-str-join
+explain: "-".join(list) puts "-" between the items.
+wrong: -a-b-c- | abc | a b c
+---
+print("-".join(["a", "b", "c"]))
+
+=== predict py-str-in
+explain: in checks whether one string appears inside another.
+wrong: False | 1 | yes
+---
+print("cat" in "concatenate")
+
+=== fill py-fill-strip
+task: Remove the spaces around the word so this prints [hi].
+answer: strip
+wrong: trim | cut | clean
+expect: [hi]
+---
+word = "  hi  "
+print("[" + word.___() + "]")
+
+=== fill py-fill-replace
+task: Turn "cat" into "car".
+answer: replace
+wrong: swap | change | sub
+expect: car
+---
+print("cat".___("t", "r"))
+
+=== order py-order-greet
+task: Ask nothing, just build "Hello, Ada!" from parts and print it.
+expect: Hello, Ada!
+---
+greeting = "Hello"
+name = "Ada"
+message = f"{greeting}, {name}!"
+print(message)
+
+=== bug py-bug-immutable
+task: This should print Jello.
+expect: Jello
+bug: 2
+fix: word = "J" + word[1:]
+why: Strings can't be changed in place; build a new one instead.
+---
+word = "Hello"
+word[0] = "J"
+print(word)
+
+=== bug py-bug-str-int
+task: This should print: I am 30
+expect: I am 30
+bug: 2
+fix: print("I am " + str(age))
+why: Turn the number into text with str() before joining it to a string.
+---
+age = 30
+print("I am " + age)
+
+=== write py-write-shout
+task: Write a function shout(s) that returns s in capitals with "!" on the end, so shout("hi") is "HI!".
+---
+def shout(s):
+    return s.upper() + "!"
+--- tests
+assert shout("hi") == "HI!"
+assert shout("") == "!"

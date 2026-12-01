@@ -32,6 +32,33 @@
       "use": "The Japanese かな → 漢字 typing picker (content/ime/jpn.json)."
     },
     {
+      "id": "python-docs",
+      "name": "Python documentation",
+      "url": "https://docs.python.org/3/",
+      "license": "PSF License (docs), items are original",
+      "licenseUrl": "https://docs.python.org/3/license.html",
+      "attribution": "Python exercises are original writing by language-study contributors (CC BY-SA 4.0). Each one links to the section of the official Python documentation (© Python Software Foundation) that it teaches; no documentation text is copied.",
+      "use": "Reference for every item in the Python course."
+    },
+    {
+      "id": "mdn",
+      "name": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+      "license": "CC BY-SA 2.5 (docs), items are original",
+      "licenseUrl": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "attribution": "JavaScript exercises are original writing by language-study contributors (CC BY-SA 4.0). Each one links to the MDN Web Docs page (by Mozilla Contributors, CC BY-SA 2.5) that it teaches; no documentation text is copied.",
+      "use": "Reference for every item in the JavaScript course."
+    },
+    {
+      "id": "rust-book",
+      "name": "The Rust Programming Language (\"the Book\") and Rust std docs",
+      "url": "https://doc.rust-lang.org/book/",
+      "license": "MIT / Apache-2.0 (docs), items are original",
+      "licenseUrl": "https://github.com/rust-lang/book/blob/main/LICENSE-MIT",
+      "attribution": "Rust exercises are original writing by language-study contributors (CC BY-SA 4.0). Each one links to the chapter of The Rust Programming Language or the standard library docs (The Rust Project Developers, MIT/Apache-2.0) that it teaches.",
+      "use": "Reference for every item in the Rust course."
+    },
+    {
       "id": "user",
       "name": "User-authored content",
       "url": "",

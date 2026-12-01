@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
-    "test": "node --test test/engine.test.js test/ime.test.js",
+    "test": "node --test test/engine.test.js test/ime.test.js test/code.test.js",
     "content": "python tools/build_content.py"
   },
   "dependencies": {

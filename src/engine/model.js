@@ -21,6 +21,13 @@ const EXERCISE_OFFSETS = {
   translate_to_l1: 0.3,
   translate_to_target: 0.9,
   listen_type: 1.0,   // dictation
+  // programming courses
+  code_predict_mc: -0.4, // read code, pick its output
+  code_fill: -0.2,       // pick the missing token
+  code_order: 0.2,       // put the lines in order
+  code_bug: 0.3,         // find the broken line
+  code_predict: 0.5,     // read code, type its exact output
+  code_write: 0.9,       // write it yourself
 };
 
 function skillState(course, skillId, fallbackTheta = 0) {

@@ -53,10 +53,10 @@ function candidates(course, lc, now) {
   return { due: due.map(d => d.item), weak: weak.map(w => w.item), fresh: frontier, ahead };
 }
 
-function avgSeconds(attempts) {
+function avgSeconds(attempts, { fallback = 18, max = 40 } = {}) {
   const ms = attempts.filter(a => a.ms > 0 && a.ms < 120000 && a.mode !== 'placement').slice(-50).map(a => a.ms).sort((a, b) => a - b);
-  if (ms.length < 5) return 18;
-  return clamp(ms[Math.floor(ms.length / 2)] / 1000 + 3, 8, 40); // median + reading the feedback
+  if (ms.length < 5) return fallback;
+  return clamp(ms[Math.floor(ms.length / 2)] / 1000 + 3, 8, max); // median + reading the feedback
 }
 
 // Spread exercises so the same skill never appears more than twice in a row.
@@ -79,7 +79,7 @@ function interleave(list) {
 function plan(course, lc, opts) {
   const now = opts.now ?? Date.now();
   const rng = opts.rng || Math.random;
-  const secs = avgSeconds(opts.recentAttempts || []);
+  const secs = avgSeconds(opts.recentAttempts || [], course.type === 'code' ? { fallback: 45, max: 150 } : {}); // reading code takes longer
   const N = clamp(Math.round((opts.minutes * 60) / secs), 5, 60);
   const c = candidates(course, lc, now);
   const allowNew = !opts.heartsBlocked && opts.mode !== 'review';
@@ -165,11 +165,27 @@ function grade(exercise, answer) {
   const k = exercise.key;
   if (k.kind === 'choice') {
     const correct = answer === k.optionId;
-    return { correct, typo: false, errorType: correct ? null : 'wrong_choice' };
+    return { correct, typo: false, errorType: correct ? null : 'wrong_choice', note: k.note };
   }
   if (k.kind === 'text') {
     const text = Array.isArray(answer) ? answer.join(exercise.joiner ?? ' ') : String(answer ?? '');
     return checkText(text, k.accepted, k.lang, { translit: k.translit, allowTypos: k.allowTypos });
+  }
+  if (k.kind === 'output' || k.kind === 'lines') {
+    const text = Array.isArray(answer) ? answer.join('\n') : String(answer ?? '');
+    const norm = s => String(s).replace(/\r\n/g, '\n').split('\n').map(l => l.replace(/\s+$/, '')).join('\n').replace(/^\n+|\n+$/g, '');
+    const correct = k.accepted.some(a => norm(a) === norm(text));
+    return { correct, typo: false, errorType: correct ? null : k.kind === 'output' ? 'wrong_output' : 'wrong_order', note: k.note };
+  }
+  if (k.kind === 'code') {
+    // The browser runs the learner's code against the tests (code never runs on the server) and reports
+    // the result. Where no in-browser runtime exists, fall back to comparing with accepted solutions.
+    const code = String(answer?.code ?? '');
+    if (answer?.run?.ran) return { correct: !!answer.run.passed, typo: false, errorType: answer.run.passed ? null : 'tests_failed' };
+    const squash = s => String(s).replace(/\/\/[^\n]*|#[^\n]*/g, '').replace(/\s+/g, '').replace(/;+(?=}|$)/g, '');
+    const correct = !!code.trim() && k.accepted.some(a => squash(a) === squash(code));
+    return { correct, typo: false, errorType: correct ? null : 'tests_failed',
+      note: correct ? null : 'Checked against the reference solution (this language cannot run in the browser yet), so a different correct answer may be marked wrong.' };
   }
   throw new Error(`cannot grade ${exercise.type} with grade()`);
 }

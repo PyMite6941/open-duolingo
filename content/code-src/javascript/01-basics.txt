@@ -1,0 +1,137 @@
+@skill basics | First steps: console.log, numbers, variables | A1
+@ref mdn | JavaScript Guide: Grammar and types | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types
+
+=== predict js-log-hello
+explain: console.log() writes its argument, then a newline.
+wrong: "Hello" | console.log Hello | undefined
+---
+console.log("Hello");
+
+=== predict js-precedence
+explain: * is worked out before +.
+wrong: 20 | 24 | 9
+---
+console.log(2 + 3 * 4);
+
+=== predict js-division
+explain: There is only one number type, so 7 / 2 keeps the fraction.
+wrong: 3 | 4 | 3.0
+---
+console.log(7 / 2);
+
+=== predict js-remainder
+explain: % gives the remainder: 7 = 2 × 3 + 1.
+wrong: 3 | 3.5 | 0
+---
+console.log(7 % 2);
+
+=== predict js-power
+explain: ** raises to a power.
+wrong: 6 | 9 | 5
+---
+console.log(2 ** 3);
+
+=== predict js-let
+explain: let variables can be given a new value.
+wrong: 5 | 15 | undefined
+---
+let x = 5;
+x = 10;
+console.log(x);
+
+=== predict js-plus-equals
+explain: x += 3 is short for x = x + 3.
+wrong: 3 | 43 | 4
+---
+let x = 4;
+x += 3;
+console.log(x);
+
+=== predict js-increment
+explain: x++ adds one to x.
+wrong: 1 | 0 | 11
+---
+let x = 1;
+x++;
+console.log(x);
+
+=== predict js-log-many
+explain: console.log() puts a space between its arguments.
+wrong: 12 | 1,2 | [1, 2]
+---
+console.log(1, 2);
+
+=== predict js-typeof
+explain: typeof tells you the type of a value; all numbers are "number".
+wrong: integer | int | float
+---
+console.log(typeof 42);
+
+=== predict js-string-plus-number
+explain: + with a string joins as text, so 1 becomes "1".
+wrong: 6 | 15 + 1 | NaN
+---
+console.log("5" + 1);
+
+=== predict js-minus-coerces
+explain: - only works on numbers, so "5" is turned into 5 first.
+wrong: 51 | 5-1 | NaN
+---
+console.log("5" - 1);
+
+=== fill js-fill-log
+task: Show the text Hi.
+answer: console.log
+wrong: print | echo | System.out.println
+expect: Hi
+---
+___("Hi");
+
+=== fill js-fill-const
+task: Declare a value that will never be reassigned.
+answer: const
+wrong: final | let const | static
+expect: 3.14
+---
+___ PI = 3.14;
+console.log(PI);
+
+=== order js-order-sum
+task: Store 3 in a and 5 in b, then print their sum (8).
+expect: 8
+---
+const a = 3;
+const b = 5;
+const total = a + b;
+console.log(total);
+
+=== bug js-bug-const-reassign
+task: This should print 2.
+expect: 2
+bug: 1
+fix: let count = 1;
+why: A const can't be reassigned; use let for values that change.
+---
+const count = 1;
+count = count + 1;
+console.log(count);
+
+=== bug js-bug-case
+task: This should print 10.
+expect: 10
+bug: 2
+fix: console.log(price * 2);
+why: Names are case-sensitive: Price and price are different variables.
+---
+const price = 5;
+console.log(Price * 2);
+
+=== write js-write-minutes
+task: Write a function minutesIn(hours) that returns how many minutes are in that many hours.
+---
+function minutesIn(hours) {
+  return hours * 60;
+}
+--- tests
+if (minutesIn(3) !== 180) throw new Error("minutesIn(3) should be 180");
+if (minutesIn(0) !== 0) throw new Error("minutesIn(0) should be 0");

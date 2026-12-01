@@ -1,0 +1,202 @@
+@skill control | if, match and patterns | A2
+@ref rust-book | Control Flow | https://doc.rust-lang.org/book/ch03-05-control-flow.html
+
+=== predict rs-if-expr
+explain: if is an expression in Rust, so it can give a value to let.
+wrong: even | 7 | true
+---
+let n = 7;
+let kind = if n % 2 == 0 { "even" } else { "odd" };
+println!("{kind}");
+
+=== predict rs-else-if
+explain: The first true branch wins: 15 is not above 25 but is above 10.
+wrong: hot | cold | mild\ncold
+---
+let t = 15;
+if t > 25 {
+    println!("hot");
+} else if t > 10 {
+    println!("mild");
+} else {
+    println!("cold");
+}
+
+=== predict rs-match
+explain: match runs the first arm whose pattern fits.
+wrong: one | many | two\nmany
+ref: rust-book | The match Control Flow Construct | https://doc.rust-lang.org/book/ch06-02-match.html
+---
+let n = 2;
+match n {
+    1 => println!("one"),
+    2 => println!("two"),
+    _ => println!("many"),
+}
+
+=== predict rs-match-range
+explain: 13..=19 is an inclusive range pattern.
+wrong: child | adult | 15
+ref: rust-book | Pattern Syntax | https://doc.rust-lang.org/book/ch19-03-pattern-syntax.html
+---
+let age = 15;
+let s = match age {
+    0..=12 => "child",
+    13..=19 => "teen",
+    _ => "adult",
+};
+println!("{s}");
+
+=== predict rs-match-or
+explain: | in a pattern means "or".
+wrong: consonant | e | true
+ref: rust-book | Pattern Syntax | https://doc.rust-lang.org/book/ch19-03-pattern-syntax.html
+---
+let c = 'e';
+let kind = match c {
+    'a' | 'e' | 'i' | 'o' | 'u' => "vowel",
+    _ => "consonant",
+};
+println!("{kind}");
+
+=== predict rs-match-guard
+explain: A match guard (if ...) adds an extra condition to an arm.
+wrong: zero | positive | -3
+ref: rust-book | Pattern Syntax | https://doc.rust-lang.org/book/ch19-03-pattern-syntax.html
+---
+let n = -3;
+let s = match n {
+    x if x < 0 => "negative",
+    0 => "zero",
+    _ => "positive",
+};
+println!("{s}");
+
+=== predict rs-block-value
+explain: A block's last expression (no semicolon) is its value.
+wrong: 3 | () | x * 2
+---
+let y = {
+    let x = 3;
+    x * 2
+};
+println!("{y}");
+
+=== predict rs-match-tuple
+explain: (0, y) matches any pair whose first value is 0 and binds the second to y.
+wrong: on x axis at 0 | elsewhere | on y axis at 0
+---
+let p = (0, 5);
+match p {
+    (0, y) => println!("on y axis at {y}"),
+    (x, 0) => println!("on x axis at {x}"),
+    _ => println!("elsewhere"),
+}
+
+=== predict rs-if-let
+explain: if let runs the block only when the pattern matches, binding the inside value.
+wrong: none | got Some(3) | Some(3)
+ref: rust-book | Concise Control Flow with if let | https://doc.rust-lang.org/book/ch06-03-if-let.html
+---
+let v = Some(3);
+if let Some(n) = v {
+    println!("got {n}");
+} else {
+    println!("none");
+}
+
+=== predict rs-bool-not
+explain: ! flips a bool.
+wrong: true | 1 | !true
+---
+println!("{}", !(1 == 1));
+
+=== predict rs-match-bind
+explain: n @ 1..=9 checks the range and also names the value n.
+wrong: big | digit | digit n
+ref: rust-book | Pattern Syntax | https://doc.rust-lang.org/book/ch19-03-pattern-syntax.html
+---
+let x = 9;
+let msg = match x {
+    n @ 1..=9 => format!("digit {n}"),
+    _ => String::from("big"),
+};
+println!("{msg}");
+
+=== fill rs-fill-match
+task: Choose a branch by comparing n with patterns.
+answer: match
+wrong: switch | case | when
+expect: three
+---
+let n = 3;
+___ n {
+    3 => println!("three"),
+    _ => println!("other"),
+}
+
+=== fill rs-fill-wild
+task: Add a catch-all arm for every other number.
+answer: _
+wrong: else | * | ?
+expect: other
+---
+let n = 8;
+let s = match n {
+    1 => "one",
+    ___ => "other",
+};
+println!("{s}");
+
+=== order rs-order-pass
+task: Check whether a score passes (50 or more) and print pass or fail.
+expect: pass
+---
+let score = 82;
+let passed = score >= 50;
+let label = if passed { "pass" } else { "fail" };
+println!("{label}");
+
+=== bug rs-bug-nonexhaustive
+task: A 70-year-old should be a senior.
+expect: senior
+bug: 5
+fix:     _ => "senior",
+why: match must cover every possible value — an i32 can be above 120 or below 0. Use _ for the rest.
+---
+let age = 70;
+let s = match age {
+    0..=17 => "minor",
+    18..=64 => "adult",
+    65..=120 => "senior",
+};
+println!("{s}");
+
+=== bug rs-bug-eq-assign
+task: This should print three.
+expect: three
+bug: 2
+fix: if n == 3 {
+why: = assigns; == compares. Rust refuses to use an assignment as a condition.
+---
+let n = 3;
+if n = 3 {
+    println!("three");
+}
+
+=== write rs-write-sign
+task: Write fn sign(n: i32) -> &'static str that returns "positive", "negative" or "zero".
+starter: fn sign(n: i32) -> &'static str {\n    \n}
+accept: fn sign(n: i32) -> &'static str { if n > 0 { "positive" } else if n < 0 { "negative" } else { "zero" } } || fn sign(n: i32) -> &'static str { if n < 0 { "negative" } else if n > 0 { "positive" } else { "zero" } } || fn sign(n: i32) -> &'static str { if n == 0 { "zero" } else if n > 0 { "positive" } else { "negative" } }
+---
+fn sign(n: i32) -> &'static str {
+    match n {
+        x if x > 0 => "positive",
+        x if x < 0 => "negative",
+        _ => "zero",
+    }
+}
+--- tests
+assert_eq!(sign(5), "positive");
+assert_eq!(sign(-2), "negative");
+assert_eq!(sign(0), "zero");

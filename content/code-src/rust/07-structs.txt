@@ -1,0 +1,268 @@
+@skill structs | Structs and methods | B1
+@ref rust-book | Using Structs to Structure Related Data | https://doc.rust-lang.org/book/ch05-00-structs.html
+
+=== predict rs-struct-field
+explain: p.x and p.y read the struct's fields.
+wrong: 1 | 12 | Point
+---
+struct Point {
+    x: i32,
+    y: i32,
+}
+
+fn main() {
+    let p = Point { x: 1, y: 2 };
+    println!("{}", p.x + p.y);
+}
+
+=== predict rs-method
+explain: area(&self) is a method; self is the Rect it was called on.
+wrong: 7 | 34 | 14
+ref: rust-book | Method Syntax | https://doc.rust-lang.org/book/ch05-03-method-syntax.html
+---
+struct Rect {
+    w: u32,
+    h: u32,
+}
+
+impl Rect {
+    fn area(&self) -> u32 {
+        self.w * self.h
+    }
+}
+
+fn main() {
+    println!("{}", Rect { w: 3, h: 4 }.area());
+}
+
+=== predict rs-assoc-fn
+explain: square() has no self — it's called with Rect:: and builds a new Rect.
+wrong: 25 | 10 | Rect
+ref: rust-book | Associated Functions | https://doc.rust-lang.org/book/ch05-03-method-syntax.html#associated-functions
+---
+struct Rect {
+    w: u32,
+    h: u32,
+}
+
+impl Rect {
+    fn square(s: u32) -> Self {
+        Rect { w: s, h: s }
+    }
+}
+
+fn main() {
+    println!("{}", Rect::square(5).w);
+}
+
+=== predict rs-derive-debug
+explain: #[derive(Debug)] lets {:?} print the struct with its field names.
+wrong: {x: 1} | P(1) | P { 1 }
+---
+#[derive(Debug)]
+struct P {
+    x: i32,
+}
+
+fn main() {
+    println!("{:?}", P { x: 1 });
+}
+
+=== predict rs-struct-update
+explain: ..a copies the remaining fields from a.
+wrong: 1 2 | 9 9 | 9 0
+ref: rust-book | Struct Update Syntax | https://doc.rust-lang.org/book/ch05-01-defining-structs.html#creating-instances-from-other-instances-with-struct-update-syntax
+---
+struct Point {
+    x: i32,
+    y: i32,
+}
+
+fn main() {
+    let a = Point { x: 1, y: 2 };
+    let b = Point { x: 9, ..a };
+    println!("{} {}", b.x, b.y);
+}
+
+=== predict rs-tuple-struct
+explain: Tuple-struct fields are reached by position: .2 is the third.
+wrong: 0 | 255 | (255, 0, 10)
+---
+struct Color(u8, u8, u8);
+
+fn main() {
+    let c = Color(255, 0, 10);
+    println!("{}", c.2);
+}
+
+=== predict rs-mut-method
+explain: tick(&mut self) changes the counter each call.
+wrong: 0 | 1 | 2
+---
+struct Counter {
+    n: u32,
+}
+
+impl Counter {
+    fn tick(&mut self) {
+        self.n += 1;
+    }
+}
+
+fn main() {
+    let mut c = Counter { n: 0 };
+    c.tick();
+    c.tick();
+    c.tick();
+    println!("{}", c.n);
+}
+
+=== predict rs-field-shorthand
+explain: Point { x, y } is short for Point { x: x, y: y }.
+wrong: 4 | x | 9
+---
+struct Point {
+    x: i32,
+    y: i32,
+}
+
+fn main() {
+    let x = 4;
+    let y = 5;
+    let p = Point { x, y };
+    println!("{}", p.y);
+}
+
+=== predict rs-display-impl
+explain: Implementing Display decides what {} prints for your type.
+wrong: Temp(21.5) | 21.5 | {}C
+ref: rust-book | std::fmt::Display | https://doc.rust-lang.org/std/fmt/trait.Display.html
+---
+use std::fmt;
+
+struct Temp(f64);
+
+impl fmt::Display for Temp {
+    fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {
+        write!(f, "{}C", self.0)
+    }
+}
+
+fn main() {
+    println!("{}", Temp(21.5));
+}
+
+=== predict rs-partialeq
+explain: #[derive(PartialEq)] compares structs field by field.
+wrong: false | error | P { x: 1 }
+---
+#[derive(PartialEq)]
+struct P {
+    x: i32,
+}
+
+fn main() {
+    println!("{}", P { x: 1 } == P { x: 1 });
+}
+
+=== fill rs-fill-self
+task: Make area a method that reads the Rect it's called on.
+answer: self
+wrong: this | Self | me
+expect: 12
+---
+struct Rect {
+    w: u32,
+    h: u32,
+}
+
+impl Rect {
+    fn area(&___) -> u32 {
+        self.w * self.h
+    }
+}
+
+fn main() {
+    println!("{}", Rect { w: 3, h: 4 }.area());
+}
+
+=== fill rs-fill-impl
+task: Start the block that defines Dog's methods.
+answer: impl
+wrong: class | trait | fn
+expect: Woof
+---
+struct Dog;
+
+___ Dog {
+    fn speak(&self) -> &str {
+        "Woof"
+    }
+}
+
+fn main() {
+    println!("{}", Dog.speak());
+}
+
+=== order rs-order-struct
+task: Define a Dog with a name, make one, and print its name.
+expect: Rex
+---
+struct Dog {
+    name: String,
+}
+fn main() {
+    let d = Dog { name: String::from("Rex") };
+    println!("{}", d.name);
+}
+
+=== bug rs-bug-self-mut
+task: This should print 1.
+expect: 1
+bug: 5
+fix:     fn tick(&mut self) {
+why: The method changes a field, so it needs &mut self.
+---
+struct Counter {
+    n: u32,
+}
+impl Counter {
+    fn tick(&self) {
+        self.n += 1;
+    }
+}
+fn main() {
+    let mut c = Counter { n: 0 };
+    c.tick();
+    println!("{}", c.n);
+}
+
+=== bug rs-bug-no-debug
+task: This should print P { x: 1 }.
+expect: P { x: 1 }
+bug: 1
+fix: #[derive(Debug)] struct P { x: i32 }
+why: {:?} needs the Debug trait; #[derive(Debug)] adds it.
+---
+struct P { x: i32 }
+fn main() {
+    println!("{:?}", P { x: 1 });
+}
+
+=== write rs-write-perimeter
+task: Give Rect a method perimeter(&self) -> u32 (twice the width plus twice the height).
+starter: struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn perimeter(&self) -> u32 {\n        \n    }\n}
+accept: struct Rect { w: u32, h: u32, } impl Rect { fn perimeter(&self) -> u32 { (self.w + self.h) * 2 } } || struct Rect { w: u32, h: u32, } impl Rect { fn perimeter(&self) -> u32 { 2 * self.w + 2 * self.h } } || struct Rect { w: u32, h: u32, } impl Rect { fn perimeter(&self) -> u32 { self.w * 2 + self.h * 2 } }
+---
+struct Rect {
+    w: u32,
+    h: u32,
+}
+
+impl Rect {
+    fn perimeter(&self) -> u32 {
+        2 * (self.w + self.h)
+    }
+}
+--- tests
+assert_eq!(Rect { w: 3, h: 4 }.perimeter(), 14);

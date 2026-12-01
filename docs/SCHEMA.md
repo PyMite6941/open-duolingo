@@ -40,6 +40,18 @@ JSON documents, not tables — but the entities map 1:1 to the brief's model. Fi
 
 Exercises are **generated** from items at session time (`engine/exercises.js`), so one item yields up to 10 exercise types.
 
+**Programming pairs** — `mode: "code"`. Languages with `type: "code"` in `languages.json` also carry `runtime` (`worker` \| `pyodide` \| `null`). They yield one course only (`python_from_eng`, never the reverse). Items are built by `tools/build_code.py` and carry `verified: "executed"`. `kind` is `predict` \| `fill` \| `order` \| `bug` \| `write`; `text.eng` is the task and `text.<lang>` the correct code. Each item also has a `code` object, whose shape depends on the kind:
+
+| kind | `code` fields | exercise types |
+|---|---|---|
+| `predict` | `source`, `output`, `wrong[]`, `explain` | `code_predict_mc`, `code_predict` |
+| `fill` | `source` (with `___`), `answer`, `accept[]`, `wrong[]`, `output` | `code_fill` |
+| `order` | `lines[]`, `alt[]`, `output` | `code_order` |
+| `bug` | `lines[]`, `bug` (1-based line), `fix`, `why`, `expect`, `actual` | `code_bug` |
+| `write` | `solution`, `tests`, `starter`, `accept[]` | `code_write` |
+
+For `code_write`, the browser runs `tests` and reports `{code, run:{ran, passed}}`. If `ran` is false (no runtime, or `tux`), the server compares the submitted code with `accept[]`, ignoring whitespace and comments.
+
 ## Learner DB (`data/learner.json`)
 
 ```

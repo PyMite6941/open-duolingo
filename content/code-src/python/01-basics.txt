@@ -1,0 +1,132 @@
+@skill basics | First steps: print, numbers, variables | A1
+@ref python-docs | Tutorial 3.1: Using Python as a calculator | https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator
+
+=== predict py-print-hello
+explain: print() writes its argument, then a newline.
+wrong: "Hello" | print Hello | Hello\nHello
+---
+print("Hello")
+
+=== predict py-precedence
+explain: * binds tighter than +, so 3 * 4 is worked out first.
+wrong: 20 | 9 | 24
+---
+print(2 + 3 * 4)
+
+=== predict py-parens
+explain: Brackets are worked out first.
+wrong: 14 | 11 | 24
+---
+print((2 + 3) * 4)
+
+=== predict py-true-division
+explain: / always gives a float in Python 3, even when it divides evenly.
+wrong: 3 | 3.5 | 4
+---
+print(7 / 2)
+
+=== predict py-floor-division
+explain: // divides and rounds down to a whole number.
+wrong: 3.5 | 4 | 1
+---
+print(7 // 2)
+
+=== predict py-modulo
+explain: % gives the remainder after division: 7 = 2 * 3 + 1.
+wrong: 3 | 2 | 3.5
+---
+print(7 % 2)
+
+=== predict py-power
+explain: ** is "to the power of": 2 * 2 * 2.
+wrong: 6 | 5 | 9
+---
+print(2 ** 3)
+
+=== predict py-variables
+explain: The second assignment replaces the value stored in x.
+wrong: 5 | 15 | x
+---
+x = 5
+x = 10
+print(x)
+
+=== predict py-augmented
+explain: x += 3 is short for x = x + 3.
+wrong: 3 | 4 | 43
+---
+x = 4
+x += 3
+print(x)
+
+=== predict py-print-many
+explain: print() puts a space between its arguments.
+wrong: 12 | 1,2 | 1\n2
+---
+print(1, 2)
+
+=== predict py-print-sep
+explain: sep= replaces the space print() puts between arguments.
+wrong: a b c | abc | a,b,c,
+---
+print("a", "b", "c", sep="-")
+
+=== fill py-fill-print
+task: Show the text Hi on the screen.
+answer: print
+wrong: echo | say | write
+---
+___("Hi")
+
+=== fill py-fill-floor
+task: Divide 9 by 2 and keep only the whole-number part, so this prints 4.
+answer: //
+wrong: / | % | **
+expect: 4
+---
+print(9 ___ 2)
+
+=== fill py-fill-type
+task: Print the type of the value (it prints <class 'int'>).
+answer: type
+wrong: kind | class | typeof
+expect: <class 'int'>
+---
+print(___(42))
+
+=== order py-order-swap
+task: Store 3 in a, 5 in b, then print their sum (8).
+expect: 8
+---
+a = 3
+b = 5
+total = a + b
+print(total)
+
+=== bug py-bug-name
+task: This should print 10.
+expect: 10
+bug: 2
+fix: print(price * 2)
+why: Python names are case-sensitive: Price and price are different variables.
+---
+price = 5
+print(Price * 2)
+
+=== bug py-bug-string-number
+task: This should print 7.
+expect: 7
+bug: 1
+fix: a = 3
+why: "3" in quotes is text, and text + a number is a TypeError.
+---
+a = "3"
+print(a + 4)
+
+=== write py-write-minutes
+task: Store the number of minutes in 3 hours in a variable called minutes, then print it.
+---
+minutes = 3 * 60
+print(minutes)
+--- tests
+assert minutes == 180

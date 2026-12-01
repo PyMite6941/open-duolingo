@@ -1,0 +1,193 @@
+@skill enums | Enums and Option | B1
+@ref rust-book | Enums and Pattern Matching | https://doc.rust-lang.org/book/ch06-00-enums.html
+
+=== predict rs-enum-match
+explain: match picks the arm for the variant d holds.
+wrong: up | Down | Dir::Down
+---
+enum Dir {
+    Up,
+    Down,
+}
+
+fn main() {
+    let d = Dir::Down;
+    match d {
+        Dir::Up => println!("up"),
+        Dir::Down => println!("down"),
+    }
+}
+
+=== predict rs-enum-data
+explain: Variants can carry data; the Square arm binds a = 3.0, and {} prints 9.0 as 9.
+wrong: 9.0 | 27 | 6
+---
+enum Shape {
+    Circle(f64),
+    Square(f64),
+}
+
+fn area(s: &Shape) -> f64 {
+    match s {
+        Shape::Circle(r) => 3.0 * r * r,
+        Shape::Square(a) => a * a,
+    }
+}
+
+fn main() {
+    println!("{}", area(&Shape::Square(3.0)));
+}
+
+=== predict rs-option-unwrap-or
+explain: unwrap_or gives the fallback when the Option is None.
+wrong: None | 0 | Some(7)
+ref: rust-book | The Option Enum | https://doc.rust-lang.org/book/ch06-01-defining-an-enum.html#the-option-enum-and-its-advantages-over-null-values
+---
+let x: Option<i32> = None;
+println!("{}", x.unwrap_or(7));
+
+=== predict rs-option-map
+explain: map changes the value inside Some and keeps it wrapped.
+wrong: 8 | Some(4) | None
+---
+let x = Some(4);
+println!("{:?}", x.map(|n| n * 2));
+
+=== predict rs-option-is
+explain: is_some / is_none ask which variant it is.
+wrong: true false | false true | false false
+---
+println!("{} {}", Some(1).is_some(), None::<i32>.is_none());
+
+=== predict rs-position
+explain: position() gives the index of the first match, wrapped in Some.
+wrong: Some(5) | 1 | Some(2)
+---
+let v = vec![1, 5, 9];
+println!("{:?}", v.iter().position(|&x| x == 5));
+
+=== predict rs-match-option
+explain: 7 is odd, so half returns None and the None arm runs.
+wrong: 3 | 3.5 | Some(3)
+---
+fn half(n: i32) -> Option<i32> {
+    if n % 2 == 0 { Some(n / 2) } else { None }
+}
+
+fn main() {
+    match half(7) {
+        Some(h) => println!("{h}"),
+        None => println!("odd"),
+    }
+}
+
+=== predict rs-enum-impl
+explain: Enums can have methods too; Red.next() is Green.
+wrong: Red | Light::Green | Yellow
+---
+#[derive(Debug)]
+enum Light {
+    Red,
+    Green,
+}
+
+impl Light {
+    fn next(&self) -> Light {
+        match self {
+            Light::Red => Light::Green,
+            Light::Green => Light::Red,
+        }
+    }
+}
+
+fn main() {
+    println!("{:?}", Light::Red.next());
+}
+
+=== predict rs-while-let
+explain: while let keeps going while pop() returns Some.
+wrong: 1\n2\n3 | 3\n2\n1\nNone | 3
+ref: rust-book | while let | https://doc.rust-lang.org/book/ch19-01-all-the-places-for-patterns.html#while-let-conditional-loops
+---
+let mut stack = vec![1, 2, 3];
+while let Some(top) = stack.pop() {
+    println!("{top}");
+}
+
+=== predict rs-unwrap-or-default
+explain: The default &str is the empty string.
+wrong: [None] | [null] | [ ]
+---
+let s: Option<&str> = None;
+println!("[{}]", s.unwrap_or_default());
+
+=== predict rs-if-let-else
+explain: Some(0) matches, so n is 0 — the fallback isn't used.
+wrong: 99 | Some(0) | None
+---
+let v: Option<u8> = Some(0);
+let n = if let Some(x) = v { x } else { 99 };
+println!("{n}");
+
+=== fill rs-fill-some
+task: Wrap 5 in an Option that has a value.
+answer: Some
+wrong: Ok | Option | Just
+expect: Some(5)
+---
+let x = ___(5);
+println!("{:?}", x);
+
+=== fill rs-fill-none
+task: Make an Option with no value.
+answer: None
+wrong: Null | nil | Empty
+expect: true
+---
+let x: Option<i32> = ___;
+println!("{}", x.is_none());
+
+=== order rs-order-find
+task: Find the first number above 3 and print it.
+expect: found 4
+---
+let v = vec![2, 4, 6];
+let big = v.iter().find(|&&x| x > 3);
+if let Some(x) = big {
+    println!("found {x}");
+}
+
+=== bug rs-bug-unwrap-none
+task: For an empty list this should print 0.
+expect: 0
+bug: 2
+fix: let first = v.first().unwrap_or(&0);
+why: unwrap() on None panics; unwrap_or gives a fallback.
+---
+let v: Vec<i32> = vec![];
+let first = v.first().unwrap();
+println!("{first}");
+
+=== bug rs-bug-some-compare
+task: This should print three.
+expect: three
+bug: 2
+fix: if x == Some(3) {
+why: x is an Option<i32>, not an i32; compare it with Some(3).
+---
+let x = Some(3);
+if x == 3 {
+    println!("three");
+}
+
+=== write rs-write-safe-div
+task: Write fn safe_div(a: i32, b: i32) -> Option<i32> that returns None when b is 0.
+starter: fn safe_div(a: i32, b: i32) -> Option<i32> {\n    \n}
+accept: fn safe_div(a: i32, b: i32) -> Option<i32> { if b != 0 { Some(a / b) } else { None } } || fn safe_div(a: i32, b: i32) -> Option<i32> { a.checked_div(b) } || fn safe_div(a: i32, b: i32) -> Option<i32> { if b == 0 { return None; } Some(a / b) }
+---
+fn safe_div(a: i32, b: i32) -> Option<i32> {
+    if b == 0 { None } else { Some(a / b) }
+}
+--- tests
+assert_eq!(safe_div(7, 2), Some(3));
+assert_eq!(safe_div(1, 0), None);

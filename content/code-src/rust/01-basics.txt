@@ -1,0 +1,155 @@
+@skill basics | Variables, types and printing | A1
+@ref rust-book | Common Programming Concepts | https://doc.rust-lang.org/book/ch03-00-common-programming-concepts.html
+
+=== predict rs-println
+explain: {x} inside println! prints the variable x.
+wrong: x is {x} | x is x | 5
+---
+let x = 5;
+println!("x is {x}");
+
+=== predict rs-shadow
+explain: Each let makes a new x that shadows the old one: 5, then 6, then 12.
+wrong: 5 | 6 | 10
+ref: rust-book | Shadowing | https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html#shadowing
+---
+let x = 5;
+let x = x + 1;
+let x = x * 2;
+println!("{x}");
+
+=== predict rs-int-div
+explain: Dividing two integers gives an integer; the fraction is dropped.
+wrong: 3.5 | 4 | 3.0
+ref: rust-book | Data Types | https://doc.rust-lang.org/book/ch03-02-data-types.html
+---
+println!("{}", 7 / 2);
+
+=== predict rs-rem
+explain: % gives the remainder.
+wrong: 2 | 0 | 2.33
+---
+println!("{}", 7 % 3);
+
+=== predict rs-float
+explain: With floats, division keeps the fraction.
+wrong: 3 | 3.0 | 4
+ref: rust-book | Data Types | https://doc.rust-lang.org/book/ch03-02-data-types.html
+---
+println!("{}", 7.0 / 2.0);
+
+=== predict rs-float-whole
+explain: {} prints a whole float without ".0"; {:?} would show 6.0.
+wrong: 6.0 | 5 | 6.00
+---
+println!("{}", 2.0_f64 * 3.0);
+
+=== predict rs-debug-float
+explain: {:?} (Debug) always shows a float's decimal point.
+wrong: 6 | 6.00 | "6.0"
+---
+println!("{:?}", 6.0);
+
+=== predict rs-tuple
+explain: t.1 is the second item of the tuple (counting from 0).
+wrong: 1 | "two" | 3
+ref: rust-book | The Tuple Type | https://doc.rust-lang.org/book/ch03-02-data-types.html#the-tuple-type
+---
+let t = (1, "two", 3.0);
+println!("{}", t.1);
+
+=== predict rs-cast
+explain: as i32 cuts off the fraction (it does not round).
+wrong: 4 | 3.9 | 3.0
+---
+println!("{}", 3.9_f64 as i32);
+
+=== predict rs-const
+explain: A const is a fixed value; 100 / 3 with integers is 33.
+wrong: 33.3 | 34 | 100
+ref: rust-book | Constants | https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html#constants
+---
+const MAX: u32 = 100;
+
+fn main() {
+    println!("{}", MAX / 3);
+}
+
+=== predict rs-bool
+explain: && needs both sides to be true; 2 > 5 is false.
+wrong: true | 0 | 1
+---
+println!("{}", 3 > 2 && 2 > 5);
+
+=== predict rs-format-width
+explain: {:>4} right-aligns the value in 4 characters.
+wrong: [7   ] | [0007] | [7]
+ref: rust-book | Appendix: std::fmt | https://doc.rust-lang.org/std/fmt/index.html
+---
+println!("[{:>4}]", 7);
+
+=== predict rs-two-args
+explain: Each {} is filled by the next argument in order.
+wrong: {} + {} = {} | 2 + 3 = 2 + 3 | 5
+---
+println!("{} + {} = {}", 2, 3, 2 + 3);
+
+=== fill rs-fill-mut
+task: Make count changeable so it can be increased.
+answer: mut
+wrong: var | mutable | ref
+expect: 1
+ref: rust-book | Variables and Mutability | https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html
+---
+let ___ count = 0;
+count += 1;
+println!("{count}");
+
+=== fill rs-fill-macro
+task: println is a macro — complete the call.
+answer: !
+wrong: ? | . | :
+expect: hi
+---
+println___("hi");
+
+=== order rs-order-basic
+task: Make a number, multiply it by 10, and print the result.
+expect: 20
+---
+let a = 2;
+let b = a * 10;
+println!("{b}");
+
+=== bug rs-bug-immutable
+task: This should print 2.
+expect: 2
+bug: 1
+fix: let mut x = 1;
+why: Variables are immutable by default; add mut to change them.
+---
+let x = 1;
+x += 1;
+println!("{x}");
+
+=== bug rs-bug-int-div
+task: Half of 7 is 3.5 — print that.
+expect: 3.5
+bug: 1
+fix: let avg = 7.0 / 2.0;
+why: 7 / 2 is integer division and gives 3; use floats to keep the fraction.
+---
+let avg = 7 / 2;
+println!("{avg}");
+
+=== write rs-write-square
+task: Write fn square(n: i32) -> i32 that returns n times n.
+starter: fn square(n: i32) -> i32 {\n    \n}
+accept: fn square(n: i32) -> i32 { return n * n; } || fn square(n: i32) -> i32 { n.pow(2) }
+---
+fn square(n: i32) -> i32 {
+    n * n
+}
+--- tests
+assert_eq!(square(4), 16);
+assert_eq!(square(-3), 9);

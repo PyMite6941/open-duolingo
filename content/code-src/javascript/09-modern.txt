@@ -1,0 +1,143 @@
+@skill modern | Destructuring, spread, ?. and ?? | B1
+@ref mdn | Destructuring assignment | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment
+
+=== predict js-destructure-array
+explain: Array destructuring takes values by position.
+wrong: [ 3, 4 ] | 3 | 4 3
+---
+const [x, y] = [3, 4];
+console.log(x, y);
+
+=== predict js-destructure-object
+explain: Object destructuring takes values by property name.
+wrong: name age | { name: 'Ada' } | undefined 31
+---
+const { name, age } = { name: "Ada", age: 31 };
+console.log(name, age);
+
+=== predict js-swap
+explain: [a, b] = [b, a] swaps two values.
+wrong: 1 2 | 2 2 | 1 1
+---
+let a = 1, b = 2;
+[a, b] = [b, a];
+console.log(a, b);
+
+=== predict js-destructure-default
+explain: A default is used when the property is missing.
+wrong: undefined | null | 0
+---
+const { size = "M" } = {};
+console.log(size);
+
+=== predict js-spread-obj
+explain: Spreading copies properties; later ones win.
+wrong: { a: 1, b: 2 } | { a: 1, b: 2, b: 3 } | { b: 3 }
+ref: mdn | Spread syntax | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax
+---
+const base = { a: 1, b: 2 };
+console.log({ ...base, b: 3 });
+
+=== predict js-optional-chaining
+explain: ?. stops and gives undefined when the left side is null or undefined.
+wrong: error | null | ''
+ref: mdn | Optional chaining (?.) | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining
+---
+const user = {};
+console.log(user.address?.city);
+
+=== predict js-nullish
+explain: ?? uses the right side only for null or undefined — 0 is kept.
+wrong: 10 | null | undefined
+ref: mdn | Nullish coalescing (??) | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing
+---
+const count = 0;
+console.log(count ?? 10);
+
+=== predict js-or-default
+explain: || replaces ANY falsy value, so 0 becomes 10. That is why ?? exists.
+wrong: 0 | null | undefined
+---
+const count = 0;
+console.log(count || 10);
+
+=== predict js-rest-destructure
+explain: ...rest collects the remaining items.
+wrong: [ 1, 2, 3 ] | 2 3 | [ 2 ]
+---
+const [first, ...rest] = [1, 2, 3];
+console.log(rest);
+
+=== predict js-shorthand
+explain: { x, y } is short for { x: x, y: y }.
+wrong: { x, y } | [ 1, 2 ] | undefined
+---
+const x = 1, y = 2;
+console.log({ x, y });
+
+=== predict js-label-params
+explain: Destructuring works right in a parameter list.
+wrong: undefined x undefined | { w: 2, h: 3 } | 5
+---
+const area = ({ w, h }) => w * h;
+console.log(area({ w: 2, h: 3 }));
+
+=== fill js-fill-nullish
+task: Fall back to "guest" only when name is null or undefined.
+answer: ??
+wrong: || | ?: | &&
+expect: guest
+---
+const name = null;
+console.log(name ___ "guest");
+
+=== fill js-fill-spread
+task: Combine two arrays into one.
+answer: ...
+wrong: .. | * | &
+expect: [ 1, 2, 3, 4 ]
+---
+const a = [1, 2], b = [3, 4];
+console.log([...a, ___b]);
+
+=== order js-order-config
+task: Merge user settings over defaults and print the theme.
+expect: dark
+---
+const defaults = { theme: "light", size: 12 };
+const user = { theme: "dark" };
+const settings = { ...defaults, ...user };
+console.log(settings.theme);
+
+=== bug js-bug-or-zero
+task: A volume of 0 should stay 0.
+expect: 0
+bug: 2
+fix: const level = volume ?? 50;
+why: || treats 0 as missing; ?? only replaces null and undefined.
+---
+const volume = 0;
+const level = volume || 50;
+console.log(level);
+
+=== bug js-bug-deep-access
+task: This should print unknown when there is no address.
+expect: unknown
+bug: 2
+fix: console.log(user.address?.city ?? "unknown");
+why: user.address is undefined, so .city throws a TypeError; ?. stops safely.
+---
+const user = { name: "Ada" };
+console.log(user.address.city ?? "unknown");
+
+=== write js-write-pick
+task: Write pick(obj, keys) that returns a new object with only those keys.
+---
+function pick(obj, keys) {
+  const out = {};
+  for (const k of keys) if (k in obj) out[k] = obj[k];
+  return out;
+}
+--- tests
+if (JSON.stringify(pick({ a: 1, b: 2, c: 3 }, ["a", "c"])) !== '{"a":1,"c":3}') throw new Error("pick should keep a and c");
+if (JSON.stringify(pick({}, ["x"])) !== "{}") throw new Error("missing keys are skipped");

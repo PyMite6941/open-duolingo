@@ -1,0 +1,134 @@
+@skill strings | Strings and template literals | A1
+@ref mdn | String | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String
+
+=== predict js-str-concat
+explain: + joins strings with nothing in between.
+wrong: ab cd | ab + cd | abcd
+---
+console.log("ab" + "cd");
+
+=== predict js-str-length
+explain: .length counts characters, and the space counts.
+wrong: 5 | 7 | undefined
+---
+console.log("hi you".length);
+
+=== predict js-str-index
+explain: Indexes start at 0, so [1] is the second character.
+wrong: J | v | Ja
+---
+console.log("JavaScript"[1]);
+
+=== predict js-str-at
+explain: .at(-1) counts from the end.
+wrong: J | p | undefined
+---
+console.log("JavaScript".at(-1));
+
+=== predict js-str-slice
+explain: slice(1, 4) takes positions 1, 2 and 3.
+wrong: avaS | Jav | ava4
+---
+console.log("JavaScript".slice(1, 4));
+
+=== predict js-template
+explain: ${...} inside backticks inserts a value.
+wrong: Hi ${name} | Hi name | `Hi Ada`
+ref: mdn | Template literals | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
+---
+const name = "Ada";
+console.log(`Hi ${name}`);
+
+=== predict js-template-expr
+explain: Any expression works inside ${}.
+wrong: 2 + 3 = 2 + 3 | 2 + 3 = 23 | ${2 + 3}
+ref: mdn | Template literals | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
+---
+console.log(`2 + 3 = ${2 + 3}`);
+
+=== predict js-upper
+explain: toUpperCase() returns a new string in capitals.
+wrong: hello | Hello | HELLO()
+---
+console.log("hello".toUpperCase());
+
+=== predict js-includes
+explain: includes() checks whether the text appears inside.
+wrong: false | 3 | -1
+---
+console.log("concatenate".includes("cat"));
+
+=== predict js-split
+explain: split(",") cuts the string into an array.
+wrong: a b c | a,b,c | ["a,b,c"]
+---
+console.log("a,b,c".split(",").length);
+
+=== predict js-index-of
+explain: indexOf() gives the first position, or -1 when not found.
+wrong: 0 | undefined | false
+---
+console.log("hello".indexOf("z"));
+
+=== predict js-repeat
+explain: repeat(n) repeats the string n times.
+wrong: ab3 | ab ab ab | ababab3
+---
+console.log("ab".repeat(3));
+
+=== fill js-fill-trim
+task: Remove the spaces around the word so this prints [hi].
+answer: trim
+wrong: strip | cut | clean
+expect: [hi]
+---
+const word = "  hi  ";
+console.log("[" + word.___() + "]");
+
+=== fill js-fill-replaceall
+task: Replace every dash with a space.
+answer: replaceAll
+wrong: replaceEvery | sub | swap
+expect: a b c
+---
+console.log("a-b-c".___("-", " "));
+
+=== order js-order-greet
+task: Build "Hello, Ada!" from parts and print it.
+expect: Hello, Ada!
+---
+const greeting = "Hello";
+const who = "Ada";
+const message = `${greeting}, ${who}!`;
+console.log(message);
+
+=== bug js-bug-quotes
+task: This should print: Hi Ada
+expect: Hi Ada
+bug: 2
+fix: console.log(`Hi ${name}`);
+why: ${} only works inside backticks; in "double quotes" it is plain text.
+---
+const name = "Ada";
+console.log("Hi ${name}");
+
+=== bug js-bug-immutable
+task: This should print Jello.
+expect: Jello
+bug: 2
+fix: word = "J" + word.slice(1);
+why: Strings can't be changed in place; build a new string.
+---
+let word = "Hello";
+word[0] = "J";
+console.log(word);
+
+=== write js-write-shout
+task: Write shout(s) that returns s in capitals with "!" on the end.
+---
+function shout(s) {
+  return s.toUpperCase() + "!";
+}
+--- tests
+if (shout("hi") !== "HI!") throw new Error('shout("hi") should be "HI!"');
+if (shout("") !== "!") throw new Error('shout("") should be "!"');

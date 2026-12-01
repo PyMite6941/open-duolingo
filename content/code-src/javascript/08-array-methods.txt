@@ -1,0 +1,136 @@
+@skill array-methods | map, filter, reduce and friends | B1
+@ref mdn | Array: map(), filter(), reduce() | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map
+
+=== predict js-map-square
+explain: map() builds a new array from the result for each item.
+wrong: [ 1, 2, 3 ] | [ 2, 4, 6 ] | 14
+---
+console.log([1, 2, 3].map(n => n * n));
+
+=== predict js-filter
+explain: filter() keeps the items where the function returns true.
+wrong: [ 1, 3, 5 ] | [ true, false ] | [ 0, 2, 4, 6 ]
+---
+console.log([1, 2, 3, 4, 5, 6].filter(n => n % 2 === 0));
+
+=== predict js-reduce
+explain: reduce() carries a running total from item to item, starting at 0.
+wrong: [ 1, 3, 6 ] | 123 | 3
+ref: mdn | Array.prototype.reduce() | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce
+---
+console.log([1, 2, 3].reduce((sum, n) => sum + n, 0));
+
+=== predict js-find
+explain: find() returns the first matching item (or undefined).
+wrong: 3 | [ 12, 30 ] | true
+ref: mdn | Array.prototype.find() | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find
+---
+console.log([3, 12, 30].find(n => n > 10));
+
+=== predict js-some-every
+explain: some() needs one match; every() needs all of them.
+wrong: false true | true true | false false
+---
+const xs = [0, 1, 2];
+console.log(xs.some(n => n > 1), xs.every(n => n > 1));
+
+=== predict js-map-index
+explain: map's callback also gets the index as its second argument.
+wrong: [ 'a', 'b' ] | [ '1a', '2b' ] | [ 0, 1 ]
+---
+console.log(["a", "b"].map((x, i) => i + x));
+
+=== predict js-chain
+explain: Methods can be chained: keep the evens, then double them.
+wrong: [ 2, 4 ] | [ 2, 6, 10 ] | [ 1, 2, 3, 4 ]
+---
+console.log([1, 2, 3, 4].filter(n => n % 2 === 0).map(n => n * 2));
+
+=== predict js-foreach-returns
+explain: forEach() always returns undefined — use map() to build an array.
+wrong: [ 2, 4 ] | [ 1, 2 ] | null
+---
+console.log([1, 2].forEach(n => n * 2));
+
+=== predict js-flat
+explain: flat() removes one level of nesting.
+wrong: [ [ 1, 2 ], [ 3 ] ] | [ 1, [ 2, 3 ] ] | 3
+---
+console.log([[1, 2], [3]].flat());
+
+=== predict js-max-spread
+explain: Math.max takes separate numbers, so spread the array into it.
+wrong: NaN | [ 4, 9, 2 ] | 2
+---
+console.log(Math.max(...[4, 9, 2]));
+
+=== predict js-sum-strings
+explain: Without a start value, reduce starts from the first item — here a string — so + joins text.
+wrong: 6 | NaN | 123
+---
+console.log(["1", 2, 3].reduce((a, b) => a + b));
+
+=== fill js-fill-filter
+task: Keep only the words longer than 2 letters.
+answer: filter
+wrong: map | select | where
+expect: [ 'tree', 'sky' ]
+---
+console.log(["a", "tree", "to", "sky"].___(w => w.length > 2));
+
+=== fill js-fill-map
+task: Make a new array with each name in capitals.
+answer: map
+wrong: forEach | each | filter
+expect: [ 'ANN', 'BO' ]
+---
+console.log(["ann", "bo"].___(s => s.toUpperCase()));
+
+=== order js-order-pipeline
+task: Take the scores, keep the passing ones (50+), and print their total.
+expect: 150
+---
+const scores = [40, 70, 80, 10];
+const passing = scores.filter(s => s >= 50);
+const total = passing.reduce((a, b) => a + b, 0);
+console.log(total);
+
+=== bug js-bug-foreach-collect
+task: This should print [ 2, 4, 6 ].
+expect: [ 2, 4, 6 ]
+bug: 1
+fix: const doubled = [1, 2, 3].map(n => n * 2);
+why: forEach() returns undefined; map() returns the new array.
+---
+const doubled = [1, 2, 3].forEach(n => n * 2);
+console.log(doubled);
+
+=== bug js-bug-reduce-start
+task: This should print 0 for an empty list.
+expect: 0
+bug: 1
+fix: const total = [].reduce((a, b) => a + b, 0);
+why: reduce() on an empty array with no start value throws a TypeError; give it 0.
+---
+const total = [].reduce((a, b) => a + b);
+console.log(total);
+
+=== write js-write-lengths
+task: Write lengths(words) that returns an array with the length of each word (use map).
+---
+function lengths(words) {
+  return words.map(w => w.length);
+}
+--- tests
+if (JSON.stringify(lengths(["a", "bcd"])) !== "[1,3]") throw new Error('lengths(["a","bcd"]) should be [1,3]');
+if (lengths([]).length !== 0) throw new Error("lengths([]) should be []");
+
+=== write js-write-sum-positive
+task: Write sumPositive(xs) that returns the sum of only the numbers greater than 0.
+---
+function sumPositive(xs) {
+  return xs.filter(x => x > 0).reduce((a, b) => a + b, 0);
+}
+--- tests
+if (sumPositive([3, -1, 0, 5]) !== 8) throw new Error("should be 8");
+if (sumPositive([-2]) !== 0) throw new Error("should be 0");

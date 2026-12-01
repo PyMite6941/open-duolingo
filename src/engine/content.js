@@ -44,7 +44,7 @@ function courseId(learn, from) {
 }
 
 function parseCourseId(id) {
-  const m = /^([a-z]{3})_from_([a-z]{3})$/.exec(id || '');
+  const m = /^([a-z][a-z0-9]{0,11})_from_([a-z]{3})$/.exec(id || ''); // spoken: ISO 639-3; code: python, rust, …
   return m ? { learn: m[1], from: m[2] } : null;
 }
 
@@ -63,12 +63,14 @@ function getCourse(id) {
   if (!parsed) return null;
   const pair = pairFor(parsed.learn, parsed.from);
   if (!pair) return null;
+  if (pair.mode === 'code' && parsed.learn !== pair.pair[0]) return null; // code courses run one way only
   const items = usableItems(pair, parsed.learn, parsed.from);
   const itemById = new Map(items.map(i => [i.id, i]));
   const skills = [...pair.skills].sort((a, b) => a.order - b.order);
   return {
     id, learn: parsed.learn, from: parsed.from, pairId: pair.id, mode: pair.mode,
-    title: `${lang(parsed.learn)?.name} for ${lang(parsed.from)?.name} speakers`,
+    title: pair.mode === 'code' ? `${lang(parsed.learn)?.name} (explained in ${lang(parsed.from)?.name})` : `${lang(parsed.learn)?.name} for ${lang(parsed.from)?.name} speakers`,
+    type: pair.mode === 'code' ? 'code' : 'spoken',
     learnLang: lang(parsed.learn), fromLang: lang(parsed.from),
     skills, lessons: pair.lessons, items, itemById,
     sources: load().sources.filter(s => pair.sources.includes(s.id) || items.some(i => i.source?.id === s.id)),
@@ -84,9 +86,9 @@ function listCourses() {
   const out = [];
   for (const pair of Object.values(pairs)) {
     const [a, b] = pair.pair;
-    for (const [learn, from] of [[a, b], [b, a]]) {
+    for (const [learn, from] of pair.mode === 'code' ? [[a, b]] : [[a, b], [b, a]]) {
       const items = usableItems(pair, learn, from);
-      out.push({
+      out.push({ type: pair.mode === 'code' ? 'code' : 'spoken',
         id: courseId(learn, from), learn, from, pairId: pair.id, mode: pair.mode,
         learnName: lang(learn)?.name, fromName: lang(from)?.name, regions: lang(learn === 'eng' ? from : learn)?.regions || [],
         items: items.length, skills: pair.skills.length, coverage: coverage(items.length),

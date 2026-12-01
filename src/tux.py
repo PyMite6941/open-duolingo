@@ -156,6 +156,8 @@ def run_exercise(ex, settings, index, total):
         print("   " + dim(ex["hint"]["text"]))
     start = time.time()
     t = ex["type"]
+    if t.startswith("code_"):
+        return run_code_exercise(ex, start)
     if ex.get("options"):
         for i, o in enumerate(ex["options"]):
             print(f"   {i + 1}) {show_text(o, settings)}")
@@ -191,6 +193,68 @@ def run_exercise(ex, settings, index, total):
     hint = " (characters or pinyin)" if lang == "cmn" else ""
     v = ask(f"   type your answer{hint} > ", "")
     return convert_offer(lang, v), int((time.time() - start) * 1000)
+
+
+def print_code(text):
+    print(dim("   ┌" + "─" * 40))
+    for line in text.split("\n"):
+        print(dim("   │ ") + line)
+    print(dim("   └" + "─" * 40))
+
+
+def read_block(prompt, end_on_blank):
+    """Several lines of input. Output answers end on an empty line; code ends on a line with just '.'."""
+    print(dim(f"   {prompt}"))
+    lines = []
+    while True:
+        try:
+            line = input("   | ")
+        except EOFError:
+            raise KeyboardInterrupt
+        if (end_on_blank and line == "" and lines) or (not end_on_blank and line.strip() == "."):
+            break
+        lines.append(line)
+    return "\n".join(lines)
+
+
+def run_code_exercise(ex, start):
+    ms = lambda: int((time.time() - start) * 1000)
+    if ex.get("bugPick"):
+        for o in ex["options"]:
+            print(f"   {dim(str(o['line']).rjust(2))}  {o['text']}")
+        valid = {str(o["line"]): o["id"] for o in ex["options"]}
+        while True:
+            v = ask("   line number > ", "")
+            if v in valid:
+                return valid[v], ms()
+            print(dim("   type the number of the line with the bug"))
+    if ex.get("code"):
+        print_code(ex["code"]["text"])
+    if ex.get("options"):
+        for i, o in enumerate(ex["options"]):
+            print(f"   {i + 1}) {o['text']}")
+        while True:
+            v = ask("   > ", "")
+            if v.isdigit() and 1 <= int(v) <= len(ex["options"]):
+                return ex["options"][int(v) - 1]["id"], ms()
+            print(dim("   type the number of your answer"))
+    if ex.get("tiles"):
+        tiles = ex["tiles"]
+        for i, line in enumerate(tiles):
+            print(f"   {dim(str(i + 1).rjust(2))}: {line}")
+        while True:
+            parts = ask("   line numbers in order (e.g. 3 1 2) > ", "").split()
+            if parts and all(p.isdigit() and 1 <= int(p) <= len(tiles) for p in parts):
+                return [tiles[int(p) - 1] for p in parts], ms()
+    if ex.get("answerKind") == "output":
+        return read_block("type exactly what it prints (empty line to finish)", True), ms()
+    if ex.get("editor"):
+        print(dim("   tests:"))
+        print_code(ex.get("tests", ""))
+        print(dim("   (the terminal checks against the answer key; the web app runs your code against the tests)"))
+        code = read_block("write your code (a line with just . to finish)", False)
+        return {"code": code, "run": {"ran": False}}, ms()
+    return ask("   > ", ""), ms()
 
 
 def convert_offer(lang, typed):

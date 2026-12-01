@@ -1,0 +1,148 @@
+@skill objects | Objects, Map and Set | A2
+@ref mdn | Working with objects | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects
+
+=== predict js-obj-dot
+explain: obj.key reads a property.
+wrong: age | { age: 31 } | undefined
+---
+const person = { name: "Ada", age: 31 };
+console.log(person.age);
+
+=== predict js-obj-bracket
+explain: obj[key] reads a property whose name is in a variable.
+wrong: key | undefined | name
+---
+const person = { name: "Ada" };
+const key = "name";
+console.log(person[key]);
+
+=== predict js-obj-missing
+explain: A missing property is undefined, not an error.
+wrong: null | error | 0
+---
+const o = { a: 1 };
+console.log(o.b);
+
+=== predict js-obj-add
+explain: Assigning to a new key adds it.
+wrong: { a: 1 } | { b: 2 } | 2
+---
+const o = { a: 1 };
+o.b = 2;
+console.log(o);
+
+=== predict js-obj-keys
+explain: Object.keys() lists the property names.
+wrong: [ 1, 2 ] | [ [ 'x', 1 ], [ 'y', 2 ] ] | 2
+---
+console.log(Object.keys({ x: 1, y: 2 }));
+
+=== predict js-obj-entries
+explain: Object.entries() gives [key, value] pairs to loop over.
+wrong: x\ny | 1\n2 | x 1 y 2
+---
+for (const [k, v] of Object.entries({ x: 1, y: 2 })) {
+  console.log(k, v);
+}
+
+=== predict js-in
+explain: in checks whether an object has a property name.
+wrong: false | 1 | undefined
+---
+console.log("a" in { a: 1 });
+
+=== predict js-obj-compare
+explain: Objects are compared by identity: two separate objects are never ===.
+wrong: true | undefined | error
+---
+console.log({ a: 1 } === { a: 1 });
+
+=== predict js-map
+explain: A Map holds key/value pairs; .get() reads, .size counts.
+wrong: 2 1 | undefined 2 | 1 1
+ref: mdn | Map | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
+---
+const m = new Map();
+m.set("a", 1).set("b", 2);
+console.log(m.get("a"), m.size);
+
+=== predict js-set
+explain: A Set keeps one copy of each value.
+wrong: 5 | 2 | 4
+ref: mdn | Set | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set
+---
+console.log(new Set([1, 2, 2, 3, 3]).size);
+
+=== predict js-json
+explain: JSON.stringify turns an object into JSON text.
+wrong: { a: 1 } | {a:1} | [object Object]
+ref: mdn | JSON.stringify() | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify
+---
+console.log(JSON.stringify({ a: 1 }));
+
+=== predict js-json-parse
+explain: JSON.parse turns JSON text back into a value.
+wrong: '{"n": 5}' | undefined | n
+ref: mdn | JSON.parse() | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse
+---
+console.log(JSON.parse('{"n": 5}').n);
+
+=== fill js-fill-keys
+task: Get the list of property names.
+answer: keys
+wrong: names | props | values
+expect: [ 'x', 'y' ]
+---
+console.log(Object.___({ x: 1, y: 2 }));
+
+=== fill js-fill-new-set
+task: Remove duplicates by putting the values in a Set.
+answer: Set
+wrong: List | Unique | Array
+expect: 3
+---
+console.log(new ___([1, 1, 2, 3]).size);
+
+=== order js-order-count
+task: Count how often each word appears, then print the count for "a".
+expect: 2
+---
+const counts = {};
+for (const w of ["a", "b", "a"]) {
+  counts[w] = (counts[w] || 0) + 1;
+}
+console.log(counts.a);
+
+=== bug js-bug-dot-variable
+task: This should print Ada.
+expect: Ada
+bug: 3
+fix: console.log(person[key]);
+why: person.key looks for a property literally called "key"; use person[key] to use the variable's value.
+---
+const person = { name: "Ada" };
+const key = "name";
+console.log(person.key);
+
+=== bug js-bug-map-brackets
+task: This should print 1.
+expect: 1
+bug: 3
+fix: console.log(m.get("a"));
+why: Map entries are read with .get(); m["a"] looks for an ordinary property and finds nothing.
+---
+const m = new Map();
+m.set("a", 1);
+console.log(m["a"]);
+
+=== write js-write-invert
+task: Write invert(obj) that swaps keys and values, so { a: "x" } becomes { x: "a" }.
+---
+function invert(obj) {
+  const out = {};
+  for (const [k, v] of Object.entries(obj)) out[v] = k;
+  return out;
+}
+--- tests
+const r = invert({ a: "x", b: "y" });
+if (r.x !== "a" || r.y !== "b") throw new Error("invert should swap keys and values");

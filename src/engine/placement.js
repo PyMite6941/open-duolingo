@@ -17,7 +17,7 @@ function start(course) {
 
 function pickType(course, item, caps) {
   const types = ex.availableTypes(course, item, { ...caps, tts: false });
-  return types.includes('word_bank') ? 'word_bank' : 'mc_target';
+  return types.includes('word_bank') ? 'word_bank' : types.includes('mc_target') ? 'mc_target' : types[0];
 }
 
 function next(course, state, rng = Math.random, caps = {}) {

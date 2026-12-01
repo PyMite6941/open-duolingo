@@ -140,6 +140,9 @@ const EXPLANATIONS = {
   wrong_choice: 'That option does not match.',
   meaning: 'The meaning is different from the expected answer.',
   typo: 'Accepted — watch the spelling.',
+  wrong_output: 'The program prints something different.',
+  wrong_order: 'Those lines would not run in that order.',
+  tests_failed: 'The code does not pass the tests yet.',
 };
 
 module.exports = { normalize, tokens, checkText, classify, levenshtein, stripMarks, EXPLANATIONS, NO_SPACE_LANGS };

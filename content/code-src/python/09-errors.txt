@@ -1,0 +1,184 @@
+@skill errors | Errors and exceptions | B1
+@ref python-docs | Tutorial 8: Errors and exceptions | https://docs.python.org/3/tutorial/errors.html
+
+=== predict py-try-except
+explain: The division fails, so the except block runs instead.
+wrong: 0 | inf | ZeroDivisionError
+---
+try:
+    print(1 / 0)
+except ZeroDivisionError:
+    print("cannot divide by zero")
+
+=== predict py-try-int
+explain: int("abc") raises ValueError, which is caught.
+wrong: abc | 0 | ValueError
+---
+try:
+    n = int("abc")
+except ValueError:
+    n = -1
+print(n)
+
+=== predict py-finally
+explain: finally runs whether or not there was an error.
+wrong: try | done | try\nerror\ndone
+---
+try:
+    print("try")
+finally:
+    print("done")
+
+=== predict py-else-clause
+explain: else on a try runs only when no exception happened.
+wrong: ok | ok\nfailed | fine
+---
+try:
+    x = 2
+except Exception:
+    print("failed")
+else:
+    print("ok", x)
+
+=== predict py-raise
+explain: raise throws an exception; except catches it and str(e) is the message.
+wrong: ValueError | error | too big!
+---
+try:
+    raise ValueError("too big")
+except ValueError as e:
+    print(e)
+
+=== predict py-exc-order
+explain: Only the first matching except runs; KeyError is a subclass of LookupError.
+wrong: key | lookup\nkey | error
+---
+try:
+    {}["x"]
+except LookupError:
+    print("lookup")
+except KeyError:
+    print("key")
+
+=== predict py-exc-type
+explain: type(e).__name__ is the name of the exception class.
+wrong: 3 | list index out of range | Exception
+---
+try:
+    [1, 2][3]
+except Exception as e:
+    print(type(e).__name__)
+
+=== predict py-exc-after
+explain: After the except block finishes, the program carries on below it.
+wrong: a | a\nb | b\nc
+---
+try:
+    print("a")
+    int("x")
+    print("b")
+except ValueError:
+    pass
+print("c")
+
+=== fill py-fill-except
+task: Catch the error so the program prints oops.
+answer: except
+wrong: catch | rescue | error
+expect: oops
+---
+try:
+    int("x")
+___ ValueError:
+    print("oops")
+
+=== fill py-fill-raise
+task: Signal an error when the age is negative.
+answer: raise
+wrong: throw | error | panic
+expect: bad age
+---
+def check(age):
+    if age < 0:
+        ___ ValueError("bad age")
+try:
+    check(-1)
+except ValueError as e:
+    print(e)
+
+=== order py-order-safe-int
+task: Turn text into a number, or use 0 when it isn't one, then print it.
+expect: 0
+---
+text = "seven"
+try:
+    n = int(text)
+except ValueError:
+    n = 0
+print(n)
+
+=== bug py-bug-bare-name
+task: This should print missing.
+expect: missing
+bug: 3
+fix: except KeyError:
+why: Looking up a missing dictionary key raises KeyError, not IndexError, so this except never matches.
+---
+try:
+    {"a": 1}["b"]
+except IndexError:
+    print("missing")
+
+=== bug py-bug-finally-indent
+task: This should print 2 then end.
+expect: 2\nend
+bug: 2
+fix:     print(4 // 2)
+why: Code inside try must be indented under it.
+---
+try:
+print(4 // 2)
+finally:
+    print("end")
+
+=== write py-write-safe-div
+task: Write safe_div(a, b) that returns a / b, or None if b is zero (use try/except).
+---
+def safe_div(a, b):
+    try:
+        return a / b
+    except ZeroDivisionError:
+        return None
+--- tests
+assert safe_div(6, 3) == 2
+assert safe_div(1, 0) is None
+
+=== write py-write-parse
+task: Write parse_ints(items) that converts each string to int, skipping the ones that aren't numbers.
+---
+def parse_ints(items):
+    out = []
+    for s in items:
+        try:
+            out.append(int(s))
+        except ValueError:
+            pass
+    return out
+--- tests
+assert parse_ints(["1", "x", "3"]) == [1, 3]
+assert parse_ints([]) == []
+
+=== write py-write-require
+task: Write require_positive(n) that returns n, or raises ValueError if n is 0 or less.
+---
+def require_positive(n):
+    if n <= 0:
+        raise ValueError("must be positive")
+    return n
+--- tests
+assert require_positive(3) == 3
+try:
+    require_positive(0)
+    raise AssertionError("no error raised")
+except ValueError:
+    pass

@@ -23,8 +23,20 @@ function canTile(course, item) {
   return course.learnLang.segment !== 'none' && Array.isArray(toks) && toks.length >= 2 && toks.length <= 12;
 }
 
+const CODE_TYPES = {
+  predict: ['code_predict_mc', 'code_predict'],
+  fill: ['code_fill'],
+  order: ['code_order'],
+  bug: ['code_bug'],
+  write: ['code_write'],
+};
+
 // Which exercise types are possible for this item in this course on this interface.
 function availableTypes(course, item, caps = {}) {
+  if (CODE_TYPES[item.kind]) {
+    const t = CODE_TYPES[item.kind];
+    return caps.typing === false ? t.filter(x => x !== 'code_predict') : t;
+  }
   const types = ['mc_meaning', 'mc_target', 'translate_to_l1'];
   if (caps.typing !== false) types.push('translate_to_target');
   if (canTile(course, item)) {
@@ -156,8 +168,47 @@ function typed(course, item, type) {
   };
 }
 
+// ---- programming exercises. `code` is shown as a block; options/tiles are monospace.
+function codeBody(course, item, type, rng) {
+  const lang = course.learn;
+  const c = item.code;
+  const block = text => ({ lang, text });
+  if (type === 'code_predict_mc' || type === 'code_predict') {
+    const base = { instruction: 'What does this program print?', code: block(c.source) };
+    if (type === 'code_predict') {
+      return { ...base, answerKind: 'output', key: { kind: 'output', accepted: [c.output], display: c.output, note: c.explain } };
+    }
+    const pool = c.wrong.length >= 2 ? c.wrong : c.wrong.concat(distractors(course, item, 'code', lang, 6, rng)
+      .filter(o => o.kind === 'predict').map(o => o.code.output).filter(o => o !== c.output));
+    const opts = shuffle([c.output, ...shuffle([...new Set(pool)], rng).slice(0, 3)], rng).map((t, i) => ({ id: `o${i}`, text: t, mono: true }));
+    return { ...base, options: opts, key: { kind: 'choice', optionId: opts.find(o => o.text === c.output).id, display: c.output, note: c.explain } };
+  }
+  if (type === 'code_fill') {
+    const opts = shuffle([c.answer, ...shuffle(c.wrong, rng).slice(0, 3)], rng).map((t, i) => ({ id: `o${i}`, text: t, mono: true }));
+    return { instruction: 'Fill in the blank', prompt: { text: item.text.eng, lang: course.from }, code: block(c.source), options: opts,
+      key: { kind: 'choice', optionId: opts.find(o => o.text === c.answer).id, display: item.text[lang] } };
+  }
+  if (type === 'code_order') {
+    return { instruction: 'Put the lines in order', prompt: { text: item.text.eng, lang: course.from }, tiles: shuffle(c.lines, rng), joiner: '\n', codeLines: true,
+      key: { kind: 'lines', accepted: [c.lines.join('\n'), ...c.alt], display: c.lines.join('\n') } };
+  }
+  if (type === 'code_bug') {
+    const opts = c.lines.map((t, i) => ({ id: `L${i + 1}`, text: t, mono: true, line: i + 1 })).filter(o => o.text.trim());
+    return { instruction: 'Which line has the bug?', prompt: { text: item.text.eng, lang: course.from }, code: block(c.lines.join('\n')), options: opts, bugPick: true,
+      key: { kind: 'choice', optionId: `L${c.bug}`, display: `Line ${c.bug}: ${c.fix.trim()}`, note: c.why } };
+  }
+  // code_write: tests go to the browser, which runs them; the server keeps the reference solution.
+  return { instruction: 'Write the code', prompt: { text: item.text.eng, lang: course.from }, editor: { lang, starter: c.starter || '' }, tests: c.tests,
+    key: { kind: 'code', lang, accepted: c.accept, display: c.solution } };
+}
+
 function build(course, item, type, rng = Math.random, meta = {}) {
   let body;
+  if (type.startsWith('code_')) {
+    body = codeBody(course, item, type, rng);
+    return { id: exId(), type, itemId: item.id, skill: item.skill, kind: item.kind, ...meta, ...body,
+      reveal: { learn: { text: item.text[course.learn], lang: course.learn }, from: { text: item.text.eng, lang: course.from }, source: item.source, license: item.license } };
+  }
   if (type === 'mc_meaning' || type === 'mc_target' || type === 'listen_mc') body = mc(course, item, type, rng);
   else if (type === 'word_bank' || type === 'order') body = tileExercise(course, item, type, rng);
   else if (type === 'fill_blank') body = fillBlank(course, item, rng);

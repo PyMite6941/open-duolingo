@@ -1,0 +1,163 @@
+@skill functions | Functions | B1
+@ref python-docs | Tutorial 4.7–4.9: Defining functions | https://docs.python.org/3/tutorial/controlflow.html#defining-functions
+
+=== predict py-fn-return
+explain: return sends a value back to the caller.
+wrong: add | 2 3 | None
+---
+def add(a, b):
+    return a + b
+print(add(2, 3))
+
+=== predict py-fn-no-return
+explain: A function without return gives back None.
+wrong: 5 | (nothing) | 0
+---
+def nothing():
+    x = 5
+print(nothing())
+
+=== predict py-fn-default
+explain: A default value is used when the argument is left out.
+wrong: Hello, ! | Hi, Sam | error
+---
+def greet(name, greeting="Hello"):
+    return f"{greeting}, {name}"
+print(greet("Sam"))
+
+=== predict py-fn-keyword
+explain: Keyword arguments are matched by name, not position.
+wrong: 3 | 5 | 0.6
+---
+def divide(a, b):
+    return a // b
+print(divide(b=3, a=10))
+
+=== predict py-fn-scope
+explain: Assigning inside a function makes a new local x; the outer x is unchanged.
+wrong: 2 | 1\n1 | 2\n2
+---
+x = 1
+def change():
+    x = 2
+    return x
+print(change())
+print(x)
+
+=== predict py-fn-args
+explain: *args collects any number of positional arguments into a tuple.
+wrong: 3 | (1, 2, 3) | 1
+---
+def total(*args):
+    return sum(args)
+print(total(1, 2, 3))
+
+=== predict py-fn-kwargs
+explain: **kwargs collects keyword arguments into a dictionary.
+wrong: ['a', 'b'] | {a: 1, b: 2} | 2
+---
+def show(**kwargs):
+    return kwargs
+print(show(a=1, b=2))
+
+=== predict py-lambda
+explain: A lambda is a small function written in one expression.
+wrong: x * 2 | 5 | 25
+---
+double = lambda x: x * 2
+print(double(5))
+
+=== predict py-sort-key
+explain: key=len sorts by length instead of alphabetically.
+wrong: ['bb', 'a', 'ccc'] | ['ccc', 'bb', 'a'] | ['a', 'ccc', 'bb']
+---
+print(sorted(["ccc", "a", "bb"], key=len))
+
+=== predict py-fn-early-return
+explain: return ends the function immediately.
+wrong: one\ntwo | two | None
+---
+def f():
+    return "one"
+    return "two"
+print(f())
+
+=== predict py-mutable-default
+explain: A default list is created once and shared between calls — a classic surprise.
+wrong: [1]\n[1] | [1]\n[2] | [1, 1]\n[1, 1]
+---
+def add_item(item, bucket=[]):
+    bucket.append(item)
+    return bucket
+print(add_item(1))
+print(add_item(1))
+
+=== fill py-fill-def
+task: Start the definition of a function called square.
+answer: def
+wrong: function | fn | func
+expect: 16
+---
+___ square(n):
+    return n * n
+print(square(4))
+
+=== fill py-fill-return
+task: Send the result back so it can be printed.
+answer: return
+wrong: print | yield back | give
+expect: 7
+---
+def plus_two(n):
+    ___ n + 2
+print(plus_two(5))
+
+=== order py-order-fn
+task: Define is_even(n), then print whether 4 is even.
+expect: True
+---
+def is_even(n):
+    return n % 2 == 0
+print(is_even(4))
+
+=== bug py-bug-print-not-return
+task: This should print 9.
+expect: 9
+bug: 2
+fix:     return n * n
+why: The function printed the value but returned None, so the caller got None.
+---
+def square(n):
+    print(n * n)
+result = square(3)
+print(result)
+
+=== bug py-bug-missing-arg
+task: This should print 12.
+expect: 12
+bug: 3
+fix: print(area(3, 4))
+why: area takes two arguments; calling it with one raises a TypeError.
+---
+def area(w, h):
+    return w * h
+print(area(3))
+
+=== write py-write-clamp
+task: Write clamp(x, low, high) that returns x limited to the range low..high.
+---
+def clamp(x, low, high):
+    return max(low, min(x, high))
+--- tests
+assert clamp(5, 0, 10) == 5
+assert clamp(-3, 0, 10) == 0
+assert clamp(99, 0, 10) == 10
+
+=== write py-write-apply-twice
+task: Write twice(f, x) that returns f(f(x)).
+---
+def twice(f, x):
+    return f(f(x))
+--- tests
+assert twice(lambda n: n + 3, 1) == 7
+assert twice(str.upper, "a") == "A"

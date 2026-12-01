@@ -41,6 +41,7 @@ function loadVoices() {
   speechSynthesis.onvoiceschanged = set;
 }
 function hasVoice(bcp47) {
+  if (!bcp47) return false; // programming languages have no voice
   const prefix = (bcp47 || '').split('-')[0].toLowerCase();
   return state.voices.some(v => v.lang.toLowerCase().replace('_', '-').startsWith(prefix));
 }
@@ -112,7 +113,7 @@ routes.onboard = async () => {
         <div class="grid">${avail.map(c => html`
           <button class="choice ${o.courseId === c.id ? 'sel' : ''}" data-course="${c.id}">
             <strong>${esc(c.learnName)}</strong> <span class="muted small">${esc(langMeta(c.learn).native)}</span><br>
-            <span class="badge ${c.coverage}">${c.coverage}</span> <span class="muted small">${c.items} items · ${c.mode === 'curriculum' ? 'structured course' : 'auto-built'}</span>
+            <span class="badge ${c.coverage}">${c.coverage}</span> <span class="muted small">${c.items} items · ${c.type === 'code' ? 'programming' : c.mode === 'curriculum' ? 'structured course' : 'auto-built'}</span>
           </button>`).join('')}</div>
       </div>
       <div class="card"><h3>3 · My goal</h3>
@@ -474,7 +475,42 @@ function attachTyping(root, onChange) {
   return { value: () => input.value, finalize: () => { commit(); render(); }, focus: () => input.focus() };
 }
 
+// ------------------------------------------------------------------------------ code exercises
+function codeBlock(c, { numbered = false } = {}) {
+  const lines = c.text.split('\n');
+  return `<pre class="code" data-lang="${esc(c.lang)}"><code>${lines.map((l, i) => numbered
+    ? `<span class="ln">${i + 1}</span>${esc(l)}` : esc(l)).join('\n')}</code></pre>`;
+}
+
+/** Monospace editor: Tab indents, Enter keeps the indentation, Ctrl+Enter = check. */
+function attachEditor(ta, onChange) {
+  ta.addEventListener('keydown', e => {
+    const { selectionStart: s, selectionEnd: t, value: v } = ta;
+    if (e.key === 'Tab') {
+      e.preventDefault();
+      ta.setRangeText('    ', s, t, 'end');
+      onChange(ta.value);
+    } else if (e.key === 'Enter' && !e.ctrlKey && !e.metaKey) {
+      e.preventDefault();
+      const lineStart = v.lastIndexOf('\n', s - 1) + 1;
+      const indent = /^[ \t]*/.exec(v.slice(lineStart, s))[0] + (/[:{(\[]\s*$/.test(v.slice(lineStart, s)) ? '    ' : '');
+      ta.setRangeText('\n' + indent, s, t, 'end');
+      onChange(ta.value);
+    }
+    e.stopPropagation(); // plain Enter inside the editor never checks the answer
+    if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) document.getElementById('check')?.click();
+  });
+  ta.addEventListener('input', () => onChange(ta.value));
+}
+
+function runOutput(res) {
+  if (!res) return '';
+  if (!res.ran) return `<div class="run-out muted small">${esc(res.error || 'Not run.')}</div>`;
+  return `<pre class="run-out ${res.passed ? 'ok' : 'no'}">${esc(res.stdout || '')}${res.error ? `${res.stdout ? '\n' : ''}⚠ ${esc(res.error)}` : res.stdout ? '' : '(no output)'}</pre>`;
+}
+
 function optionText(o) {
+  if (o.mono) return `${o.line ? `<span class="ln">${o.line}</span>` : ''}<code class="mono">${esc(o.text) || '&nbsp;'}</code>`;
   const m = langMeta(o.lang);
   return `<span lang="${m.bcp47}" dir="${m.rtl ? 'rtl' : 'ltr'}">${esc(o.text)}</span>${o.translit && state.me.settings.showTranslit ? ` <span class="translit small">${esc(o.translit)}</span>` : ''}`;
 }
@@ -491,7 +527,25 @@ function runExercise(ex, opts) {
   const tagHtml = ex.isNew ? '<span class="tag new">new</span>' : ex.retryOf ? '<span class="tag">retry</span>' : ex.mode === 'weak' ? '<span class="tag">tricky one</span>' : '';
   let body = '';
 
-  if (ex.options) {
+  const codeHtml = ex.code ? codeBlock(ex.code, { numbered: !!ex.bugPick }) : '';
+  if (ex.type?.startsWith('code_')) {
+    const lead = `${ex.prompt ? `<p class="task">${esc(ex.prompt.text)}</p>` : ''}${codeHtml}`;
+    if (ex.options) {
+      body = `${lead}<div class="${ex.bugPick ? 'lines-pick' : ''}" style="margin-top:12px">${ex.options.map((o, k) => `<button class="choice mono-choice" data-opt="${o.id}">${ex.bugPick ? '' : `<span class="k">${k + 1}</span> `}${optionText(o)}</button>`).join('')}</div>`;
+    } else if (ex.tiles) {
+      body = `${lead}<div class="answer-line code-lines" id="line" aria-label="Your program"></div>
+        <div class="bank code-lines">${ex.tiles.map((t, k) => `<button class="tile code-tile" data-tile="${k}"><code>${esc(t)}</code></button>`).join('')}</div>`;
+    } else if (ex.answerKind === 'output') {
+      body = `${lead}<label class="small muted" for="out">Exactly what it prints:</label><textarea id="out" class="code-input" rows="3" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>`;
+    } else if (ex.editor) {
+      const runnable = Runners.available(ex.editor.lang);
+      body = `${lead}<textarea id="editor" class="code-input editor" rows="8" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Your code">${esc(ex.editor.starter)}</textarea>
+        <div class="row" style="margin-top:8px">${runnable ? '<button class="btn small" id="run">▶ Run</button>' : ''}
+          <span class="muted small">${runnable ? 'Runs in your browser. Check also runs the tests.' : 'This language can’t run in the browser yet — your code is compared with the answer key.'}</span></div>
+        <details class="small" style="margin-top:6px"><summary>Tests</summary>${codeBlock({ lang: ex.editor.lang, text: ex.tests })}</details>
+        <div id="run-out"></div>`;
+    }
+  } else if (ex.options) {
     body = (ex.type === 'fill_blank' ? `${promptBlock(ex.prompt)}${ex.hint ? `<div class="hint">${esc(ex.hint.text)}</div>` : ''}` : promptBlock(ex.prompt)) +
       `<div style="margin-top:14px">${ex.options.map((o, k) => `<button class="choice" data-opt="${o.id}"><span class="k">${k + 1}</span> ${optionText(o)}</button>`).join('')}</div>`;
   } else if (ex.tiles) {
@@ -521,7 +575,33 @@ function runExercise(ex, opts) {
   const checkBtn = $('#check');
   const ready = ok => { checkBtn.disabled = !ok; };
 
-  if (ex.options) {
+  let editorRun = null;
+  if (ex.answerKind === 'output') {
+    const out = $('#out');
+    out.focus();
+    out.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.ctrlKey) e.stopPropagation(); else if (e.key === 'Enter') { e.preventDefault(); checkBtn.click(); } });
+    out.oninput = () => { answer = out.value; ready(out.value.trim().length > 0); };
+  } else if (ex.editor) {
+    const ta = $('#editor');
+    attachEditor(ta, v => { answer = { code: v }; ready(v.trim().length > 0); });
+    ta.focus();
+    const runBtn = $('#run');
+    if (runBtn) runBtn.onclick = async () => {
+      runBtn.disabled = true;
+      $('#run-out').innerHTML = `<div class="muted small">${Runners.needsDownload(ex.editor.lang) ? 'Downloading the Python runtime (first time only, ~10 MB)…' : 'Running…'}</div>`;
+      const res = await Runners.run(ex.editor.lang, ta.value);
+      $('#run-out').innerHTML = runOutput(res);
+      runBtn.disabled = false;
+    };
+    // Check = run the tests in the browser, then report the result to the server.
+    editorRun = async () => {
+      if (!Runners.available(ex.editor.lang)) return { code: ta.value, run: { ran: false } };
+      $('#run-out').innerHTML = `<div class="muted small">${Runners.needsDownload(ex.editor.lang) ? 'Downloading the Python runtime (first time only, ~10 MB)…' : 'Running the tests…'}</div>`;
+      const res = await Runners.run(ex.editor.lang, ta.value, { tests: ex.tests });
+      $('#run-out').innerHTML = runOutput(res);
+      return { code: ta.value, run: { ran: res.ran, passed: !!res.passed } };
+    };
+  } else if (ex.options) {
     view().querySelectorAll('[data-opt]').forEach(b => (b.onclick = () => {
       if (checked) return;
       view().querySelectorAll('[data-opt]').forEach(x => x.classList.remove('sel'));
@@ -562,7 +642,7 @@ function runExercise(ex, opts) {
       }
       left = null;
     }));
-  } else {
+  } else if (view().querySelector('.typing')) {
     const typing = attachTyping(view().querySelector('.typing'), v => { answer = v; ready(v.trim().length > 0); });
     typing.focus();
   }
@@ -570,7 +650,7 @@ function runExercise(ex, opts) {
   const onKey = e => {
     if (e.target.tagName === 'INPUT' && e.key !== 'Enter') return;
     if (e.key === 'Enter') { e.preventDefault(); checkBtn.disabled || checkBtn.click(); }
-    if (!checked && ex.options && /^[1-9]$/.test(e.key)) view().querySelectorAll('[data-opt]')[+e.key - 1]?.click();
+    if (!checked && ex.options && /^[1-9]$/.test(e.key)) (ex.bugPick ? view().querySelector(`[data-opt="L${e.key}"]`) : view().querySelectorAll('[data-opt]')[+e.key - 1])?.click();
   };
   document.addEventListener('keydown', onKey);
 
@@ -580,18 +660,21 @@ function runExercise(ex, opts) {
     checkBtn.disabled = true;
     const ms = Math.round(performance.now() - started);
     let fb;
+    if (editorRun) answer = await editorRun();
     try { fb = await opts.submit(answer, ms); } catch (e) { toast(e.message); checked = false; checkBtn.disabled = false; return; }
     const ok = fb.correct;
     let msg = '';
     if (!fb.quiet || !ok) {
-      const exp = ex.type === 'match' ? '' : `<div>Correct answer: <strong>${esc(fb.expected)}</strong></div>`;
+      const exp = ex.type === 'match' ? '' : ex.type?.startsWith('code_')
+        ? `<div>${ex.type === 'code_write' ? 'One solution' : ex.type.startsWith('code_predict') ? 'It prints' : 'Answer'}:</div>${codeBlock({ lang: ex.code?.lang || ex.editor?.lang || '', text: String(fb.expected ?? '') })}`
+        : `<div>Correct answer: <strong>${esc(fb.expected)}</strong></div>`;
       const learnSide = fb.reveal?.learn;
       const translit = learnSide?.translit && state.me.settings.showTranslit ? `<div class="translit">${esc(learnSide.text)} · ${esc(learnSide.translit)}</div>` : '';
       msg = html`<div class="feedback ${ok ? 'ok' : 'no'}">
         <h3>${ok ? (fb.typo ? 'Correct — check the spelling' : 'Correct!') : 'Not quite'}</h3>
         ${!ok && fb.explanation ? `<div>${esc(fb.explanation)}</div>` : ''}
         ${fb.note ? `<div class="small">${esc(fb.note)}</div>` : ''}
-        ${!ok || fb.typo ? exp : ''}${translit}
+        ${!ok || fb.typo || (ex.type === 'code_write' && ok) ? exp : ''}${translit}
         ${fb.retry ? '<div class="small muted">This one will come back at the end of the session.</div>' : ''}
         ${fb.reveal ? sourceLine(fb.reveal) : ''}
       </div>`;
@@ -608,7 +691,7 @@ function sourceLine(reveal) {
   const src = reveal.source;
   if (!src) return '';
   const refs = (src.refs || []).filter(r => r.url).map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.sentence ? `#${r.sentence}` : r.entry || 'source')}</a>${r.author ? ` by ${esc(r.author)}` : ''}`);
-  const name = { tatoeba: 'Tatoeba', 'cc-cedict': 'CC-CEDICT', user: 'Community' }[src.id] || src.id;
+  const name = { tatoeba: 'Tatoeba', 'cc-cedict': 'CC-CEDICT', user: 'Community', 'python-docs': 'Python docs', mdn: 'MDN', 'rust-book': 'Rust docs' }[src.id] || src.id;
   return `<div class="src">Source: ${name} ${refs.join(', ')} · ${esc(reveal.license || '')}</div>`;
 }
 
@@ -655,12 +738,12 @@ routes.courses = async () => {
   const enrolled = new Set(state.me.enrolled.map(e => e.courseId));
   const card = c => html`<div class="card">
       <div class="row spread"><strong>${esc(c.learnName)}</strong><span class="badge ${c.coverage}">${c.coverage}</span></div>
-      <div class="muted small">from ${esc(c.fromName)} · ${c.items} items · ${c.skills} skills · ${c.mode === 'curriculum' ? 'structured' : 'auto-built'}${c.reviewed ? ` · ${c.reviewed} reviewed` : ''}</div>
+      <div class="muted small">from ${esc(c.fromName)} · ${c.items} items · ${c.skills} skills · ${c.type === 'code' ? 'programming' : c.mode === 'curriculum' ? 'structured' : 'auto-built'}${c.reviewed ? ` · ${c.reviewed} reviewed` : ''}</div>
       <div class="row" style="margin-top:8px">${enrolled.has(c.id)
         ? `<button class="btn small" data-act="${c.id}">${state.me.activeCourse === c.id ? 'Current course' : 'Switch to'}</button>`
         : `<button class="btn small" data-enroll="${c.id}">Start this course</button>`}</div>
     </div>`;
-  const forward = state.courses.filter(c => c.from === 'eng');
+  const forward = state.courses.filter(c => c.from === 'eng' && c.type !== 'code');
   const reverse = state.courses.filter(c => c.learn === 'eng');
   view().innerHTML = html`
     <h1>Courses</h1>
@@ -670,6 +753,7 @@ routes.courses = async () => {
       const list = forward.filter(c => c.regions.includes(r));
       return list.length ? `<h2>${r[0].toUpperCase() + r.slice(1)}</h2><div class="grid">${list.map(card).join('')}</div>` : '';
     }).join('')}
+    ${state.courses.some(c => c.type === 'code') ? `<h2>Programming</h2><p class="muted small">Explained in English. Code runs in your browser, never on the server.</p><div class="grid">${state.courses.filter(c => c.type === 'code').map(card).join('')}</div>` : ''}
     <h2>Learn English from…</h2><div class="grid">${reverse.map(card).join('')}</div>
     <h2>Sources &amp; licenses</h2>
     ${sources.map(s => `<div class="card small"><strong>${esc(s.name)}</strong> · ${esc(s.license)} ${s.licenseUrl ? `(<a href="${esc(s.licenseUrl)}" target="_blank" rel="noopener">license</a>)` : ''}<br>${esc(s.attribution)}${s.url ? `<br><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a>` : ''}</div>`).join('')}`;

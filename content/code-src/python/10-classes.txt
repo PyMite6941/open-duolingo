@@ -1,0 +1,208 @@
+@skill classes | Classes and objects | B2
+@ref python-docs | Tutorial 9: Classes | https://docs.python.org/3/tutorial/classes.html
+
+=== predict py-class-attr
+explain: __init__ runs when the object is made and stores name on it.
+wrong: name | Dog | self.name
+---
+class Dog:
+    def __init__(self, name):
+        self.name = name
+d = Dog("Rex")
+print(d.name)
+
+=== predict py-class-method
+explain: Methods get the object as self, so self.n is this counter's value.
+wrong: 1 | 0 | None
+---
+class Counter:
+    def __init__(self):
+        self.n = 0
+    def tick(self):
+        self.n += 1
+c = Counter()
+c.tick()
+c.tick()
+print(c.n)
+
+=== predict py-class-separate
+explain: Each object has its own attributes.
+wrong: 2 2 | 1 1 | 2 1
+---
+class Box:
+    def __init__(self, v):
+        self.v = v
+a = Box(1)
+b = Box(2)
+print(a.v, b.v)
+
+=== predict py-class-str
+explain: print() uses __str__ to turn the object into text.
+wrong: <Point object> | Point | (x, y)
+---
+class Point:
+    def __init__(self, x, y):
+        self.x, self.y = x, y
+    def __str__(self):
+        return f"({self.x}, {self.y})"
+print(Point(1, 2))
+
+=== predict py-inherit
+explain: Cat has no speak of its own, so it uses Animal's.
+wrong: meow | None | error
+---
+class Animal:
+    def speak(self):
+        return "..."
+class Cat(Animal):
+    pass
+print(Cat().speak())
+
+=== predict py-override
+explain: A subclass method with the same name replaces the parent's.
+wrong: ... | ...meow | meow...
+---
+class Animal:
+    def speak(self):
+        return "..."
+class Cat(Animal):
+    def speak(self):
+        return "meow"
+print(Cat().speak())
+
+=== predict py-super
+explain: super() calls the parent class's version of the method.
+wrong: hi! | hi | !
+---
+class A:
+    def hello(self):
+        return "hi"
+class B(A):
+    def hello(self):
+        return super().hello() + "!!"
+print(B().hello())
+
+=== predict py-isinstance
+explain: An object of a subclass is also an instance of the parent class.
+wrong: False True | True False | False False
+---
+class A: pass
+class B(A): pass
+print(isinstance(B(), A), isinstance(A(), B))
+
+=== predict py-class-variable
+explain: A class attribute is shared by every instance.
+wrong: 1 | 0 | 3
+---
+class Item:
+    count = 0
+    def __init__(self):
+        Item.count += 1
+Item(); Item()
+print(Item.count)
+
+=== predict py-dataclass
+explain: @dataclass writes __init__ and a readable __repr__ for you.
+ref: python-docs | dataclasses module | https://docs.python.org/3/library/dataclasses.html
+wrong: Point(1, 2) | <Point object> | (1, 2)
+---
+from dataclasses import dataclass
+@dataclass
+class Point:
+    x: int
+    y: int
+print(Point(1, 2))
+
+=== fill py-fill-self
+task: Complete the method so it can reach the object's own data.
+answer: self
+wrong: this | me | obj
+expect: 20
+---
+class Square:
+    def __init__(self, side):
+        self.side = side
+    def perimeter(___):
+        return 4 * self.side
+print(Square(5).perimeter())
+
+=== fill py-fill-init
+task: Name the method that sets up a new object.
+answer: __init__
+wrong: init | constructor | __new_object__
+expect: 3
+---
+class Cup:
+    def ___(self, ml):
+        self.ml = ml
+print(Cup(3).ml)
+
+=== order py-order-class
+task: Define a Greeter with a greet method, make one, and print the greeting.
+expect: Hello, Ada
+---
+class Greeter:
+    def __init__(self, name):
+        self.name = name
+    def greet(self):
+        return f"Hello, {self.name}"
+g = Greeter("Ada")
+print(g.greet())
+
+=== bug py-bug-missing-self
+task: This should print 3.
+expect: 3
+bug: 4
+fix:     def size(self):
+why: Methods must take self as their first parameter; otherwise calling one on an object fails.
+---
+class Stack:
+    def __init__(self):
+        self.items = [1, 2, 3]
+    def size():
+        return len(self.items)
+print(Stack().size())
+
+=== bug py-bug-local-not-attr
+task: This should print 10.
+expect: 10
+bug: 3
+fix:         self.balance = start
+why: Without self., balance is a local variable that disappears when __init__ ends.
+---
+class Account:
+    def __init__(self, start):
+        balance = start
+print(Account(10).balance)
+
+=== write py-write-rect
+task: Write a class Rect with width and height and a method area() returning width * height.
+---
+class Rect:
+    def __init__(self, width, height):
+        self.width = width
+        self.height = height
+    def area(self):
+        return self.width * self.height
+--- tests
+assert Rect(3, 4).area() == 12
+assert Rect(0, 5).area() == 0
+
+=== write py-write-stack
+task: Write a class Stack with push(x), pop() (returns the last pushed item) and is_empty().
+---
+class Stack:
+    def __init__(self):
+        self.items = []
+    def push(self, x):
+        self.items.append(x)
+    def pop(self):
+        return self.items.pop()
+    def is_empty(self):
+        return not self.items
+--- tests
+s = Stack()
+assert s.is_empty()
+s.push(1); s.push(2)
+assert s.pop() == 2
+assert not s.is_empty()
