@@ -18,6 +18,7 @@ if (!fs.existsSync(DATA_DIR)) {
 let store = {
   languages: [],
   cards: [],
+  palace: [],
   log: [],
   settings: { primary: '', minutesPerDay: 60, srsIntervalBase: 1 }
 };
@@ -32,6 +33,7 @@ function loadStore() {
   }
   store.languages = store.languages || [];
   store.cards = store.cards || [];
+  store.palace = store.palace || [];
   store.log = store.log || [];
   store.settings = store.settings || { primary: '', minutesPerDay: 60, srsIntervalBase: 1 };
 }
@@ -139,6 +141,7 @@ app.delete('/api/languages/:id/resources/:category/:resourceId', (req, res) => {
 app.delete('/api/languages/:id', (req, res) => {
   store.languages = store.languages.filter(x => x.id !== req.params.id);
   store.cards = store.cards.filter(c => c.langId !== req.params.id);
+  store.palace = store.palace.filter(p => p.langId !== req.params.id);
   store.log = store.log.filter(e => e.langId !== req.params.id);
   saveStore();
   res.json({ ok: true });
@@ -182,6 +185,45 @@ app.put('/api/cards/:id', (req, res) => {
 
 app.delete('/api/cards/:id', (req, res) => {
   store.cards = store.cards.filter(c => c.id !== req.params.id);
+  saveStore();
+  res.json({ ok: true });
+});
+
+// ---------- Memory palace ----------
+// The web UI loads, adds, edits and deletes palace items; without these routes
+// GET /api/palace 404'd and the whole dashboard failed to load.
+app.get('/api/palace', (req, res) => {
+  const { langId } = req.query;
+  let list = store.palace;
+  if (langId) list = list.filter(p => p.langId === langId);
+  list.sort((a, b) => (a.nextReview || '').localeCompare(b.nextReview || ''));
+  res.json(list);
+});
+
+app.post('/api/palace', (req, res) => {
+  const { palace, locus, langId, item, encoding, nextReview } = req.body;
+  if (!palace || !item) return res.status(400).json({ error: 'palace and item required' });
+  const entry = {
+    id: uid(),
+    palace, item,
+    locus: locus || '', langId: langId || '', encoding: encoding || '',
+    nextReview: nextReview || todayStr()
+  };
+  store.palace.push(entry);
+  saveStore();
+  res.status(201).json(entry);
+});
+
+app.put('/api/palace/:id', (req, res) => {
+  const idx = store.palace.findIndex(p => p.id === req.params.id);
+  if (idx === -1) return res.status(404).json({ error: 'not found' });
+  store.palace[idx] = { ...store.palace[idx], ...req.body, id: req.params.id };
+  saveStore();
+  res.json(store.palace[idx]);
+});
+
+app.delete('/api/palace/:id', (req, res) => {
+  store.palace = store.palace.filter(p => p.id !== req.params.id);
   saveStore();
   res.json({ ok: true });
 });
@@ -243,7 +285,7 @@ app.post('/api/import', (req, res) => {
 });
 
 app.post('/api/clear', (_req, res) => {
-  store = { languages: [], cards: [], log: [], settings: { primary: '', minutesPerDay: 60, srsIntervalBase: 1 } };
+  store = { languages: [], cards: [], palace: [], log: [], settings: { primary: '', minutesPerDay: 60, srsIntervalBase: 1 } };
   saveStore();
   res.json({ ok: true });
 });
