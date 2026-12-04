@@ -1,0 +1,202 @@
+@skill classes-async | Classes, errors and async | B2
+@ref mdn | Classes | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
+
+=== predict js-class
+explain: constructor runs on new and stores values on this.
+wrong: name | Dog | this.name
+---
+class Dog {
+  constructor(name) {
+    this.name = name;
+  }
+}
+console.log(new Dog("Rex").name);
+
+=== predict js-class-method
+explain: Methods use this to reach the object's own data.
+wrong: 1 | 0 | undefined
+---
+class Counter {
+  n = 0;
+  tick() { this.n++; }
+}
+const c = new Counter();
+c.tick(); c.tick();
+console.log(c.n);
+
+=== predict js-extends
+explain: Cat has no speak, so it uses Animal's.
+wrong: meow | undefined | error
+---
+class Animal { speak() { return "..."; } }
+class Cat extends Animal {}
+console.log(new Cat().speak());
+
+=== predict js-super
+explain: super.method() calls the parent's version.
+wrong: hi | hi! | !!
+---
+class A { hello() { return "hi"; } }
+class B extends A { hello() { return super.hello() + "!!"; } }
+console.log(new B().hello());
+
+=== predict js-instanceof
+explain: An instance of a subclass is also an instance of the parent.
+wrong: false true | true false | false false
+---
+class A {}
+class B extends A {}
+console.log(new B() instanceof A, new A() instanceof B);
+
+=== predict js-try-catch
+explain: The thrown error is caught; err.message is its text.
+wrong: Error | error | too big!
+ref: mdn | try...catch | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch
+---
+try {
+  throw new Error("too big");
+} catch (err) {
+  console.log(err.message);
+}
+
+=== predict js-finally
+explain: finally runs whether or not something was thrown.
+wrong: try | done | try\ncatch\ndone
+ref: mdn | try...catch | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch
+---
+try {
+  console.log("try");
+} finally {
+  console.log("done");
+}
+
+=== predict js-event-loop
+explain: setTimeout callbacks wait until the current code has finished, even with 0 ms.
+wrong: A\nB\nC | B\nA\nC | A\nB
+ref: mdn | setTimeout() | https://developer.mozilla.org/en-US/docs/Web/API/Window/setTimeout
+---
+console.log("A");
+setTimeout(() => console.log("B"), 0);
+console.log("C");
+
+=== predict js-promise-order
+explain: Promise callbacks (microtasks) run before timers, but after the current code.
+wrong: 1\n2\n3\n4 | 1\n4\n2\n3 | 1\n3\n2\n4
+ref: mdn | Using promises | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises
+---
+console.log(1);
+setTimeout(() => console.log(2), 0);
+Promise.resolve().then(() => console.log(3));
+console.log(4);
+
+=== predict js-async-await
+explain: await pauses only this async function; "after" waits for the promise.
+wrong: before\nafter\nend | after\nbefore\nend | before\nend
+ref: mdn | async function | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
+---
+async function run() {
+  console.log("before");
+  await null;
+  console.log("after");
+}
+run();
+console.log("end");
+
+=== predict js-async-returns-promise
+explain: An async function always returns a Promise.
+wrong: 5 | number | undefined
+ref: mdn | async function | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
+---
+async function five() { return 5; }
+console.log(five() instanceof Promise);
+
+=== fill js-fill-extends
+task: Make Cat a subclass of Animal.
+answer: extends
+wrong: inherits | : | implements
+expect: true
+---
+class Animal {}
+class Cat ___ Animal {}
+console.log(new Cat() instanceof Animal);
+
+=== fill js-fill-await
+task: Wait for the promise inside the async function.
+answer: await
+wrong: wait | yield | then
+expect: 42
+ref: mdn | await | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await
+---
+async function main() {
+  const v = ___ Promise.resolve(42);
+  console.log(v);
+}
+main();
+
+=== order js-order-class
+task: Define a Greeter with a greet method, make one, and print the greeting.
+expect: Hello, Ada
+---
+class Greeter {
+  constructor(name) { this.name = name; }
+  greet() { return `Hello, ${this.name}`; }
+}
+const g = new Greeter("Ada");
+console.log(g.greet());
+
+=== bug js-bug-missing-new
+task: This should print 3.
+expect: 3
+bug: 4
+fix: const s = new Stack();
+why: Classes must be created with new; calling Stack() directly throws a TypeError.
+---
+class Stack {
+  constructor() { this.items = [1, 2, 3]; }
+}
+const s = Stack();
+console.log(s.items.length);
+
+=== bug js-bug-this
+task: This should print 2.
+expect: 2
+bug: 3
+fix:   tick() { this.n++; }
+why: Inside a method, the object's field must be reached through this.
+---
+class Counter {
+  n = 1;
+  tick() { n++; }
+}
+const c = new Counter();
+try { c.tick(); } catch {}
+console.log(c.n);
+
+=== write js-write-rect
+task: Write a class Rect with width and height (set in the constructor) and a method area().
+---
+class Rect {
+  constructor(width, height) {
+    this.width = width;
+    this.height = height;
+  }
+  area() {
+    return this.width * this.height;
+  }
+}
+--- tests
+if (new Rect(3, 4).area() !== 12) throw new Error("Rect(3, 4).area() should be 12");
+
+=== write js-write-safe-parse
+task: Write safeParse(text) that returns JSON.parse(text), or null when the text isn't valid JSON.
+---
+function safeParse(text) {
+  try {
+    return JSON.parse(text);
+  } catch {
+    return null;
+  }
+}
+--- tests
+if (safeParse('{"a":1}').a !== 1) throw new Error("valid JSON should parse");
+if (safeParse("{oops") !== null) throw new Error("invalid JSON should give null");

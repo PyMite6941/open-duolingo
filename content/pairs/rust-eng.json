@@ -1,0 +1,7146 @@
+{
+ "schemaVersion": 1,
+ "pair": [
+  "rust",
+  "eng"
+ ],
+ "title": "rust (programming)",
+ "mode": "code",
+ "generatedAt": "2026-12-01T11:04:02+00:00",
+ "generator": "tools/build_code.py",
+ "sources": [
+  "rust-book"
+ ],
+ "stats": {
+  "items": 180,
+  "byKind": {
+   "predict": 120,
+   "fill": 20,
+   "order": 10,
+   "bug": 20,
+   "write": 10
+  }
+ },
+ "skills": [
+  {
+   "id": "basics",
+   "name": "Variables, types and printing",
+   "cefr": "A1",
+   "order": 0,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "19 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "strings",
+   "name": "String and &str",
+   "cefr": "A1",
+   "order": 1,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "21 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "control",
+   "name": "if, match and patterns",
+   "cefr": "A2",
+   "order": 2,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "17 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "loops",
+   "name": "loop, while and for",
+   "cefr": "A2",
+   "order": 3,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "17 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "vectors",
+   "name": "Vectors, arrays and slices",
+   "cefr": "A2",
+   "order": 4,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "20 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "ownership",
+   "name": "Ownership and borrowing",
+   "cefr": "B1",
+   "order": 5,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "16 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "structs",
+   "name": "Structs and methods",
+   "cefr": "B1",
+   "order": 6,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "16 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "enums",
+   "name": "Enums and Option",
+   "cefr": "B1",
+   "order": 7,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "17 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "errors",
+   "name": "Result and the ? operator",
+   "cefr": "B2",
+   "order": 8,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "17 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "iterators",
+   "name": "Closures, iterators and HashMap",
+   "cefr": "B2",
+   "order": 9,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "20 exercises: bug, fill, order, predict, write."
+  }
+ ],
+ "lessons": [
+  {
+   "id": "basics-1",
+   "skill": "basics",
+   "title": "Variables, types and printing 1",
+   "order": 1,
+   "items": [
+    "rs-println",
+    "rs-shadow",
+    "rs-int-div",
+    "rs-rem",
+    "rs-float",
+    "rs-float-whole",
+    "rs-debug-float",
+    "rs-tuple"
+   ]
+  },
+  {
+   "id": "basics-2",
+   "skill": "basics",
+   "title": "Variables, types and printing 2",
+   "order": 2,
+   "items": [
+    "rs-cast",
+    "rs-const",
+    "rs-bool",
+    "rs-format-width",
+    "rs-two-args",
+    "rs-fill-mut",
+    "rs-fill-macro",
+    "rs-order-basic"
+   ]
+  },
+  {
+   "id": "basics-3",
+   "skill": "basics",
+   "title": "Variables, types and printing 3",
+   "order": 3,
+   "items": [
+    "rs-bug-immutable",
+    "rs-bug-int-div",
+    "rs-write-square"
+   ]
+  },
+  {
+   "id": "strings-1",
+   "skill": "strings",
+   "title": "String and &str 1",
+   "order": 4,
+   "items": [
+    "rs-str-len",
+    "rs-chars-count",
+    "rs-push-str",
+    "rs-push",
+    "rs-format",
+    "rs-concat",
+    "rs-upper",
+    "rs-trim"
+   ]
+  },
+  {
+   "id": "strings-2",
+   "skill": "strings",
+   "title": "String and &str 2",
+   "order": 5,
+   "items": [
+    "rs-split",
+    "rs-slice",
+    "rs-contains",
+    "rs-replace",
+    "rs-debug-str",
+    "rs-parse",
+    "rs-rev",
+    "rs-fill-from"
+   ]
+  },
+  {
+   "id": "strings-3",
+   "skill": "strings",
+   "title": "String and &str 3",
+   "order": 6,
+   "items": [
+    "rs-fill-trim",
+    "rs-order-greet",
+    "rs-bug-str-push",
+    "rs-bug-index-str",
+    "rs-write-shout"
+   ]
+  },
+  {
+   "id": "control-1",
+   "skill": "control",
+   "title": "if, match and patterns 1",
+   "order": 7,
+   "items": [
+    "rs-if-expr",
+    "rs-else-if",
+    "rs-match",
+    "rs-match-range",
+    "rs-match-or",
+    "rs-match-guard",
+    "rs-block-value",
+    "rs-match-tuple"
+   ]
+  },
+  {
+   "id": "control-2",
+   "skill": "control",
+   "title": "if, match and patterns 2",
+   "order": 8,
+   "items": [
+    "rs-if-let",
+    "rs-bool-not",
+    "rs-match-bind",
+    "rs-fill-match",
+    "rs-fill-wild",
+    "rs-order-pass",
+    "rs-bug-nonexhaustive",
+    "rs-bug-eq-assign"
+   ]
+  },
+  {
+   "id": "control-3",
+   "skill": "control",
+   "title": "if, match and patterns 3",
+   "order": 9,
+   "items": [
+    "rs-write-sign"
+   ]
+  },
+  {
+   "id": "loops-1",
+   "skill": "loops",
+   "title": "loop, while and for 1",
+   "order": 10,
+   "items": [
+    "rs-for-range",
+    "rs-range-incl",
+    "rs-while",
+    "rs-loop-break-value",
+    "rs-continue",
+    "rs-rev-range",
+    "rs-step-by",
+    "rs-enumerate"
+   ]
+  },
+  {
+   "id": "loops-2",
+   "skill": "loops",
+   "title": "loop, while and for 2",
+   "order": 11,
+   "items": [
+    "rs-labeled-break",
+    "rs-sum-loop",
+    "rs-empty-range",
+    "rs-fill-incl",
+    "rs-fill-break",
+    "rs-order-countdown",
+    "rs-bug-off-by-one",
+    "rs-bug-while-mut"
+   ]
+  },
+  {
+   "id": "loops-3",
+   "skill": "loops",
+   "title": "loop, while and for 3",
+   "order": 12,
+   "items": [
+    "rs-write-factorial"
+   ]
+  },
+  {
+   "id": "vectors-1",
+   "skill": "vectors",
+   "title": "Vectors, arrays and slices 1",
+   "order": 13,
+   "items": [
+    "rs-vec-push",
+    "rs-vec-len",
+    "rs-vec-index",
+    "rs-vec-get",
+    "rs-vec-get-some",
+    "rs-vec-pop",
+    "rs-vec-contains",
+    "rs-vec-sort"
+   ]
+  },
+  {
+   "id": "vectors-2",
+   "skill": "vectors",
+   "title": "Vectors, arrays and slices 2",
+   "order": 14,
+   "items": [
+    "rs-vec-iter-sum",
+    "rs-vec-slice",
+    "rs-vec-iter-mut",
+    "rs-array-repeat",
+    "rs-vec-first",
+    "rs-vec-join",
+    "rs-fill-vec-macro",
+    "rs-fill-push"
+   ]
+  },
+  {
+   "id": "vectors-3",
+   "skill": "vectors",
+   "title": "Vectors, arrays and slices 3",
+   "order": 15,
+   "items": [
+    "rs-order-vec",
+    "rs-bug-vec-mut",
+    "rs-bug-out-of-bounds",
+    "rs-write-largest"
+   ]
+  },
+  {
+   "id": "ownership-1",
+   "skill": "ownership",
+   "title": "Ownership and borrowing 1",
+   "order": 16,
+   "items": [
+    "rs-copy",
+    "rs-clone",
+    "rs-borrow",
+    "rs-mut-borrow",
+    "rs-deref",
+    "rs-scope-drop",
+    "rs-move-clone-arg",
+    "rs-first-word"
+   ]
+  },
+  {
+   "id": "ownership-2",
+   "skill": "ownership",
+   "title": "Ownership and borrowing 2",
+   "order": 17,
+   "items": [
+    "rs-shadow-move",
+    "rs-ref-deref-math",
+    "rs-fill-ref",
+    "rs-fill-clone",
+    "rs-order-borrow",
+    "rs-bug-use-after-move",
+    "rs-bug-mut-borrow",
+    "rs-write-exclaim"
+   ]
+  },
+  {
+   "id": "structs-1",
+   "skill": "structs",
+   "title": "Structs and methods 1",
+   "order": 18,
+   "items": [
+    "rs-struct-field",
+    "rs-method",
+    "rs-assoc-fn",
+    "rs-derive-debug",
+    "rs-struct-update",
+    "rs-tuple-struct",
+    "rs-mut-method",
+    "rs-field-shorthand"
+   ]
+  },
+  {
+   "id": "structs-2",
+   "skill": "structs",
+   "title": "Structs and methods 2",
+   "order": 19,
+   "items": [
+    "rs-display-impl",
+    "rs-partialeq",
+    "rs-fill-self",
+    "rs-fill-impl",
+    "rs-order-struct",
+    "rs-bug-self-mut",
+    "rs-bug-no-debug",
+    "rs-write-perimeter"
+   ]
+  },
+  {
+   "id": "enums-1",
+   "skill": "enums",
+   "title": "Enums and Option 1",
+   "order": 20,
+   "items": [
+    "rs-enum-match",
+    "rs-enum-data",
+    "rs-option-unwrap-or",
+    "rs-option-map",
+    "rs-option-is",
+    "rs-position",
+    "rs-match-option",
+    "rs-enum-impl"
+   ]
+  },
+  {
+   "id": "enums-2",
+   "skill": "enums",
+   "title": "Enums and Option 2",
+   "order": 21,
+   "items": [
+    "rs-while-let",
+    "rs-unwrap-or-default",
+    "rs-if-let-else",
+    "rs-fill-some",
+    "rs-fill-none",
+    "rs-order-find",
+    "rs-bug-unwrap-none",
+    "rs-bug-some-compare"
+   ]
+  },
+  {
+   "id": "enums-3",
+   "skill": "enums",
+   "title": "Enums and Option 3",
+   "order": 22,
+   "items": [
+    "rs-write-safe-div"
+   ]
+  },
+  {
+   "id": "errors-1",
+   "skill": "errors",
+   "title": "Result and the ? operator 1",
+   "order": 23,
+   "items": [
+    "rs-parse-err",
+    "rs-unwrap-or-result",
+    "rs-match-result",
+    "rs-parse-overflow",
+    "rs-question",
+    "rs-question-err",
+    "rs-result-map",
+    "rs-result-ok"
+   ]
+  },
+  {
+   "id": "errors-2",
+   "skill": "errors",
+   "title": "Result and the ? operator 2",
+   "order": 24,
+   "items": [
+    "rs-err-custom",
+    "rs-checked-add",
+    "rs-collect-results",
+    "rs-fill-question",
+    "rs-fill-err",
+    "rs-order-result",
+    "rs-bug-wrong-ok",
+    "rs-bug-unwrap-panic"
+   ]
+  },
+  {
+   "id": "errors-3",
+   "skill": "errors",
+   "title": "Result and the ? operator 3",
+   "order": 25,
+   "items": [
+    "rs-write-add-strs"
+   ]
+  },
+  {
+   "id": "iterators-1",
+   "skill": "iterators",
+   "title": "Closures, iterators and HashMap 1",
+   "order": 26,
+   "items": [
+    "rs-closure",
+    "rs-closure-capture",
+    "rs-map-collect",
+    "rs-filter-collect",
+    "rs-fold",
+    "rs-zip",
+    "rs-count",
+    "rs-any-all"
+   ]
+  },
+  {
+   "id": "iterators-2",
+   "skill": "iterators",
+   "title": "Closures, iterators and HashMap 2",
+   "order": 27,
+   "items": [
+    "rs-skip-take",
+    "rs-lazy",
+    "rs-hashmap",
+    "rs-hashmap-entry",
+    "rs-hashmap-get",
+    "rs-max-by-key",
+    "rs-fill-collect",
+    "rs-fill-filter"
+   ]
+  },
+  {
+   "id": "iterators-3",
+   "skill": "iterators",
+   "title": "Closures, iterators and HashMap 3",
+   "order": 28,
+   "items": [
+    "rs-order-wordcount",
+    "rs-bug-lazy-map",
+    "rs-bug-collect-type",
+    "rs-write-evens"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "rs-println",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let x = 5;\nprintln!(\"x is {x}\");",
+    "eng": "{x} inside println! prints the variable x."
+   },
+   "code": {
+    "source": "let x = 5;\nprintln!(\"x is {x}\");",
+    "output": "x is 5",
+    "wrong": [
+     "x is {x}",
+     "x is x",
+     "5"
+    ],
+    "explain": "{x} inside println! prints the variable x."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Common Programming Concepts",
+      "url": "https://doc.rust-lang.org/book/ch03-00-common-programming-concepts.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-shadow",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let x = 5;\nlet x = x + 1;\nlet x = x * 2;\nprintln!(\"{x}\");",
+    "eng": "Each let makes a new x that shadows the old one: 5, then 6, then 12."
+   },
+   "code": {
+    "source": "let x = 5;\nlet x = x + 1;\nlet x = x * 2;\nprintln!(\"{x}\");",
+    "output": "12",
+    "wrong": [
+     "5",
+     "6",
+     "10"
+    ],
+    "explain": "Each let makes a new x that shadows the old one: 5, then 6, then 12."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Shadowing",
+      "url": "https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html#shadowing"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-int-div",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", 7 / 2);",
+    "eng": "Dividing two integers gives an integer; the fraction is dropped."
+   },
+   "code": {
+    "source": "println!(\"{}\", 7 / 2);",
+    "output": "3",
+    "wrong": [
+     "3.5",
+     "4",
+     "3.0"
+    ],
+    "explain": "Dividing two integers gives an integer; the fraction is dropped."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Data Types",
+      "url": "https://doc.rust-lang.org/book/ch03-02-data-types.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-rem",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", 7 % 3);",
+    "eng": "% gives the remainder."
+   },
+   "code": {
+    "source": "println!(\"{}\", 7 % 3);",
+    "output": "1",
+    "wrong": [
+     "2",
+     "0",
+     "2.33"
+    ],
+    "explain": "% gives the remainder."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Common Programming Concepts",
+      "url": "https://doc.rust-lang.org/book/ch03-00-common-programming-concepts.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-float",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", 7.0 / 2.0);",
+    "eng": "With floats, division keeps the fraction."
+   },
+   "code": {
+    "source": "println!(\"{}\", 7.0 / 2.0);",
+    "output": "3.5",
+    "wrong": [
+     "3",
+     "3.0",
+     "4"
+    ],
+    "explain": "With floats, division keeps the fraction."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Data Types",
+      "url": "https://doc.rust-lang.org/book/ch03-02-data-types.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-float-whole",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", 2.0_f64 * 3.0);",
+    "eng": "{} prints a whole float without \".0\"; {:?} would show 6.0."
+   },
+   "code": {
+    "source": "println!(\"{}\", 2.0_f64 * 3.0);",
+    "output": "6",
+    "wrong": [
+     "6.0",
+     "5",
+     "6.00"
+    ],
+    "explain": "{} prints a whole float without \".0\"; {:?} would show 6.0."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Common Programming Concepts",
+      "url": "https://doc.rust-lang.org/book/ch03-00-common-programming-concepts.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-debug-float",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{:?}\", 6.0);",
+    "eng": "{:?} (Debug) always shows a float's decimal point."
+   },
+   "code": {
+    "source": "println!(\"{:?}\", 6.0);",
+    "output": "6.0",
+    "wrong": [
+     "6",
+     "6.00",
+     "\"6.0\""
+    ],
+    "explain": "{:?} (Debug) always shows a float's decimal point."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Common Programming Concepts",
+      "url": "https://doc.rust-lang.org/book/ch03-00-common-programming-concepts.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-tuple",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let t = (1, \"two\", 3.0);\nprintln!(\"{}\", t.1);",
+    "eng": "t.1 is the second item of the tuple (counting from 0)."
+   },
+   "code": {
+    "source": "let t = (1, \"two\", 3.0);\nprintln!(\"{}\", t.1);",
+    "output": "two",
+    "wrong": [
+     "1",
+     "\"two\"",
+     "3"
+    ],
+    "explain": "t.1 is the second item of the tuple (counting from 0)."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "The Tuple Type",
+      "url": "https://doc.rust-lang.org/book/ch03-02-data-types.html#the-tuple-type"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-cast",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", 3.9_f64 as i32);",
+    "eng": "as i32 cuts off the fraction (it does not round)."
+   },
+   "code": {
+    "source": "println!(\"{}\", 3.9_f64 as i32);",
+    "output": "3",
+    "wrong": [
+     "4",
+     "3.9",
+     "3.0"
+    ],
+    "explain": "as i32 cuts off the fraction (it does not round)."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Common Programming Concepts",
+      "url": "https://doc.rust-lang.org/book/ch03-00-common-programming-concepts.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-const",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "const MAX: u32 = 100;\n\nfn main() {\n    println!(\"{}\", MAX / 3);\n}",
+    "eng": "A const is a fixed value; 100 / 3 with integers is 33."
+   },
+   "code": {
+    "source": "const MAX: u32 = 100;\n\nfn main() {\n    println!(\"{}\", MAX / 3);\n}",
+    "output": "33",
+    "wrong": [
+     "33.3",
+     "34",
+     "100"
+    ],
+    "explain": "A const is a fixed value; 100 / 3 with integers is 33."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Constants",
+      "url": "https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html#constants"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-bool",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", 3 > 2 && 2 > 5);",
+    "eng": "&& needs both sides to be true; 2 > 5 is false."
+   },
+   "code": {
+    "source": "println!(\"{}\", 3 > 2 && 2 > 5);",
+    "output": "false",
+    "wrong": [
+     "true",
+     "0",
+     "1"
+    ],
+    "explain": "&& needs both sides to be true; 2 > 5 is false."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Common Programming Concepts",
+      "url": "https://doc.rust-lang.org/book/ch03-00-common-programming-concepts.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-format-width",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"[{:>4}]\", 7);",
+    "eng": "{:>4} right-aligns the value in 4 characters."
+   },
+   "code": {
+    "source": "println!(\"[{:>4}]\", 7);",
+    "output": "[   7]",
+    "wrong": [
+     "[7   ]",
+     "[0007]",
+     "[7]"
+    ],
+    "explain": "{:>4} right-aligns the value in 4 characters."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Appendix: std::fmt",
+      "url": "https://doc.rust-lang.org/std/fmt/index.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-two-args",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{} + {} = {}\", 2, 3, 2 + 3);",
+    "eng": "Each {} is filled by the next argument in order."
+   },
+   "code": {
+    "source": "println!(\"{} + {} = {}\", 2, 3, 2 + 3);",
+    "output": "2 + 3 = 5",
+    "wrong": [
+     "{} + {} = {}",
+     "2 + 3 = 2 + 3",
+     "5"
+    ],
+    "explain": "Each {} is filled by the next argument in order."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Common Programming Concepts",
+      "url": "https://doc.rust-lang.org/book/ch03-00-common-programming-concepts.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-fill-mut",
+   "kind": "fill",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut count = 0;\ncount += 1;\nprintln!(\"{count}\");",
+    "eng": "Make count changeable so it can be increased."
+   },
+   "code": {
+    "source": "let ___ count = 0;\ncount += 1;\nprintln!(\"{count}\");",
+    "answer": "mut",
+    "accept": [
+     "mut"
+    ],
+    "wrong": [
+     "var",
+     "mutable",
+     "ref"
+    ],
+    "output": "1"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Variables and Mutability",
+      "url": "https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "rs-fill-macro",
+   "kind": "fill",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"hi\");",
+    "eng": "println is a macro — complete the call."
+   },
+   "code": {
+    "source": "println___(\"hi\");",
+    "answer": "!",
+    "accept": [
+     "!"
+    ],
+    "wrong": [
+     "?",
+     ".",
+     ":"
+    ],
+    "output": "hi"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Common Programming Concepts",
+      "url": "https://doc.rust-lang.org/book/ch03-00-common-programming-concepts.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "rs-order-basic",
+   "kind": "order",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let a = 2;\nlet b = a * 10;\nprintln!(\"{b}\");",
+    "eng": "Make a number, multiply it by 10, and print the result."
+   },
+   "code": {
+    "lines": [
+     "let a = 2;",
+     "let b = a * 10;",
+     "println!(\"{b}\");"
+    ],
+    "output": "20",
+    "alt": []
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Common Programming Concepts",
+      "url": "https://doc.rust-lang.org/book/ch03-00-common-programming-concepts.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.8
+  },
+  {
+   "id": "rs-bug-immutable",
+   "kind": "bug",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut x = 1;\nx += 1;\nprintln!(\"{x}\");",
+    "eng": "This should print 2."
+   },
+   "code": {
+    "lines": [
+     "let x = 1;",
+     "x += 1;",
+     "println!(\"{x}\");"
+    ],
+    "bug": 1,
+    "fix": "let mut x = 1;",
+    "why": "Variables are immutable by default; add mut to change them.",
+    "expect": "2",
+    "actual": ""
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Common Programming Concepts",
+      "url": "https://doc.rust-lang.org/book/ch03-00-common-programming-concepts.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.6
+  },
+  {
+   "id": "rs-bug-int-div",
+   "kind": "bug",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let avg = 7.0 / 2.0;\nprintln!(\"{avg}\");",
+    "eng": "Half of 7 is 3.5 — print that."
+   },
+   "code": {
+    "lines": [
+     "let avg = 7 / 2;",
+     "println!(\"{avg}\");"
+    ],
+    "bug": 1,
+    "fix": "let avg = 7.0 / 2.0;",
+    "why": "7 / 2 is integer division and gives 3; use floats to keep the fraction.",
+    "expect": "3.5",
+    "actual": "3"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Common Programming Concepts",
+      "url": "https://doc.rust-lang.org/book/ch03-00-common-programming-concepts.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.6
+  },
+  {
+   "id": "rs-write-square",
+   "kind": "write",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn square(n: i32) -> i32 {\n    n * n\n}",
+    "eng": "Write fn square(n: i32) -> i32 that returns n times n."
+   },
+   "code": {
+    "solution": "fn square(n: i32) -> i32 {\n    n * n\n}",
+    "tests": "assert_eq!(square(4), 16);\nassert_eq!(square(-3), 9);",
+    "starter": "fn square(n: i32) -> i32 {\n    \n}",
+    "accept": [
+     "fn square(n: i32) -> i32 {\n    n * n\n}",
+     "fn square(n: i32) -> i32 { return n * n; }",
+     "fn square(n: i32) -> i32 { n.pow(2) }"
+    ]
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Common Programming Concepts",
+      "url": "https://doc.rust-lang.org/book/ch03-00-common-programming-concepts.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.4
+  },
+  {
+   "id": "rs-str-len",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let s = \"héllo\";\nprintln!(\"{}\", s.len());",
+    "eng": "len() counts bytes, not letters — é takes 2 bytes in UTF-8."
+   },
+   "code": {
+    "source": "let s = \"héllo\";\nprintln!(\"{}\", s.len());",
+    "output": "6",
+    "wrong": [
+     "5",
+     "4",
+     "7"
+    ],
+    "explain": "len() counts bytes, not letters — é takes 2 bytes in UTF-8."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-chars-count",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", \"héllo\".chars().count());",
+    "eng": "chars().count() counts characters, so é counts once."
+   },
+   "code": {
+    "source": "println!(\"{}\", \"héllo\".chars().count());",
+    "output": "5",
+    "wrong": [
+     "6",
+     "4",
+     "1"
+    ],
+    "explain": "chars().count() counts characters, so é counts once."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-push-str",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut s = String::from(\"foo\");\ns.push_str(\"bar\");\nprintln!(\"{s}\");",
+    "eng": "push_str adds text to the end of a String."
+   },
+   "code": {
+    "source": "let mut s = String::from(\"foo\");\ns.push_str(\"bar\");\nprintln!(\"{s}\");",
+    "output": "foobar",
+    "wrong": [
+     "foo",
+     "foo bar",
+     "bar"
+    ],
+    "explain": "push_str adds text to the end of a String."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-push",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut s = String::from(\"ab\");\ns.push('c');\nprintln!(\"{s}\");",
+    "eng": "push adds one char to the end."
+   },
+   "code": {
+    "source": "let mut s = String::from(\"ab\");\ns.push('c');\nprintln!(\"{s}\");",
+    "output": "abc",
+    "wrong": [
+     "ab",
+     "cab",
+     "abc c"
+    ],
+    "explain": "push adds one char to the end."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-format",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let s = format!(\"{}-{}\", \"a\", 1);\nprintln!(\"{s}\");",
+    "eng": "format! works like println! but returns the String."
+   },
+   "code": {
+    "source": "let s = format!(\"{}-{}\", \"a\", 1);\nprintln!(\"{s}\");",
+    "output": "a-1",
+    "wrong": [
+     "a1",
+     "{}-{}",
+     "\"a\"-1"
+    ],
+    "explain": "format! works like println! but returns the String."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-concat",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let a = String::from(\"Hi\");\nlet b = a + \", you\";\nprintln!(\"{b}\");",
+    "eng": "String + &str joins them (and moves the left String)."
+   },
+   "code": {
+    "source": "let a = String::from(\"Hi\");\nlet b = a + \", you\";\nprintln!(\"{b}\");",
+    "output": "Hi, you",
+    "wrong": [
+     "Hi",
+     ", you",
+     "Hi , you"
+    ],
+    "explain": "String + &str joins them (and moves the left String)."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-upper",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", \"rust\".to_uppercase());",
+    "eng": "to_uppercase() returns a new String in capitals."
+   },
+   "code": {
+    "source": "println!(\"{}\", \"rust\".to_uppercase());",
+    "output": "RUST",
+    "wrong": [
+     "Rust",
+     "rust",
+     "RUst"
+    ],
+    "explain": "to_uppercase() returns a new String in capitals."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-trim",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"[{}]\", \"  hi  \".trim());",
+    "eng": "trim() removes spaces at both ends."
+   },
+   "code": {
+    "source": "println!(\"[{}]\", \"  hi  \".trim());",
+    "output": "[hi]",
+    "wrong": [
+     "[  hi  ]",
+     "[hi  ]",
+     "[  hi]"
+    ],
+    "explain": "trim() removes spaces at both ends."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-split",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v: Vec<&str> = \"a,b,c\".split(',').collect();\nprintln!(\"{:?}\", v);",
+    "eng": "split(',') yields the pieces; {:?} prints a Vec of &str with quotes."
+   },
+   "code": {
+    "source": "let v: Vec<&str> = \"a,b,c\".split(',').collect();\nprintln!(\"{:?}\", v);",
+    "output": "[\"a\", \"b\", \"c\"]",
+    "wrong": [
+     "[a, b, c]",
+     "a b c",
+     "[\"a,b,c\"]"
+    ],
+    "explain": "split(',') yields the pieces; {:?} prints a Vec of &str with quotes."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-slice",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let s = \"hello\";\nprintln!(\"{}\", &s[1..3]);",
+    "eng": "&s[1..3] takes bytes 1 and 2 (the end is not included)."
+   },
+   "code": {
+    "source": "let s = \"hello\";\nprintln!(\"{}\", &s[1..3]);",
+    "output": "el",
+    "wrong": [
+     "ell",
+     "he",
+     "hel"
+    ],
+    "explain": "&s[1..3] takes bytes 1 and 2 (the end is not included)."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-contains",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", \"teapot\".contains(\"pot\"));",
+    "eng": "contains() checks for a substring."
+   },
+   "code": {
+    "source": "println!(\"{}\", \"teapot\".contains(\"pot\"));",
+    "output": "true",
+    "wrong": [
+     "false",
+     "3",
+     "pot"
+    ],
+    "explain": "contains() checks for a substring."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-replace",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", \"a-b-c\".replace(\"-\", \"+\"));",
+    "eng": "replace() changes every match."
+   },
+   "code": {
+    "source": "println!(\"{}\", \"a-b-c\".replace(\"-\", \"+\"));",
+    "output": "a+b+c",
+    "wrong": [
+     "a+b-c",
+     "a-b-c",
+     "abc"
+    ],
+    "explain": "replace() changes every match."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-debug-str",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{:?}\", \"hi\");",
+    "eng": "{:?} prints a string with its quotes."
+   },
+   "code": {
+    "source": "println!(\"{:?}\", \"hi\");",
+    "output": "\"hi\"",
+    "wrong": [
+     "hi",
+     "'hi'",
+     "Some(\"hi\")"
+    ],
+    "explain": "{:?} prints a string with its quotes."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-parse",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let n: i32 = \"42\".parse().unwrap();\nprintln!(\"{}\", n + 1);",
+    "eng": "parse() turns text into a number (here an i32)."
+   },
+   "code": {
+    "source": "let n: i32 = \"42\".parse().unwrap();\nprintln!(\"{}\", n + 1);",
+    "output": "43",
+    "wrong": [
+     "421",
+     "42",
+     "\"43\""
+    ],
+    "explain": "parse() turns text into a number (here an i32)."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-rev",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let r: String = \"abc\".chars().rev().collect();\nprintln!(\"{r}\");",
+    "eng": "chars().rev() walks the characters backwards; collect() builds a String."
+   },
+   "code": {
+    "source": "let r: String = \"abc\".chars().rev().collect();\nprintln!(\"{r}\");",
+    "output": "cba",
+    "wrong": [
+     "abc",
+     "cab",
+     "['c', 'b', 'a']"
+    ],
+    "explain": "chars().rev() walks the characters backwards; collect() builds a String."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "rs-fill-from",
+   "kind": "fill",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let s = String::from(\"hi\");\nprintln!(\"{s}\");",
+    "eng": "Make an owned String from a literal."
+   },
+   "code": {
+    "source": "let s = String::___(\"hi\");\nprintln!(\"{s}\");",
+    "answer": "from",
+    "accept": [
+     "from"
+    ],
+    "wrong": [
+     "new",
+     "of",
+     "str"
+    ],
+    "output": "hi"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "rs-fill-trim",
+   "kind": "fill",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"[{}]\", \"  ok \".trim());",
+    "eng": "Remove the spaces around the text."
+   },
+   "code": {
+    "source": "println!(\"[{}]\", \"  ok \".___());",
+    "answer": "trim",
+    "accept": [
+     "trim"
+    ],
+    "wrong": [
+     "strip",
+     "chomp",
+     "clean"
+    ],
+    "output": "[ok]"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "rs-order-greet",
+   "kind": "order",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let name = \"Ada\";\nlet greeting = format!(\"Hello, {name}!\");\nprintln!(\"{greeting}\");",
+    "eng": "Build a greeting for Ada and print it."
+   },
+   "code": {
+    "lines": [
+     "let name = \"Ada\";",
+     "let greeting = format!(\"Hello, {name}!\");",
+     "println!(\"{greeting}\");"
+    ],
+    "output": "Hello, Ada!",
+    "alt": []
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.8
+  },
+  {
+   "id": "rs-bug-str-push",
+   "kind": "bug",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut s = String::from(\"hi\");\ns.push_str(\"!\");\nprintln!(\"{s}\");",
+    "eng": "This should print hi!"
+   },
+   "code": {
+    "lines": [
+     "let s = \"hi\";",
+     "s.push_str(\"!\");",
+     "println!(\"{s}\");"
+    ],
+    "bug": 1,
+    "fix": "let mut s = String::from(\"hi\");",
+    "why": "A \"literal\" is a borrowed &str that can't grow; String::from makes an owned String (and it must be mut).",
+    "expect": "hi!",
+    "actual": ""
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.6
+  },
+  {
+   "id": "rs-bug-index-str",
+   "kind": "bug",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let s = String::from(\"hey\");\nprintln!(\"{}\", s.chars().next().unwrap());",
+    "eng": "This should print the first letter, h."
+   },
+   "code": {
+    "lines": [
+     "let s = String::from(\"hey\");",
+     "println!(\"{}\", s[0]);"
+    ],
+    "bug": 2,
+    "fix": "println!(\"{}\", s.chars().next().unwrap());",
+    "why": "Rust strings can't be indexed by position; take characters with .chars().",
+    "expect": "h",
+    "actual": ""
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.6
+  },
+  {
+   "id": "rs-write-shout",
+   "kind": "write",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn shout(s: &str) -> String {\n    s.to_uppercase() + \"!\"\n}",
+    "eng": "Write fn shout(s: &str) -> String that returns s in capitals followed by \"!\"."
+   },
+   "code": {
+    "solution": "fn shout(s: &str) -> String {\n    s.to_uppercase() + \"!\"\n}",
+    "tests": "assert_eq!(shout(\"hi\"), \"HI!\");\nassert_eq!(shout(\"\"), \"!\");",
+    "starter": "fn shout(s: &str) -> String {\n    \n}",
+    "accept": [
+     "fn shout(s: &str) -> String {\n    s.to_uppercase() + \"!\"\n}",
+     "fn shout(s: &str) -> String { format!(\"{}!\", s.to_uppercase()) }",
+     "fn shout(s: &str) -> String { return s.to_uppercase() + \"!\"; }"
+    ]
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing UTF-8 Encoded Text with Strings",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.4
+  },
+  {
+   "id": "rs-if-expr",
+   "kind": "predict",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let n = 7;\nlet kind = if n % 2 == 0 { \"even\" } else { \"odd\" };\nprintln!(\"{kind}\");",
+    "eng": "if is an expression in Rust, so it can give a value to let."
+   },
+   "code": {
+    "source": "let n = 7;\nlet kind = if n % 2 == 0 { \"even\" } else { \"odd\" };\nprintln!(\"{kind}\");",
+    "output": "odd",
+    "wrong": [
+     "even",
+     "7",
+     "true"
+    ],
+    "explain": "if is an expression in Rust, so it can give a value to let."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Control Flow",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-else-if",
+   "kind": "predict",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let t = 15;\nif t > 25 {\n    println!(\"hot\");\n} else if t > 10 {\n    println!(\"mild\");\n} else {\n    println!(\"cold\");\n}",
+    "eng": "The first true branch wins: 15 is not above 25 but is above 10."
+   },
+   "code": {
+    "source": "let t = 15;\nif t > 25 {\n    println!(\"hot\");\n} else if t > 10 {\n    println!(\"mild\");\n} else {\n    println!(\"cold\");\n}",
+    "output": "mild",
+    "wrong": [
+     "hot",
+     "cold",
+     "mild\ncold"
+    ],
+    "explain": "The first true branch wins: 15 is not above 25 but is above 10."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Control Flow",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-match",
+   "kind": "predict",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let n = 2;\nmatch n {\n    1 => println!(\"one\"),\n    2 => println!(\"two\"),\n    _ => println!(\"many\"),\n}",
+    "eng": "match runs the first arm whose pattern fits."
+   },
+   "code": {
+    "source": "let n = 2;\nmatch n {\n    1 => println!(\"one\"),\n    2 => println!(\"two\"),\n    _ => println!(\"many\"),\n}",
+    "output": "two",
+    "wrong": [
+     "one",
+     "many",
+     "two\nmany"
+    ],
+    "explain": "match runs the first arm whose pattern fits."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "The match Control Flow Construct",
+      "url": "https://doc.rust-lang.org/book/ch06-02-match.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-match-range",
+   "kind": "predict",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let age = 15;\nlet s = match age {\n    0..=12 => \"child\",\n    13..=19 => \"teen\",\n    _ => \"adult\",\n};\nprintln!(\"{s}\");",
+    "eng": "13..=19 is an inclusive range pattern."
+   },
+   "code": {
+    "source": "let age = 15;\nlet s = match age {\n    0..=12 => \"child\",\n    13..=19 => \"teen\",\n    _ => \"adult\",\n};\nprintln!(\"{s}\");",
+    "output": "teen",
+    "wrong": [
+     "child",
+     "adult",
+     "15"
+    ],
+    "explain": "13..=19 is an inclusive range pattern."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Pattern Syntax",
+      "url": "https://doc.rust-lang.org/book/ch19-03-pattern-syntax.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-match-or",
+   "kind": "predict",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let c = 'e';\nlet kind = match c {\n    'a' | 'e' | 'i' | 'o' | 'u' => \"vowel\",\n    _ => \"consonant\",\n};\nprintln!(\"{kind}\");",
+    "eng": "| in a pattern means \"or\"."
+   },
+   "code": {
+    "source": "let c = 'e';\nlet kind = match c {\n    'a' | 'e' | 'i' | 'o' | 'u' => \"vowel\",\n    _ => \"consonant\",\n};\nprintln!(\"{kind}\");",
+    "output": "vowel",
+    "wrong": [
+     "consonant",
+     "e",
+     "true"
+    ],
+    "explain": "| in a pattern means \"or\"."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Pattern Syntax",
+      "url": "https://doc.rust-lang.org/book/ch19-03-pattern-syntax.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-match-guard",
+   "kind": "predict",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let n = -3;\nlet s = match n {\n    x if x < 0 => \"negative\",\n    0 => \"zero\",\n    _ => \"positive\",\n};\nprintln!(\"{s}\");",
+    "eng": "A match guard (if ...) adds an extra condition to an arm."
+   },
+   "code": {
+    "source": "let n = -3;\nlet s = match n {\n    x if x < 0 => \"negative\",\n    0 => \"zero\",\n    _ => \"positive\",\n};\nprintln!(\"{s}\");",
+    "output": "negative",
+    "wrong": [
+     "zero",
+     "positive",
+     "-3"
+    ],
+    "explain": "A match guard (if ...) adds an extra condition to an arm."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Pattern Syntax",
+      "url": "https://doc.rust-lang.org/book/ch19-03-pattern-syntax.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-block-value",
+   "kind": "predict",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let y = {\n    let x = 3;\n    x * 2\n};\nprintln!(\"{y}\");",
+    "eng": "A block's last expression (no semicolon) is its value."
+   },
+   "code": {
+    "source": "let y = {\n    let x = 3;\n    x * 2\n};\nprintln!(\"{y}\");",
+    "output": "6",
+    "wrong": [
+     "3",
+     "()",
+     "x * 2"
+    ],
+    "explain": "A block's last expression (no semicolon) is its value."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Control Flow",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-match-tuple",
+   "kind": "predict",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let p = (0, 5);\nmatch p {\n    (0, y) => println!(\"on y axis at {y}\"),\n    (x, 0) => println!(\"on x axis at {x}\"),\n    _ => println!(\"elsewhere\"),\n}",
+    "eng": "(0, y) matches any pair whose first value is 0 and binds the second to y."
+   },
+   "code": {
+    "source": "let p = (0, 5);\nmatch p {\n    (0, y) => println!(\"on y axis at {y}\"),\n    (x, 0) => println!(\"on x axis at {x}\"),\n    _ => println!(\"elsewhere\"),\n}",
+    "output": "on y axis at 5",
+    "wrong": [
+     "on x axis at 0",
+     "elsewhere",
+     "on y axis at 0"
+    ],
+    "explain": "(0, y) matches any pair whose first value is 0 and binds the second to y."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Control Flow",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-if-let",
+   "kind": "predict",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v = Some(3);\nif let Some(n) = v {\n    println!(\"got {n}\");\n} else {\n    println!(\"none\");\n}",
+    "eng": "if let runs the block only when the pattern matches, binding the inside value."
+   },
+   "code": {
+    "source": "let v = Some(3);\nif let Some(n) = v {\n    println!(\"got {n}\");\n} else {\n    println!(\"none\");\n}",
+    "output": "got 3",
+    "wrong": [
+     "none",
+     "got Some(3)",
+     "Some(3)"
+    ],
+    "explain": "if let runs the block only when the pattern matches, binding the inside value."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Concise Control Flow with if let",
+      "url": "https://doc.rust-lang.org/book/ch06-03-if-let.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-bool-not",
+   "kind": "predict",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", !(1 == 1));",
+    "eng": "! flips a bool."
+   },
+   "code": {
+    "source": "println!(\"{}\", !(1 == 1));",
+    "output": "false",
+    "wrong": [
+     "true",
+     "1",
+     "!true"
+    ],
+    "explain": "! flips a bool."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Control Flow",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-match-bind",
+   "kind": "predict",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let x = 9;\nlet msg = match x {\n    n @ 1..=9 => format!(\"digit {n}\"),\n    _ => String::from(\"big\"),\n};\nprintln!(\"{msg}\");",
+    "eng": "n @ 1..=9 checks the range and also names the value n."
+   },
+   "code": {
+    "source": "let x = 9;\nlet msg = match x {\n    n @ 1..=9 => format!(\"digit {n}\"),\n    _ => String::from(\"big\"),\n};\nprintln!(\"{msg}\");",
+    "output": "digit 9",
+    "wrong": [
+     "big",
+     "digit",
+     "digit n"
+    ],
+    "explain": "n @ 1..=9 checks the range and also names the value n."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Pattern Syntax",
+      "url": "https://doc.rust-lang.org/book/ch19-03-pattern-syntax.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-fill-match",
+   "kind": "fill",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let n = 3;\nmatch n {\n    3 => println!(\"three\"),\n    _ => println!(\"other\"),\n}",
+    "eng": "Choose a branch by comparing n with patterns."
+   },
+   "code": {
+    "source": "let n = 3;\n___ n {\n    3 => println!(\"three\"),\n    _ => println!(\"other\"),\n}",
+    "answer": "match",
+    "accept": [
+     "match"
+    ],
+    "wrong": [
+     "switch",
+     "case",
+     "when"
+    ],
+    "output": "three"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Control Flow",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "rs-fill-wild",
+   "kind": "fill",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let n = 8;\nlet s = match n {\n    1 => \"one\",\n    _ => \"other\",\n};\nprintln!(\"{s}\");",
+    "eng": "Add a catch-all arm for every other number."
+   },
+   "code": {
+    "source": "let n = 8;\nlet s = match n {\n    1 => \"one\",\n    ___ => \"other\",\n};\nprintln!(\"{s}\");",
+    "answer": "_",
+    "accept": [
+     "_"
+    ],
+    "wrong": [
+     "else",
+     "*",
+     "?"
+    ],
+    "output": "other"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Control Flow",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "rs-order-pass",
+   "kind": "order",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let score = 82;\nlet passed = score >= 50;\nlet label = if passed { \"pass\" } else { \"fail\" };\nprintln!(\"{label}\");",
+    "eng": "Check whether a score passes (50 or more) and print pass or fail."
+   },
+   "code": {
+    "lines": [
+     "let score = 82;",
+     "let passed = score >= 50;",
+     "let label = if passed { \"pass\" } else { \"fail\" };",
+     "println!(\"{label}\");"
+    ],
+    "output": "pass",
+    "alt": []
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Control Flow",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.8
+  },
+  {
+   "id": "rs-bug-nonexhaustive",
+   "kind": "bug",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let age = 70;\nlet s = match age {\n    0..=17 => \"minor\",\n    18..=64 => \"adult\",\n    _ => \"senior\",\n};\nprintln!(\"{s}\");",
+    "eng": "A 70-year-old should be a senior."
+   },
+   "code": {
+    "lines": [
+     "let age = 70;",
+     "let s = match age {",
+     "    0..=17 => \"minor\",",
+     "    18..=64 => \"adult\",",
+     "    65..=120 => \"senior\",",
+     "};",
+     "println!(\"{s}\");"
+    ],
+    "bug": 5,
+    "fix": "    _ => \"senior\",",
+    "why": "match must cover every possible value — an i32 can be above 120 or below 0. Use _ for the rest.",
+    "expect": "senior",
+    "actual": ""
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Control Flow",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "rs-bug-eq-assign",
+   "kind": "bug",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let n = 3;\nif n == 3 {\n    println!(\"three\");\n}",
+    "eng": "This should print three."
+   },
+   "code": {
+    "lines": [
+     "let n = 3;",
+     "if n = 3 {",
+     "    println!(\"three\");",
+     "}"
+    ],
+    "bug": 2,
+    "fix": "if n == 3 {",
+    "why": "= assigns; == compares. Rust refuses to use an assignment as a condition.",
+    "expect": "three",
+    "actual": ""
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Control Flow",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "rs-write-sign",
+   "kind": "write",
+   "skill": "control",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn sign(n: i32) -> &'static str {\n    match n {\n        x if x > 0 => \"positive\",\n        x if x < 0 => \"negative\",\n        _ => \"zero\",\n    }\n}",
+    "eng": "Write fn sign(n: i32) -> &'static str that returns \"positive\", \"negative\" or \"zero\"."
+   },
+   "code": {
+    "solution": "fn sign(n: i32) -> &'static str {\n    match n {\n        x if x > 0 => \"positive\",\n        x if x < 0 => \"negative\",\n        _ => \"zero\",\n    }\n}",
+    "tests": "assert_eq!(sign(5), \"positive\");\nassert_eq!(sign(-2), \"negative\");\nassert_eq!(sign(0), \"zero\");",
+    "starter": "fn sign(n: i32) -> &'static str {\n    \n}",
+    "accept": [
+     "fn sign(n: i32) -> &'static str {\n    match n {\n        x if x > 0 => \"positive\",\n        x if x < 0 => \"negative\",\n        _ => \"zero\",\n    }\n}",
+     "fn sign(n: i32) -> &'static str { if n > 0 { \"positive\" } else if n < 0 { \"negative\" } else { \"zero\" } }",
+     "fn sign(n: i32) -> &'static str { if n < 0 { \"negative\" } else if n > 0 { \"positive\" } else { \"zero\" } }",
+     "fn sign(n: i32) -> &'static str { if n == 0 { \"zero\" } else if n > 0 { \"positive\" } else { \"negative\" } }"
+    ]
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Control Flow",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.4
+  },
+  {
+   "id": "rs-for-range",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "for i in 0..3 {\n    println!(\"{i}\");\n}",
+    "eng": "0..3 goes 0, 1, 2 — the end is not included."
+   },
+   "code": {
+    "source": "for i in 0..3 {\n    println!(\"{i}\");\n}",
+    "output": "0\n1\n2",
+    "wrong": [
+     "0\n1\n2\n3",
+     "1\n2\n3",
+     "3"
+    ],
+    "explain": "0..3 goes 0, 1, 2 — the end is not included."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Repetition with Loops",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-range-incl",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let s: i32 = (1..=4).sum();\nprintln!(\"{s}\");",
+    "eng": "1..=4 includes 4: 1 + 2 + 3 + 4."
+   },
+   "code": {
+    "source": "let s: i32 = (1..=4).sum();\nprintln!(\"{s}\");",
+    "output": "10",
+    "wrong": [
+     "6",
+     "4",
+     "15"
+    ],
+    "explain": "1..=4 includes 4: 1 + 2 + 3 + 4."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Repetition with Loops",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-while",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut n = 3;\nwhile n > 0 {\n    println!(\"{n}\");\n    n -= 1;\n}",
+    "eng": "while repeats as long as the condition holds."
+   },
+   "code": {
+    "source": "let mut n = 3;\nwhile n > 0 {\n    println!(\"{n}\");\n    n -= 1;\n}",
+    "output": "3\n2\n1",
+    "wrong": [
+     "3\n2\n1\n0",
+     "2\n1\n0",
+     "1\n2\n3"
+    ],
+    "explain": "while repeats as long as the condition holds."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Repetition with Loops",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-loop-break-value",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut c = 0;\nlet r = loop {\n    c += 1;\n    if c == 4 {\n        break c * 10;\n    }\n};\nprintln!(\"{r}\");",
+    "eng": "break can carry a value out of a loop."
+   },
+   "code": {
+    "source": "let mut c = 0;\nlet r = loop {\n    c += 1;\n    if c == 4 {\n        break c * 10;\n    }\n};\nprintln!(\"{r}\");",
+    "output": "40",
+    "wrong": [
+     "4",
+     "30",
+     "()"
+    ],
+    "explain": "break can carry a value out of a loop."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Repetition with Loops",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-continue",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "for i in 1..=5 {\n    if i % 2 == 0 {\n        continue;\n    }\n    println!(\"{i}\");\n}",
+    "eng": "continue skips the rest of this pass, so even numbers aren't printed."
+   },
+   "code": {
+    "source": "for i in 1..=5 {\n    if i % 2 == 0 {\n        continue;\n    }\n    println!(\"{i}\");\n}",
+    "output": "1\n3\n5",
+    "wrong": [
+     "2\n4",
+     "1\n2\n3\n4\n5",
+     "1"
+    ],
+    "explain": "continue skips the rest of this pass, so even numbers aren't printed."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Repetition with Loops",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-rev-range",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "for i in (1..4).rev() {\n    println!(\"{i}\");\n}",
+    "eng": "(1..4).rev() runs 3, 2, 1."
+   },
+   "code": {
+    "source": "for i in (1..4).rev() {\n    println!(\"{i}\");\n}",
+    "output": "3\n2\n1",
+    "wrong": [
+     "4\n3\n2\n1",
+     "1\n2\n3",
+     "3\n2\n1\n0"
+    ],
+    "explain": "(1..4).rev() runs 3, 2, 1."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Repetition with Loops",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-step-by",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v: Vec<i32> = (0..10).step_by(3).collect();\nprintln!(\"{:?}\", v);",
+    "eng": "step_by(3) takes every third value."
+   },
+   "code": {
+    "source": "let v: Vec<i32> = (0..10).step_by(3).collect();\nprintln!(\"{:?}\", v);",
+    "output": "[0, 3, 6, 9]",
+    "wrong": [
+     "[0, 3, 6]",
+     "[3, 6, 9]",
+     "[0, 3, 6, 9, 12]"
+    ],
+    "explain": "step_by(3) takes every third value."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Repetition with Loops",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-enumerate",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "for (i, c) in ['a', 'b'].iter().enumerate() {\n    println!(\"{i}:{c}\");\n}",
+    "eng": "enumerate() gives (index, item) pairs."
+   },
+   "code": {
+    "source": "for (i, c) in ['a', 'b'].iter().enumerate() {\n    println!(\"{i}:{c}\");\n}",
+    "output": "0:a\n1:b",
+    "wrong": [
+     "1:a\n2:b",
+     "a:0\nb:1",
+     "0:a"
+    ],
+    "explain": "enumerate() gives (index, item) pairs."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Repetition with Loops",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-labeled-break",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "'outer: for i in 0..3 {\n    for j in 0..3 {\n        if i + j == 2 {\n            println!(\"{i},{j}\");\n            break 'outer;\n        }\n    }\n}",
+    "eng": "break 'outer leaves both loops at the first pair that adds up to 2."
+   },
+   "code": {
+    "source": "'outer: for i in 0..3 {\n    for j in 0..3 {\n        if i + j == 2 {\n            println!(\"{i},{j}\");\n            break 'outer;\n        }\n    }\n}",
+    "output": "0,2",
+    "wrong": [
+     "1,1",
+     "2,0",
+     "0,2\n1,1\n2,0"
+    ],
+    "explain": "break 'outer leaves both loops at the first pair that adds up to 2."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Loop Labels",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#loop-labels-to-disambiguate-between-multiple-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-sum-loop",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut total = 0;\nfor n in [2, 4, 6] {\n    total += n;\n}\nprintln!(\"{total}\");",
+    "eng": "The loop adds 2, 4 and 6 to total."
+   },
+   "code": {
+    "source": "let mut total = 0;\nfor n in [2, 4, 6] {\n    total += n;\n}\nprintln!(\"{total}\");",
+    "output": "12",
+    "wrong": [
+     "6",
+     "246",
+     "0"
+    ],
+    "explain": "The loop adds 2, 4 and 6 to total."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Repetition with Loops",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-empty-range",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "for i in 5..5 {\n    println!(\"{i}\");\n}\nprintln!(\"done\");",
+    "eng": "5..5 is empty, so the loop body never runs."
+   },
+   "code": {
+    "source": "for i in 5..5 {\n    println!(\"{i}\");\n}\nprintln!(\"done\");",
+    "output": "done",
+    "wrong": [
+     "5\ndone",
+     "done\n5",
+     "(nothing)"
+    ],
+    "explain": "5..5 is empty, so the loop body never runs."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Repetition with Loops",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-fill-incl",
+   "kind": "fill",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "for i in 1..=3 {\n    println!(\"{i}\");\n}",
+    "eng": "Loop over 1, 2 and 3 (including 3)."
+   },
+   "code": {
+    "source": "for i in 1___3 {\n    println!(\"{i}\");\n}",
+    "answer": "..=",
+    "accept": [
+     "..="
+    ],
+    "wrong": [
+     "..",
+     "...",
+     "to"
+    ],
+    "output": "1\n2\n3"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Repetition with Loops",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "rs-fill-break",
+   "kind": "fill",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut n = 0;\nloop {\n    n += 1;\n    if n == 3 {\n        break;\n    }\n}\nprintln!(\"{n}\");",
+    "eng": "Stop the loop when n reaches 3."
+   },
+   "code": {
+    "source": "let mut n = 0;\nloop {\n    n += 1;\n    if n == 3 {\n        ___;\n    }\n}\nprintln!(\"{n}\");",
+    "answer": "break",
+    "accept": [
+     "break"
+    ],
+    "wrong": [
+     "exit",
+     "stop",
+     "end"
+    ],
+    "output": "3"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Repetition with Loops",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "rs-order-countdown",
+   "kind": "order",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut n = 3;\nwhile n > 0 {\n    println!(\"{n}\");\n    n -= 1;\n}\nprintln!(\"liftoff\");",
+    "eng": "Count down from 3, then print liftoff."
+   },
+   "code": {
+    "lines": [
+     "let mut n = 3;",
+     "while n > 0 {",
+     "    println!(\"{n}\");",
+     "    n -= 1;",
+     "}",
+     "println!(\"liftoff\");"
+    ],
+    "output": "3\n2\n1\nliftoff",
+    "alt": []
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Repetition with Loops",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.8
+  },
+  {
+   "id": "rs-bug-off-by-one",
+   "kind": "bug",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "for i in 1..=5 {\n    println!(\"{i}\");\n}",
+    "eng": "This should print 1 to 5."
+   },
+   "code": {
+    "lines": [
+     "for i in 1..5 {",
+     "    println!(\"{i}\");",
+     "}"
+    ],
+    "bug": 1,
+    "fix": "for i in 1..=5 {",
+    "why": "1..5 stops before 5; use 1..=5 to include it.",
+    "expect": "1\n2\n3\n4\n5",
+    "actual": "1\n2\n3\n4"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Repetition with Loops",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "rs-bug-while-mut",
+   "kind": "bug",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut n = 3;\nwhile n > 0 {\n    n -= 1;\n}\nprintln!(\"{n}\");",
+    "eng": "This should count n down to 0."
+   },
+   "code": {
+    "lines": [
+     "let n = 3;",
+     "while n > 0 {",
+     "    n -= 1;",
+     "}",
+     "println!(\"{n}\");"
+    ],
+    "bug": 1,
+    "fix": "let mut n = 3;",
+    "why": "n changes inside the loop, so it must be declared mut.",
+    "expect": "0",
+    "actual": ""
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Repetition with Loops",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "rs-write-factorial",
+   "kind": "write",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn factorial(n: u64) -> u64 {\n    (1..=n).product()\n}",
+    "eng": "Write fn factorial(n: u64) -> u64 (factorial(0) is 1)."
+   },
+   "code": {
+    "solution": "fn factorial(n: u64) -> u64 {\n    (1..=n).product()\n}",
+    "tests": "assert_eq!(factorial(5), 120);\nassert_eq!(factorial(0), 1);",
+    "starter": "fn factorial(n: u64) -> u64 {\n    \n}",
+    "accept": [
+     "fn factorial(n: u64) -> u64 {\n    (1..=n).product()\n}",
+     "fn factorial(n: u64) -> u64 { let mut r = 1; for i in 1..=n { r *= i; } r }",
+     "fn factorial(n: u64) -> u64 { if n == 0 { 1 } else { n * factorial(n - 1) } }",
+     "fn factorial(n: u64) -> u64 { (1..=n).product::<u64>() }"
+    ]
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Repetition with Loops",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.4
+  },
+  {
+   "id": "rs-vec-push",
+   "kind": "predict",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut v = vec![1, 2];\nv.push(3);\nprintln!(\"{:?}\", v);",
+    "eng": "push adds to the end of a Vec."
+   },
+   "code": {
+    "source": "let mut v = vec![1, 2];\nv.push(3);\nprintln!(\"{:?}\", v);",
+    "output": "[1, 2, 3]",
+    "wrong": [
+     "[1, 2]",
+     "[3, 1, 2]",
+     "[1, 2, [3]]"
+    ],
+    "explain": "push adds to the end of a Vec."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-vec-len",
+   "kind": "predict",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", vec![10, 20, 30].len());",
+    "eng": "len() is the number of items."
+   },
+   "code": {
+    "source": "println!(\"{}\", vec![10, 20, 30].len());",
+    "output": "3",
+    "wrong": [
+     "60",
+     "2",
+     "30"
+    ],
+    "explain": "len() is the number of items."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-vec-index",
+   "kind": "predict",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v = vec!['a', 'b', 'c'];\nprintln!(\"{}\", v[1]);",
+    "eng": "Indexes start at 0, so v[1] is the second item."
+   },
+   "code": {
+    "source": "let v = vec!['a', 'b', 'c'];\nprintln!(\"{}\", v[1]);",
+    "output": "b",
+    "wrong": [
+     "a",
+     "c",
+     "'b'"
+    ],
+    "explain": "Indexes start at 0, so v[1] is the second item."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-vec-get",
+   "kind": "predict",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v = vec![1, 2, 3];\nprintln!(\"{:?}\", v.get(10));",
+    "eng": "get() returns None instead of crashing when the index is out of range."
+   },
+   "code": {
+    "source": "let v = vec![1, 2, 3];\nprintln!(\"{:?}\", v.get(10));",
+    "output": "None",
+    "wrong": [
+     "0",
+     "Some(0)",
+     "3"
+    ],
+    "explain": "get() returns None instead of crashing when the index is out of range."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-vec-get-some",
+   "kind": "predict",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v = vec![1, 2, 3];\nprintln!(\"{:?}\", v.get(0));",
+    "eng": "get() wraps a found item in Some."
+   },
+   "code": {
+    "source": "let v = vec![1, 2, 3];\nprintln!(\"{:?}\", v.get(0));",
+    "output": "Some(1)",
+    "wrong": [
+     "1",
+     "Some(0)",
+     "None"
+    ],
+    "explain": "get() wraps a found item in Some."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-vec-pop",
+   "kind": "predict",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut v = vec![1, 2, 3];\nlet last = v.pop();\nprintln!(\"{:?} {:?}\", last, v);",
+    "eng": "pop() removes and returns the last item, as an Option."
+   },
+   "code": {
+    "source": "let mut v = vec![1, 2, 3];\nlet last = v.pop();\nprintln!(\"{:?} {:?}\", last, v);",
+    "output": "Some(3) [1, 2]",
+    "wrong": [
+     "3 [1, 2]",
+     "Some(3) [1, 2, 3]",
+     "Some(1) [2, 3]"
+    ],
+    "explain": "pop() removes and returns the last item, as an Option."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-vec-contains",
+   "kind": "predict",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", vec![3, 5].contains(&5));",
+    "eng": "contains() takes a reference to the value to look for."
+   },
+   "code": {
+    "source": "println!(\"{}\", vec![3, 5].contains(&5));",
+    "output": "true",
+    "wrong": [
+     "false",
+     "1",
+     "Some(1)"
+    ],
+    "explain": "contains() takes a reference to the value to look for."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-vec-sort",
+   "kind": "predict",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut v = vec![3, 1, 2];\nv.sort();\nprintln!(\"{:?}\", v);",
+    "eng": "sort() orders the Vec in place."
+   },
+   "code": {
+    "source": "let mut v = vec![3, 1, 2];\nv.sort();\nprintln!(\"{:?}\", v);",
+    "output": "[1, 2, 3]",
+    "wrong": [
+     "[3, 1, 2]",
+     "[3, 2, 1]",
+     "()"
+    ],
+    "explain": "sort() orders the Vec in place."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-vec-iter-sum",
+   "kind": "predict",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v = vec![1, 2, 3];\nlet s: i32 = v.iter().sum();\nprintln!(\"{s}\");",
+    "eng": "iter().sum() adds the items."
+   },
+   "code": {
+    "source": "let v = vec![1, 2, 3];\nlet s: i32 = v.iter().sum();\nprintln!(\"{s}\");",
+    "output": "6",
+    "wrong": [
+     "3",
+     "123",
+     "[1, 2, 3]"
+    ],
+    "explain": "iter().sum() adds the items."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-vec-slice",
+   "kind": "predict",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v = [1, 2, 3, 4, 5];\nprintln!(\"{:?}\", &v[1..3]);",
+    "eng": "&v[1..3] is a slice of items 1 and 2."
+   },
+   "code": {
+    "source": "let v = [1, 2, 3, 4, 5];\nprintln!(\"{:?}\", &v[1..3]);",
+    "output": "[2, 3]",
+    "wrong": [
+     "[2, 3, 4]",
+     "[1, 2]",
+     "[1, 2, 3]"
+    ],
+    "explain": "&v[1..3] is a slice of items 1 and 2."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "The Slice Type",
+      "url": "https://doc.rust-lang.org/book/ch04-03-slices.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-vec-iter-mut",
+   "kind": "predict",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut v = vec![1, 2, 3];\nfor x in v.iter_mut() {\n    *x *= 10;\n}\nprintln!(\"{:?}\", v);",
+    "eng": "iter_mut() lets the loop change each item through *x."
+   },
+   "code": {
+    "source": "let mut v = vec![1, 2, 3];\nfor x in v.iter_mut() {\n    *x *= 10;\n}\nprintln!(\"{:?}\", v);",
+    "output": "[10, 20, 30]",
+    "wrong": [
+     "[1, 2, 3]",
+     "[10, 2, 3]",
+     "[11, 12, 13]"
+    ],
+    "explain": "iter_mut() lets the loop change each item through *x."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-array-repeat",
+   "kind": "predict",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let a = [0; 4];\nprintln!(\"{:?}\", a);",
+    "eng": "[0; 4] is an array of four zeros."
+   },
+   "code": {
+    "source": "let a = [0; 4];\nprintln!(\"{:?}\", a);",
+    "output": "[0, 0, 0, 0]",
+    "wrong": [
+     "[0, 4]",
+     "[4]",
+     "[0, 0, 0]"
+    ],
+    "explain": "[0; 4] is an array of four zeros."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-vec-first",
+   "kind": "predict",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v: Vec<i32> = Vec::new();\nprintln!(\"{:?}\", v.first());",
+    "eng": "first() on an empty Vec is None."
+   },
+   "code": {
+    "source": "let v: Vec<i32> = Vec::new();\nprintln!(\"{:?}\", v.first());",
+    "output": "None",
+    "wrong": [
+     "0",
+     "Some(0)",
+     "[]"
+    ],
+    "explain": "first() on an empty Vec is None."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-vec-join",
+   "kind": "predict",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", vec![\"a\", \"b\"].join(\"-\"));",
+    "eng": "join() glues strings together with a separator."
+   },
+   "code": {
+    "source": "println!(\"{}\", vec![\"a\", \"b\"].join(\"-\"));",
+    "output": "a-b",
+    "wrong": [
+     "ab",
+     "a, b",
+     "[\"a\", \"b\"]"
+    ],
+    "explain": "join() glues strings together with a separator."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "rs-fill-vec-macro",
+   "kind": "fill",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v = vec![1, 2, 3];\nprintln!(\"{}\", v.len());",
+    "eng": "Create a vector with three numbers."
+   },
+   "code": {
+    "source": "let v = ___[1, 2, 3];\nprintln!(\"{}\", v.len());",
+    "answer": "vec!",
+    "accept": [
+     "vec!"
+    ],
+    "wrong": [
+     "Vec",
+     "array!",
+     "list!"
+    ],
+    "output": "3"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "rs-fill-push",
+   "kind": "fill",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut v = vec![1];\nv.push(4);\nprintln!(\"{:?}\", v);",
+    "eng": "Add 4 to the end of the vector."
+   },
+   "code": {
+    "source": "let mut v = vec![1];\nv.___(4);\nprintln!(\"{:?}\", v);",
+    "answer": "push",
+    "accept": [
+     "push"
+    ],
+    "wrong": [
+     "append",
+     "add",
+     "insert"
+    ],
+    "output": "[1, 4]"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "rs-order-vec",
+   "kind": "order",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut v = Vec::new();\nv.push(5);\nv.push(7);\nprintln!(\"{:?}\", v);",
+    "eng": "Start an empty vector, add 5 then 7, and print it."
+   },
+   "code": {
+    "lines": [
+     "let mut v = Vec::new();",
+     "v.push(5);",
+     "v.push(7);",
+     "println!(\"{:?}\", v);"
+    ],
+    "output": "[5, 7]",
+    "alt": []
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.8
+  },
+  {
+   "id": "rs-bug-vec-mut",
+   "kind": "bug",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut v = vec![1];\nv.push(2);\nprintln!(\"{:?}\", v);",
+    "eng": "This should print [1, 2]."
+   },
+   "code": {
+    "lines": [
+     "let v = vec![1];",
+     "v.push(2);",
+     "println!(\"{:?}\", v);"
+    ],
+    "bug": 1,
+    "fix": "let mut v = vec![1];",
+    "why": "Pushing changes the vector, so it must be mut.",
+    "expect": "[1, 2]",
+    "actual": ""
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "rs-bug-out-of-bounds",
+   "kind": "bug",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v = vec![1, 2, 3];\nprintln!(\"{}\", v[2]);",
+    "eng": "This should print the last item, 3."
+   },
+   "code": {
+    "lines": [
+     "let v = vec![1, 2, 3];",
+     "println!(\"{}\", v[3]);"
+    ],
+    "bug": 2,
+    "fix": "println!(\"{}\", v[2]);",
+    "why": "Three items have indexes 0, 1 and 2; v[3] panics.",
+    "expect": "3",
+    "actual": ""
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "rs-write-largest",
+   "kind": "write",
+   "skill": "vectors",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn largest(v: &[i32]) -> i32 {\n    *v.iter().max().unwrap()\n}",
+    "eng": "Write fn largest(v: &[i32]) -> i32 that returns the biggest number (v is never empty)."
+   },
+   "code": {
+    "solution": "fn largest(v: &[i32]) -> i32 {\n    *v.iter().max().unwrap()\n}",
+    "tests": "assert_eq!(largest(&[3, 9, 2]), 9);\nassert_eq!(largest(&[-5]), -5);",
+    "starter": "fn largest(v: &[i32]) -> i32 {\n    \n}",
+    "accept": [
+     "fn largest(v: &[i32]) -> i32 {\n    *v.iter().max().unwrap()\n}",
+     "fn largest(v: &[i32]) -> i32 { let mut m = v[0]; for &x in v { if x > m { m = x; } } m }",
+     "fn largest(v: &[i32]) -> i32 { *v.iter().max().unwrap() }"
+    ]
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Lists of Values with Vectors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.4
+  },
+  {
+   "id": "rs-copy",
+   "kind": "predict",
+   "skill": "ownership",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let a = 5;\nlet b = a;\nprintln!(\"{a} {b}\");",
+    "eng": "Integers are Copy: b gets its own copy and a stays usable."
+   },
+   "code": {
+    "source": "let a = 5;\nlet b = a;\nprintln!(\"{a} {b}\");",
+    "output": "5 5",
+    "wrong": [
+     "5",
+     "0 5",
+     "5 0"
+    ],
+    "explain": "Integers are Copy: b gets its own copy and a stays usable."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Understanding Ownership",
+      "url": "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-clone",
+   "kind": "predict",
+   "skill": "ownership",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let a = String::from(\"hi\");\nlet b = a.clone();\nprintln!(\"{a} {b}\");",
+    "eng": "clone() makes a deep copy, so both Strings are usable."
+   },
+   "code": {
+    "source": "let a = String::from(\"hi\");\nlet b = a.clone();\nprintln!(\"{a} {b}\");",
+    "output": "hi hi",
+    "wrong": [
+     "hi",
+     "hi hihi",
+     "b"
+    ],
+    "explain": "clone() makes a deep copy, so both Strings are usable."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Understanding Ownership",
+      "url": "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-borrow",
+   "kind": "predict",
+   "skill": "ownership",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn len(s: &String) -> usize {\n    s.len()\n}\n\nfn main() {\n    let s = String::from(\"hello\");\n    let n = len(&s);\n    println!(\"{s} {n}\");\n}",
+    "eng": "&s lends the String without moving it, so s is still usable afterwards."
+   },
+   "code": {
+    "source": "fn len(s: &String) -> usize {\n    s.len()\n}\n\nfn main() {\n    let s = String::from(\"hello\");\n    let n = len(&s);\n    println!(\"{s} {n}\");\n}",
+    "output": "hello 5",
+    "wrong": [
+     "hello",
+     "5",
+     "hello 4"
+    ],
+    "explain": "&s lends the String without moving it, so s is still usable afterwards."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "References and Borrowing",
+      "url": "https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-mut-borrow",
+   "kind": "predict",
+   "skill": "ownership",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn add_one(v: &mut Vec<i32>) {\n    v.push(1);\n}\n\nfn main() {\n    let mut v = vec![];\n    add_one(&mut v);\n    add_one(&mut v);\n    println!(\"{:?}\", v);\n}",
+    "eng": "&mut lets the function change the caller's vector."
+   },
+   "code": {
+    "source": "fn add_one(v: &mut Vec<i32>) {\n    v.push(1);\n}\n\nfn main() {\n    let mut v = vec![];\n    add_one(&mut v);\n    add_one(&mut v);\n    println!(\"{:?}\", v);\n}",
+    "output": "[1, 1]",
+    "wrong": [
+     "[]",
+     "[1]",
+     "[1, 2]"
+    ],
+    "explain": "&mut lets the function change the caller's vector."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Mutable References",
+      "url": "https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html#mutable-references"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-deref",
+   "kind": "predict",
+   "skill": "ownership",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut x = 5;\n{\n    let r = &mut x;\n    *r += 1;\n}\nprintln!(\"{x}\");",
+    "eng": "*r reaches the value behind the reference."
+   },
+   "code": {
+    "source": "let mut x = 5;\n{\n    let r = &mut x;\n    *r += 1;\n}\nprintln!(\"{x}\");",
+    "output": "6",
+    "wrong": [
+     "5",
+     "1",
+     "&6"
+    ],
+    "explain": "*r reaches the value behind the reference."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Understanding Ownership",
+      "url": "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-scope-drop",
+   "kind": "predict",
+   "skill": "ownership",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "struct Noisy(&'static str);\n\nimpl Drop for Noisy {\n    fn drop(&mut self) {\n        println!(\"drop {}\", self.0);\n    }\n}\n\nfn main() {\n    let _a = Noisy(\"a\");\n    {\n        let _b = Noisy(\"b\");\n    }\n    println!(\"end\");\n}",
+    "eng": "Values are dropped at the end of their scope: b leaves first, a after main's last line."
+   },
+   "code": {
+    "source": "struct Noisy(&'static str);\n\nimpl Drop for Noisy {\n    fn drop(&mut self) {\n        println!(\"drop {}\", self.0);\n    }\n}\n\nfn main() {\n    let _a = Noisy(\"a\");\n    {\n        let _b = Noisy(\"b\");\n    }\n    println!(\"end\");\n}",
+    "output": "drop b\nend\ndrop a",
+    "wrong": [
+     "drop a\ndrop b\nend",
+     "end\ndrop b\ndrop a",
+     "drop b\ndrop a\nend"
+    ],
+    "explain": "Values are dropped at the end of their scope: b leaves first, a after main's last line."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Running Code on Cleanup with the Drop Trait",
+      "url": "https://doc.rust-lang.org/book/ch15-03-drop.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-move-clone-arg",
+   "kind": "predict",
+   "skill": "ownership",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn takes(s: String) -> usize {\n    s.len()\n}\n\nfn main() {\n    let s = String::from(\"four\");\n    let n = takes(s.clone());\n    println!(\"{s} {n}\");\n}",
+    "eng": "Passing a clone moves the copy into the function; s itself stays."
+   },
+   "code": {
+    "source": "fn takes(s: String) -> usize {\n    s.len()\n}\n\nfn main() {\n    let s = String::from(\"four\");\n    let n = takes(s.clone());\n    println!(\"{s} {n}\");\n}",
+    "output": "four 4",
+    "wrong": [
+     "4",
+     "four",
+     "four four"
+    ],
+    "explain": "Passing a clone moves the copy into the function; s itself stays."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Understanding Ownership",
+      "url": "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-first-word",
+   "kind": "predict",
+   "skill": "ownership",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn first_word(s: &str) -> &str {\n    s.split(' ').next().unwrap()\n}\n\nfn main() {\n    println!(\"{}\", first_word(\"hello world\"));\n}",
+    "eng": "The function returns a slice borrowed from the input."
+   },
+   "code": {
+    "source": "fn first_word(s: &str) -> &str {\n    s.split(' ').next().unwrap()\n}\n\nfn main() {\n    println!(\"{}\", first_word(\"hello world\"));\n}",
+    "output": "hello",
+    "wrong": [
+     "hello world",
+     "world",
+     "h"
+    ],
+    "explain": "The function returns a slice borrowed from the input."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "The Slice Type",
+      "url": "https://doc.rust-lang.org/book/ch04-03-slices.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-shadow-move",
+   "kind": "predict",
+   "skill": "ownership",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let s = String::from(\"a\");\nlet s = s + \"b\";\nprintln!(\"{s}\");",
+    "eng": "s + \"b\" moves the old s into the new one."
+   },
+   "code": {
+    "source": "let s = String::from(\"a\");\nlet s = s + \"b\";\nprintln!(\"{s}\");",
+    "output": "ab",
+    "wrong": [
+     "a",
+     "b",
+     "a b"
+    ],
+    "explain": "s + \"b\" moves the old s into the new one."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Understanding Ownership",
+      "url": "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-ref-deref-math",
+   "kind": "predict",
+   "skill": "ownership",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let a = 3;\nlet r = &a;\nprintln!(\"{}\", *r + 1);",
+    "eng": "*r is the 3 that r points to."
+   },
+   "code": {
+    "source": "let a = 3;\nlet r = &a;\nprintln!(\"{}\", *r + 1);",
+    "output": "4",
+    "wrong": [
+     "3",
+     "&4",
+     "error"
+    ],
+    "explain": "*r is the 3 that r points to."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Understanding Ownership",
+      "url": "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-fill-ref",
+   "kind": "fill",
+   "skill": "ownership",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn show(s: &String) -> String {\n    s.clone()\n}\n\nfn main() {\n    let name = String::from(\"Ada\");\n    let copy = show(&name);\n    println!(\"{name} {copy}\");\n}",
+    "eng": "Borrow the String instead of taking ownership of it."
+   },
+   "code": {
+    "source": "fn show(s: ___String) -> String {\n    s.clone()\n}\n\nfn main() {\n    let name = String::from(\"Ada\");\n    let copy = show(&name);\n    println!(\"{name} {copy}\");\n}",
+    "answer": "&",
+    "accept": [
+     "&"
+    ],
+    "wrong": [
+     "*",
+     "~",
+     "@"
+    ],
+    "output": "Ada Ada"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Understanding Ownership",
+      "url": "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "rs-fill-clone",
+   "kind": "fill",
+   "skill": "ownership",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let a = String::from(\"x\");\nlet b = a.clone();\nprintln!(\"{a} {b}\");",
+    "eng": "Copy a so that both strings can be used."
+   },
+   "code": {
+    "source": "let a = String::from(\"x\");\nlet b = a.___();\nprintln!(\"{a} {b}\");",
+    "answer": "clone",
+    "accept": [
+     "clone"
+    ],
+    "wrong": [
+     "copy",
+     "dup",
+     "borrow"
+    ],
+    "output": "x x"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Understanding Ownership",
+      "url": "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "rs-order-borrow",
+   "kind": "order",
+   "skill": "ownership",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut s = String::from(\"hi\");\nlet r = &mut s;\nr.push('!');\nprintln!(\"{s}\");",
+    "eng": "Make a String, borrow it mutably, add \"!\", then print it."
+   },
+   "code": {
+    "lines": [
+     "let mut s = String::from(\"hi\");",
+     "let r = &mut s;",
+     "r.push('!');",
+     "println!(\"{s}\");"
+    ],
+    "output": "hi!",
+    "alt": []
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Understanding Ownership",
+      "url": "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.2
+  },
+  {
+   "id": "rs-bug-use-after-move",
+   "kind": "bug",
+   "skill": "ownership",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let a = String::from(\"hi\");\nlet b = a.clone();\nprintln!(\"{a} {b}\");",
+    "eng": "This should print hi hi."
+   },
+   "code": {
+    "lines": [
+     "let a = String::from(\"hi\");",
+     "let b = a;",
+     "println!(\"{a} {b}\");"
+    ],
+    "bug": 2,
+    "fix": "let b = a.clone();",
+    "why": "let b = a moves the String into b, so a can't be used after; clone it instead.",
+    "expect": "hi hi",
+    "actual": ""
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Understanding Ownership",
+      "url": "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "rs-bug-mut-borrow",
+   "kind": "bug",
+   "skill": "ownership",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn grow(v: &mut Vec<i32>) {\n    v.push(1);\n}\nfn main() {\n    let mut v = vec![0];\n    grow(&mut v);\n    println!(\"{:?}\", v);\n}",
+    "eng": "This should print [0, 1]."
+   },
+   "code": {
+    "lines": [
+     "fn grow(v: &mut Vec<i32>) {",
+     "    v.push(1);",
+     "}",
+     "fn main() {",
+     "    let mut v = vec![0];",
+     "    grow(&v);",
+     "    println!(\"{:?}\", v);",
+     "}"
+    ],
+    "bug": 6,
+    "fix": "    grow(&mut v);",
+    "why": "The function needs &mut Vec, so the caller must lend it with &mut.",
+    "expect": "[0, 1]",
+    "actual": ""
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Understanding Ownership",
+      "url": "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "rs-write-exclaim",
+   "kind": "write",
+   "skill": "ownership",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn exclaim(s: &mut String) {\n    s.push('!');\n}",
+    "eng": "Write fn exclaim(s: &mut String) that adds \"!\" to the end of s."
+   },
+   "code": {
+    "solution": "fn exclaim(s: &mut String) {\n    s.push('!');\n}",
+    "tests": "let mut s = String::from(\"hi\");\nexclaim(&mut s);\nassert_eq!(s, \"hi!\");",
+    "starter": "fn exclaim(s: &mut String) {\n    \n}",
+    "accept": [
+     "fn exclaim(s: &mut String) {\n    s.push('!');\n}",
+     "fn exclaim(s: &mut String) { s.push_str(\"!\"); }",
+     "fn exclaim(s: &mut String) { *s += \"!\"; }"
+    ]
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Understanding Ownership",
+      "url": "https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.6
+  },
+  {
+   "id": "rs-struct-field",
+   "kind": "predict",
+   "skill": "structs",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "struct Point {\n    x: i32,\n    y: i32,\n}\n\nfn main() {\n    let p = Point { x: 1, y: 2 };\n    println!(\"{}\", p.x + p.y);\n}",
+    "eng": "p.x and p.y read the struct's fields."
+   },
+   "code": {
+    "source": "struct Point {\n    x: i32,\n    y: i32,\n}\n\nfn main() {\n    let p = Point { x: 1, y: 2 };\n    println!(\"{}\", p.x + p.y);\n}",
+    "output": "3",
+    "wrong": [
+     "1",
+     "12",
+     "Point"
+    ],
+    "explain": "p.x and p.y read the struct's fields."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Using Structs to Structure Related Data",
+      "url": "https://doc.rust-lang.org/book/ch05-00-structs.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-method",
+   "kind": "predict",
+   "skill": "structs",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n}\n\nfn main() {\n    println!(\"{}\", Rect { w: 3, h: 4 }.area());\n}",
+    "eng": "area(&self) is a method; self is the Rect it was called on."
+   },
+   "code": {
+    "source": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n}\n\nfn main() {\n    println!(\"{}\", Rect { w: 3, h: 4 }.area());\n}",
+    "output": "12",
+    "wrong": [
+     "7",
+     "34",
+     "14"
+    ],
+    "explain": "area(&self) is a method; self is the Rect it was called on."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Method Syntax",
+      "url": "https://doc.rust-lang.org/book/ch05-03-method-syntax.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-assoc-fn",
+   "kind": "predict",
+   "skill": "structs",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn square(s: u32) -> Self {\n        Rect { w: s, h: s }\n    }\n}\n\nfn main() {\n    println!(\"{}\", Rect::square(5).w);\n}",
+    "eng": "square() has no self — it's called with Rect:: and builds a new Rect."
+   },
+   "code": {
+    "source": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn square(s: u32) -> Self {\n        Rect { w: s, h: s }\n    }\n}\n\nfn main() {\n    println!(\"{}\", Rect::square(5).w);\n}",
+    "output": "5",
+    "wrong": [
+     "25",
+     "10",
+     "Rect"
+    ],
+    "explain": "square() has no self — it's called with Rect:: and builds a new Rect."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Associated Functions",
+      "url": "https://doc.rust-lang.org/book/ch05-03-method-syntax.html#associated-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-derive-debug",
+   "kind": "predict",
+   "skill": "structs",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "#[derive(Debug)]\nstruct P {\n    x: i32,\n}\n\nfn main() {\n    println!(\"{:?}\", P { x: 1 });\n}",
+    "eng": "#[derive(Debug)] lets {:?} print the struct with its field names."
+   },
+   "code": {
+    "source": "#[derive(Debug)]\nstruct P {\n    x: i32,\n}\n\nfn main() {\n    println!(\"{:?}\", P { x: 1 });\n}",
+    "output": "P { x: 1 }",
+    "wrong": [
+     "{x: 1}",
+     "P(1)",
+     "P { 1 }"
+    ],
+    "explain": "#[derive(Debug)] lets {:?} print the struct with its field names."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Using Structs to Structure Related Data",
+      "url": "https://doc.rust-lang.org/book/ch05-00-structs.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-struct-update",
+   "kind": "predict",
+   "skill": "structs",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "struct Point {\n    x: i32,\n    y: i32,\n}\n\nfn main() {\n    let a = Point { x: 1, y: 2 };\n    let b = Point { x: 9, ..a };\n    println!(\"{} {}\", b.x, b.y);\n}",
+    "eng": "..a copies the remaining fields from a."
+   },
+   "code": {
+    "source": "struct Point {\n    x: i32,\n    y: i32,\n}\n\nfn main() {\n    let a = Point { x: 1, y: 2 };\n    let b = Point { x: 9, ..a };\n    println!(\"{} {}\", b.x, b.y);\n}",
+    "output": "9 2",
+    "wrong": [
+     "1 2",
+     "9 9",
+     "9 0"
+    ],
+    "explain": "..a copies the remaining fields from a."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Struct Update Syntax",
+      "url": "https://doc.rust-lang.org/book/ch05-01-defining-structs.html#creating-instances-from-other-instances-with-struct-update-syntax"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-tuple-struct",
+   "kind": "predict",
+   "skill": "structs",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "struct Color(u8, u8, u8);\n\nfn main() {\n    let c = Color(255, 0, 10);\n    println!(\"{}\", c.2);\n}",
+    "eng": "Tuple-struct fields are reached by position: .2 is the third."
+   },
+   "code": {
+    "source": "struct Color(u8, u8, u8);\n\nfn main() {\n    let c = Color(255, 0, 10);\n    println!(\"{}\", c.2);\n}",
+    "output": "10",
+    "wrong": [
+     "0",
+     "255",
+     "(255, 0, 10)"
+    ],
+    "explain": "Tuple-struct fields are reached by position: .2 is the third."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Using Structs to Structure Related Data",
+      "url": "https://doc.rust-lang.org/book/ch05-00-structs.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-mut-method",
+   "kind": "predict",
+   "skill": "structs",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "struct Counter {\n    n: u32,\n}\n\nimpl Counter {\n    fn tick(&mut self) {\n        self.n += 1;\n    }\n}\n\nfn main() {\n    let mut c = Counter { n: 0 };\n    c.tick();\n    c.tick();\n    c.tick();\n    println!(\"{}\", c.n);\n}",
+    "eng": "tick(&mut self) changes the counter each call."
+   },
+   "code": {
+    "source": "struct Counter {\n    n: u32,\n}\n\nimpl Counter {\n    fn tick(&mut self) {\n        self.n += 1;\n    }\n}\n\nfn main() {\n    let mut c = Counter { n: 0 };\n    c.tick();\n    c.tick();\n    c.tick();\n    println!(\"{}\", c.n);\n}",
+    "output": "3",
+    "wrong": [
+     "0",
+     "1",
+     "2"
+    ],
+    "explain": "tick(&mut self) changes the counter each call."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Using Structs to Structure Related Data",
+      "url": "https://doc.rust-lang.org/book/ch05-00-structs.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-field-shorthand",
+   "kind": "predict",
+   "skill": "structs",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "struct Point {\n    x: i32,\n    y: i32,\n}\n\nfn main() {\n    let x = 4;\n    let y = 5;\n    let p = Point { x, y };\n    println!(\"{}\", p.y);\n}",
+    "eng": "Point { x, y } is short for Point { x: x, y: y }."
+   },
+   "code": {
+    "source": "struct Point {\n    x: i32,\n    y: i32,\n}\n\nfn main() {\n    let x = 4;\n    let y = 5;\n    let p = Point { x, y };\n    println!(\"{}\", p.y);\n}",
+    "output": "5",
+    "wrong": [
+     "4",
+     "x",
+     "9"
+    ],
+    "explain": "Point { x, y } is short for Point { x: x, y: y }."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Using Structs to Structure Related Data",
+      "url": "https://doc.rust-lang.org/book/ch05-00-structs.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-display-impl",
+   "kind": "predict",
+   "skill": "structs",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "use std::fmt;\n\nstruct Temp(f64);\n\nimpl fmt::Display for Temp {\n    fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {\n        write!(f, \"{}C\", self.0)\n    }\n}\n\nfn main() {\n    println!(\"{}\", Temp(21.5));\n}",
+    "eng": "Implementing Display decides what {} prints for your type."
+   },
+   "code": {
+    "source": "use std::fmt;\n\nstruct Temp(f64);\n\nimpl fmt::Display for Temp {\n    fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {\n        write!(f, \"{}C\", self.0)\n    }\n}\n\nfn main() {\n    println!(\"{}\", Temp(21.5));\n}",
+    "output": "21.5C",
+    "wrong": [
+     "Temp(21.5)",
+     "21.5",
+     "{}C"
+    ],
+    "explain": "Implementing Display decides what {} prints for your type."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "std::fmt::Display",
+      "url": "https://doc.rust-lang.org/std/fmt/trait.Display.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-partialeq",
+   "kind": "predict",
+   "skill": "structs",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "#[derive(PartialEq)]\nstruct P {\n    x: i32,\n}\n\nfn main() {\n    println!(\"{}\", P { x: 1 } == P { x: 1 });\n}",
+    "eng": "#[derive(PartialEq)] compares structs field by field."
+   },
+   "code": {
+    "source": "#[derive(PartialEq)]\nstruct P {\n    x: i32,\n}\n\nfn main() {\n    println!(\"{}\", P { x: 1 } == P { x: 1 });\n}",
+    "output": "true",
+    "wrong": [
+     "false",
+     "error",
+     "P { x: 1 }"
+    ],
+    "explain": "#[derive(PartialEq)] compares structs field by field."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Using Structs to Structure Related Data",
+      "url": "https://doc.rust-lang.org/book/ch05-00-structs.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-fill-self",
+   "kind": "fill",
+   "skill": "structs",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n}\n\nfn main() {\n    println!(\"{}\", Rect { w: 3, h: 4 }.area());\n}",
+    "eng": "Make area a method that reads the Rect it's called on."
+   },
+   "code": {
+    "source": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&___) -> u32 {\n        self.w * self.h\n    }\n}\n\nfn main() {\n    println!(\"{}\", Rect { w: 3, h: 4 }.area());\n}",
+    "answer": "self",
+    "accept": [
+     "self"
+    ],
+    "wrong": [
+     "this",
+     "Self",
+     "me"
+    ],
+    "output": "12"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Using Structs to Structure Related Data",
+      "url": "https://doc.rust-lang.org/book/ch05-00-structs.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "rs-fill-impl",
+   "kind": "fill",
+   "skill": "structs",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "struct Dog;\n\nimpl Dog {\n    fn speak(&self) -> &str {\n        \"Woof\"\n    }\n}\n\nfn main() {\n    println!(\"{}\", Dog.speak());\n}",
+    "eng": "Start the block that defines Dog's methods."
+   },
+   "code": {
+    "source": "struct Dog;\n\n___ Dog {\n    fn speak(&self) -> &str {\n        \"Woof\"\n    }\n}\n\nfn main() {\n    println!(\"{}\", Dog.speak());\n}",
+    "answer": "impl",
+    "accept": [
+     "impl"
+    ],
+    "wrong": [
+     "class",
+     "trait",
+     "fn"
+    ],
+    "output": "Woof"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Using Structs to Structure Related Data",
+      "url": "https://doc.rust-lang.org/book/ch05-00-structs.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "rs-order-struct",
+   "kind": "order",
+   "skill": "structs",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "struct Dog {\n    name: String,\n}\nfn main() {\n    let d = Dog { name: String::from(\"Rex\") };\n    println!(\"{}\", d.name);\n}",
+    "eng": "Define a Dog with a name, make one, and print its name."
+   },
+   "code": {
+    "lines": [
+     "struct Dog {",
+     "    name: String,",
+     "}",
+     "fn main() {",
+     "    let d = Dog { name: String::from(\"Rex\") };",
+     "    println!(\"{}\", d.name);",
+     "}"
+    ],
+    "output": "Rex",
+    "alt": []
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Using Structs to Structure Related Data",
+      "url": "https://doc.rust-lang.org/book/ch05-00-structs.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.2
+  },
+  {
+   "id": "rs-bug-self-mut",
+   "kind": "bug",
+   "skill": "structs",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "struct Counter {\n    n: u32,\n}\nimpl Counter {\n    fn tick(&mut self) {\n        self.n += 1;\n    }\n}\nfn main() {\n    let mut c = Counter { n: 0 };\n    c.tick();\n    println!(\"{}\", c.n);\n}",
+    "eng": "This should print 1."
+   },
+   "code": {
+    "lines": [
+     "struct Counter {",
+     "    n: u32,",
+     "}",
+     "impl Counter {",
+     "    fn tick(&self) {",
+     "        self.n += 1;",
+     "    }",
+     "}",
+     "fn main() {",
+     "    let mut c = Counter { n: 0 };",
+     "    c.tick();",
+     "    println!(\"{}\", c.n);",
+     "}"
+    ],
+    "bug": 5,
+    "fix": "    fn tick(&mut self) {",
+    "why": "The method changes a field, so it needs &mut self.",
+    "expect": "1",
+    "actual": ""
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Using Structs to Structure Related Data",
+      "url": "https://doc.rust-lang.org/book/ch05-00-structs.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "rs-bug-no-debug",
+   "kind": "bug",
+   "skill": "structs",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "#[derive(Debug)] struct P { x: i32 }\nfn main() {\n    println!(\"{:?}\", P { x: 1 });\n}",
+    "eng": "This should print P { x: 1 }."
+   },
+   "code": {
+    "lines": [
+     "struct P { x: i32 }",
+     "fn main() {",
+     "    println!(\"{:?}\", P { x: 1 });",
+     "}"
+    ],
+    "bug": 1,
+    "fix": "#[derive(Debug)] struct P { x: i32 }",
+    "why": "{:?} needs the Debug trait; #[derive(Debug)] adds it.",
+    "expect": "P { x: 1 }",
+    "actual": ""
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Using Structs to Structure Related Data",
+      "url": "https://doc.rust-lang.org/book/ch05-00-structs.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "rs-write-perimeter",
+   "kind": "write",
+   "skill": "structs",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn perimeter(&self) -> u32 {\n        2 * (self.w + self.h)\n    }\n}",
+    "eng": "Give Rect a method perimeter(&self) -> u32 (twice the width plus twice the height)."
+   },
+   "code": {
+    "solution": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn perimeter(&self) -> u32 {\n        2 * (self.w + self.h)\n    }\n}",
+    "tests": "assert_eq!(Rect { w: 3, h: 4 }.perimeter(), 14);",
+    "starter": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn perimeter(&self) -> u32 {\n        \n    }\n}",
+    "accept": [
+     "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn perimeter(&self) -> u32 {\n        2 * (self.w + self.h)\n    }\n}",
+     "struct Rect { w: u32, h: u32, } impl Rect { fn perimeter(&self) -> u32 { (self.w + self.h) * 2 } }",
+     "struct Rect { w: u32, h: u32, } impl Rect { fn perimeter(&self) -> u32 { 2 * self.w + 2 * self.h } }",
+     "struct Rect { w: u32, h: u32, } impl Rect { fn perimeter(&self) -> u32 { self.w * 2 + self.h * 2 } }"
+    ]
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Using Structs to Structure Related Data",
+      "url": "https://doc.rust-lang.org/book/ch05-00-structs.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.6
+  },
+  {
+   "id": "rs-enum-match",
+   "kind": "predict",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "enum Dir {\n    Up,\n    Down,\n}\n\nfn main() {\n    let d = Dir::Down;\n    match d {\n        Dir::Up => println!(\"up\"),\n        Dir::Down => println!(\"down\"),\n    }\n}",
+    "eng": "match picks the arm for the variant d holds."
+   },
+   "code": {
+    "source": "enum Dir {\n    Up,\n    Down,\n}\n\nfn main() {\n    let d = Dir::Down;\n    match d {\n        Dir::Up => println!(\"up\"),\n        Dir::Down => println!(\"down\"),\n    }\n}",
+    "output": "down",
+    "wrong": [
+     "up",
+     "Down",
+     "Dir::Down"
+    ],
+    "explain": "match picks the arm for the variant d holds."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Enums and Pattern Matching",
+      "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-enum-data",
+   "kind": "predict",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "enum Shape {\n    Circle(f64),\n    Square(f64),\n}\n\nfn area(s: &Shape) -> f64 {\n    match s {\n        Shape::Circle(r) => 3.0 * r * r,\n        Shape::Square(a) => a * a,\n    }\n}\n\nfn main() {\n    println!(\"{}\", area(&Shape::Square(3.0)));\n}",
+    "eng": "Variants can carry data; the Square arm binds a = 3.0, and {} prints 9.0 as 9."
+   },
+   "code": {
+    "source": "enum Shape {\n    Circle(f64),\n    Square(f64),\n}\n\nfn area(s: &Shape) -> f64 {\n    match s {\n        Shape::Circle(r) => 3.0 * r * r,\n        Shape::Square(a) => a * a,\n    }\n}\n\nfn main() {\n    println!(\"{}\", area(&Shape::Square(3.0)));\n}",
+    "output": "9",
+    "wrong": [
+     "9.0",
+     "27",
+     "6"
+    ],
+    "explain": "Variants can carry data; the Square arm binds a = 3.0, and {} prints 9.0 as 9."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Enums and Pattern Matching",
+      "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-option-unwrap-or",
+   "kind": "predict",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let x: Option<i32> = None;\nprintln!(\"{}\", x.unwrap_or(7));",
+    "eng": "unwrap_or gives the fallback when the Option is None."
+   },
+   "code": {
+    "source": "let x: Option<i32> = None;\nprintln!(\"{}\", x.unwrap_or(7));",
+    "output": "7",
+    "wrong": [
+     "None",
+     "0",
+     "Some(7)"
+    ],
+    "explain": "unwrap_or gives the fallback when the Option is None."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "The Option Enum",
+      "url": "https://doc.rust-lang.org/book/ch06-01-defining-an-enum.html#the-option-enum-and-its-advantages-over-null-values"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-option-map",
+   "kind": "predict",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let x = Some(4);\nprintln!(\"{:?}\", x.map(|n| n * 2));",
+    "eng": "map changes the value inside Some and keeps it wrapped."
+   },
+   "code": {
+    "source": "let x = Some(4);\nprintln!(\"{:?}\", x.map(|n| n * 2));",
+    "output": "Some(8)",
+    "wrong": [
+     "8",
+     "Some(4)",
+     "None"
+    ],
+    "explain": "map changes the value inside Some and keeps it wrapped."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Enums and Pattern Matching",
+      "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-option-is",
+   "kind": "predict",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{} {}\", Some(1).is_some(), None::<i32>.is_none());",
+    "eng": "is_some / is_none ask which variant it is."
+   },
+   "code": {
+    "source": "println!(\"{} {}\", Some(1).is_some(), None::<i32>.is_none());",
+    "output": "true true",
+    "wrong": [
+     "true false",
+     "false true",
+     "false false"
+    ],
+    "explain": "is_some / is_none ask which variant it is."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Enums and Pattern Matching",
+      "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-position",
+   "kind": "predict",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v = vec![1, 5, 9];\nprintln!(\"{:?}\", v.iter().position(|&x| x == 5));",
+    "eng": "position() gives the index of the first match, wrapped in Some."
+   },
+   "code": {
+    "source": "let v = vec![1, 5, 9];\nprintln!(\"{:?}\", v.iter().position(|&x| x == 5));",
+    "output": "Some(1)",
+    "wrong": [
+     "Some(5)",
+     "1",
+     "Some(2)"
+    ],
+    "explain": "position() gives the index of the first match, wrapped in Some."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Enums and Pattern Matching",
+      "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-match-option",
+   "kind": "predict",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn half(n: i32) -> Option<i32> {\n    if n % 2 == 0 { Some(n / 2) } else { None }\n}\n\nfn main() {\n    match half(7) {\n        Some(h) => println!(\"{h}\"),\n        None => println!(\"odd\"),\n    }\n}",
+    "eng": "7 is odd, so half returns None and the None arm runs."
+   },
+   "code": {
+    "source": "fn half(n: i32) -> Option<i32> {\n    if n % 2 == 0 { Some(n / 2) } else { None }\n}\n\nfn main() {\n    match half(7) {\n        Some(h) => println!(\"{h}\"),\n        None => println!(\"odd\"),\n    }\n}",
+    "output": "odd",
+    "wrong": [
+     "3",
+     "3.5",
+     "Some(3)"
+    ],
+    "explain": "7 is odd, so half returns None and the None arm runs."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Enums and Pattern Matching",
+      "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-enum-impl",
+   "kind": "predict",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "#[derive(Debug)]\nenum Light {\n    Red,\n    Green,\n}\n\nimpl Light {\n    fn next(&self) -> Light {\n        match self {\n            Light::Red => Light::Green,\n            Light::Green => Light::Red,\n        }\n    }\n}\n\nfn main() {\n    println!(\"{:?}\", Light::Red.next());\n}",
+    "eng": "Enums can have methods too; Red.next() is Green."
+   },
+   "code": {
+    "source": "#[derive(Debug)]\nenum Light {\n    Red,\n    Green,\n}\n\nimpl Light {\n    fn next(&self) -> Light {\n        match self {\n            Light::Red => Light::Green,\n            Light::Green => Light::Red,\n        }\n    }\n}\n\nfn main() {\n    println!(\"{:?}\", Light::Red.next());\n}",
+    "output": "Green",
+    "wrong": [
+     "Red",
+     "Light::Green",
+     "Yellow"
+    ],
+    "explain": "Enums can have methods too; Red.next() is Green."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Enums and Pattern Matching",
+      "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-while-let",
+   "kind": "predict",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut stack = vec![1, 2, 3];\nwhile let Some(top) = stack.pop() {\n    println!(\"{top}\");\n}",
+    "eng": "while let keeps going while pop() returns Some."
+   },
+   "code": {
+    "source": "let mut stack = vec![1, 2, 3];\nwhile let Some(top) = stack.pop() {\n    println!(\"{top}\");\n}",
+    "output": "3\n2\n1",
+    "wrong": [
+     "1\n2\n3",
+     "3\n2\n1\nNone",
+     "3"
+    ],
+    "explain": "while let keeps going while pop() returns Some."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "while let",
+      "url": "https://doc.rust-lang.org/book/ch19-01-all-the-places-for-patterns.html#while-let-conditional-loops"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-unwrap-or-default",
+   "kind": "predict",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let s: Option<&str> = None;\nprintln!(\"[{}]\", s.unwrap_or_default());",
+    "eng": "The default &str is the empty string."
+   },
+   "code": {
+    "source": "let s: Option<&str> = None;\nprintln!(\"[{}]\", s.unwrap_or_default());",
+    "output": "[]",
+    "wrong": [
+     "[None]",
+     "[null]",
+     "[ ]"
+    ],
+    "explain": "The default &str is the empty string."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Enums and Pattern Matching",
+      "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-if-let-else",
+   "kind": "predict",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v: Option<u8> = Some(0);\nlet n = if let Some(x) = v { x } else { 99 };\nprintln!(\"{n}\");",
+    "eng": "Some(0) matches, so n is 0 — the fallback isn't used."
+   },
+   "code": {
+    "source": "let v: Option<u8> = Some(0);\nlet n = if let Some(x) = v { x } else { 99 };\nprintln!(\"{n}\");",
+    "output": "0",
+    "wrong": [
+     "99",
+     "Some(0)",
+     "None"
+    ],
+    "explain": "Some(0) matches, so n is 0 — the fallback isn't used."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Enums and Pattern Matching",
+      "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "rs-fill-some",
+   "kind": "fill",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let x = Some(5);\nprintln!(\"{:?}\", x);",
+    "eng": "Wrap 5 in an Option that has a value."
+   },
+   "code": {
+    "source": "let x = ___(5);\nprintln!(\"{:?}\", x);",
+    "answer": "Some",
+    "accept": [
+     "Some"
+    ],
+    "wrong": [
+     "Ok",
+     "Option",
+     "Just"
+    ],
+    "output": "Some(5)"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Enums and Pattern Matching",
+      "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "rs-fill-none",
+   "kind": "fill",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let x: Option<i32> = None;\nprintln!(\"{}\", x.is_none());",
+    "eng": "Make an Option with no value."
+   },
+   "code": {
+    "source": "let x: Option<i32> = ___;\nprintln!(\"{}\", x.is_none());",
+    "answer": "None",
+    "accept": [
+     "None"
+    ],
+    "wrong": [
+     "Null",
+     "nil",
+     "Empty"
+    ],
+    "output": "true"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Enums and Pattern Matching",
+      "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "rs-order-find",
+   "kind": "order",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v = vec![2, 4, 6];\nlet big = v.iter().find(|&&x| x > 3);\nif let Some(x) = big {\n    println!(\"found {x}\");\n}",
+    "eng": "Find the first number above 3 and print it."
+   },
+   "code": {
+    "lines": [
+     "let v = vec![2, 4, 6];",
+     "let big = v.iter().find(|&&x| x > 3);",
+     "if let Some(x) = big {",
+     "    println!(\"found {x}\");",
+     "}"
+    ],
+    "output": "found 4",
+    "alt": []
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Enums and Pattern Matching",
+      "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.2
+  },
+  {
+   "id": "rs-bug-unwrap-none",
+   "kind": "bug",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v: Vec<i32> = vec![];\nlet first = v.first().unwrap_or(&0);\nprintln!(\"{first}\");",
+    "eng": "For an empty list this should print 0."
+   },
+   "code": {
+    "lines": [
+     "let v: Vec<i32> = vec![];",
+     "let first = v.first().unwrap();",
+     "println!(\"{first}\");"
+    ],
+    "bug": 2,
+    "fix": "let first = v.first().unwrap_or(&0);",
+    "why": "unwrap() on None panics; unwrap_or gives a fallback.",
+    "expect": "0",
+    "actual": ""
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Enums and Pattern Matching",
+      "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "rs-bug-some-compare",
+   "kind": "bug",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let x = Some(3);\nif x == Some(3) {\n    println!(\"three\");\n}",
+    "eng": "This should print three."
+   },
+   "code": {
+    "lines": [
+     "let x = Some(3);",
+     "if x == 3 {",
+     "    println!(\"three\");",
+     "}"
+    ],
+    "bug": 2,
+    "fix": "if x == Some(3) {",
+    "why": "x is an Option<i32>, not an i32; compare it with Some(3).",
+    "expect": "three",
+    "actual": ""
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Enums and Pattern Matching",
+      "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "rs-write-safe-div",
+   "kind": "write",
+   "skill": "enums",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn safe_div(a: i32, b: i32) -> Option<i32> {\n    if b == 0 { None } else { Some(a / b) }\n}",
+    "eng": "Write fn safe_div(a: i32, b: i32) -> Option<i32> that returns None when b is 0."
+   },
+   "code": {
+    "solution": "fn safe_div(a: i32, b: i32) -> Option<i32> {\n    if b == 0 { None } else { Some(a / b) }\n}",
+    "tests": "assert_eq!(safe_div(7, 2), Some(3));\nassert_eq!(safe_div(1, 0), None);",
+    "starter": "fn safe_div(a: i32, b: i32) -> Option<i32> {\n    \n}",
+    "accept": [
+     "fn safe_div(a: i32, b: i32) -> Option<i32> {\n    if b == 0 { None } else { Some(a / b) }\n}",
+     "fn safe_div(a: i32, b: i32) -> Option<i32> { if b != 0 { Some(a / b) } else { None } }",
+     "fn safe_div(a: i32, b: i32) -> Option<i32> { a.checked_div(b) }",
+     "fn safe_div(a: i32, b: i32) -> Option<i32> { if b == 0 { return None; } Some(a / b) }"
+    ]
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Enums and Pattern Matching",
+      "url": "https://doc.rust-lang.org/book/ch06-00-enums.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.6
+  },
+  {
+   "id": "rs-parse-err",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let r = \"abc\".parse::<i32>();\nprintln!(\"{}\", r.is_err());",
+    "eng": "\"abc\" isn't a number, so parse returns Err."
+   },
+   "code": {
+    "source": "let r = \"abc\".parse::<i32>();\nprintln!(\"{}\", r.is_err());",
+    "output": "true",
+    "wrong": [
+     "false",
+     "0",
+     "abc"
+    ],
+    "explain": "\"abc\" isn't a number, so parse returns Err."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Error Handling",
+      "url": "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-unwrap-or-result",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", \"x\".parse::<i32>().unwrap_or(-1));",
+    "eng": "unwrap_or gives the fallback for an Err."
+   },
+   "code": {
+    "source": "println!(\"{}\", \"x\".parse::<i32>().unwrap_or(-1));",
+    "output": "-1",
+    "wrong": [
+     "0",
+     "x",
+     "Err"
+    ],
+    "explain": "unwrap_or gives the fallback for an Err."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Error Handling",
+      "url": "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-match-result",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "match \"12\".parse::<u8>() {\n    Ok(n) => println!(\"ok {n}\"),\n    Err(_) => println!(\"bad\"),\n}",
+    "eng": "\"12\" parses, so the Ok arm runs."
+   },
+   "code": {
+    "source": "match \"12\".parse::<u8>() {\n    Ok(n) => println!(\"ok {n}\"),\n    Err(_) => println!(\"bad\"),\n}",
+    "output": "ok 12",
+    "wrong": [
+     "bad",
+     "12",
+     "ok Ok(12)"
+    ],
+    "explain": "\"12\" parses, so the Ok arm runs."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Recoverable Errors with Result",
+      "url": "https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-parse-overflow",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "match \"300\".parse::<u8>() {\n    Ok(n) => println!(\"ok {n}\"),\n    Err(_) => println!(\"bad\"),\n}",
+    "eng": "u8 only holds 0..=255, so \"300\" fails to parse."
+   },
+   "code": {
+    "source": "match \"300\".parse::<u8>() {\n    Ok(n) => println!(\"ok {n}\"),\n    Err(_) => println!(\"bad\"),\n}",
+    "output": "bad",
+    "wrong": [
+     "ok 300",
+     "ok 44",
+     "ok 255"
+    ],
+    "explain": "u8 only holds 0..=255, so \"300\" fails to parse."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Error Handling",
+      "url": "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-question",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn double(s: &str) -> Result<i32, std::num::ParseIntError> {\n    let n: i32 = s.parse()?;\n    Ok(n * 2)\n}\n\nfn main() {\n    println!(\"{:?}\", double(\"21\"));\n}",
+    "eng": "? unwraps an Ok (or returns the Err early); then the result is wrapped in Ok again."
+   },
+   "code": {
+    "source": "fn double(s: &str) -> Result<i32, std::num::ParseIntError> {\n    let n: i32 = s.parse()?;\n    Ok(n * 2)\n}\n\nfn main() {\n    println!(\"{:?}\", double(\"21\"));\n}",
+    "output": "Ok(42)",
+    "wrong": [
+     "42",
+     "Ok(21)",
+     "Some(42)"
+    ],
+    "explain": "? unwraps an Ok (or returns the Err early); then the result is wrapped in Ok again."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "The ? Operator",
+      "url": "https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html#a-shortcut-for-propagating-errors-the--operator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-question-err",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn double(s: &str) -> Result<i32, std::num::ParseIntError> {\n    let n: i32 = s.parse()?;\n    Ok(n * 2)\n}\n\nfn main() {\n    println!(\"{}\", double(\"x\").is_err());\n}",
+    "eng": "parse fails on \"x\", so ? returns the Err straight away."
+   },
+   "code": {
+    "source": "fn double(s: &str) -> Result<i32, std::num::ParseIntError> {\n    let n: i32 = s.parse()?;\n    Ok(n * 2)\n}\n\nfn main() {\n    println!(\"{}\", double(\"x\").is_err());\n}",
+    "output": "true",
+    "wrong": [
+     "false",
+     "0",
+     "x"
+    ],
+    "explain": "parse fails on \"x\", so ? returns the Err straight away."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "The ? Operator",
+      "url": "https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html#a-shortcut-for-propagating-errors-the--operator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-result-map",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let r: Result<i32, String> = Ok(3);\nprintln!(\"{:?}\", r.map(|n| n + 1));",
+    "eng": "map changes the Ok value and leaves an Err alone."
+   },
+   "code": {
+    "source": "let r: Result<i32, String> = Ok(3);\nprintln!(\"{:?}\", r.map(|n| n + 1));",
+    "output": "Ok(4)",
+    "wrong": [
+     "4",
+     "Ok(3)",
+     "Some(4)"
+    ],
+    "explain": "map changes the Ok value and leaves an Err alone."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Error Handling",
+      "url": "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-result-ok",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{:?}\", \"5\".parse::<i32>().ok());",
+    "eng": "ok() turns a Result into an Option."
+   },
+   "code": {
+    "source": "println!(\"{:?}\", \"5\".parse::<i32>().ok());",
+    "output": "Some(5)",
+    "wrong": [
+     "Ok(5)",
+     "5",
+     "None"
+    ],
+    "explain": "ok() turns a Result into an Option."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Error Handling",
+      "url": "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-err-custom",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn check(age: i32) -> Result<i32, String> {\n    if age < 0 {\n        Err(String::from(\"negative\"))\n    } else {\n        Ok(age)\n    }\n}\n\nfn main() {\n    match check(-1) {\n        Ok(a) => println!(\"{a}\"),\n        Err(e) => println!(\"error: {e}\"),\n    }\n}",
+    "eng": "check(-1) returns Err, and the Err arm prints the message."
+   },
+   "code": {
+    "source": "fn check(age: i32) -> Result<i32, String> {\n    if age < 0 {\n        Err(String::from(\"negative\"))\n    } else {\n        Ok(age)\n    }\n}\n\nfn main() {\n    match check(-1) {\n        Ok(a) => println!(\"{a}\"),\n        Err(e) => println!(\"error: {e}\"),\n    }\n}",
+    "output": "error: negative",
+    "wrong": [
+     "-1",
+     "negative",
+     "Err(negative)"
+    ],
+    "explain": "check(-1) returns Err, and the Err arm prints the message."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Error Handling",
+      "url": "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-checked-add",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{:?}\", 250u8.checked_add(10));",
+    "eng": "checked_add returns None instead of overflowing past 255."
+   },
+   "code": {
+    "source": "println!(\"{:?}\", 250u8.checked_add(10));",
+    "output": "None",
+    "wrong": [
+     "Some(260)",
+     "Some(4)",
+     "260"
+    ],
+    "explain": "checked_add returns None instead of overflowing past 255."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Error Handling",
+      "url": "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-collect-results",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v: Result<Vec<i32>, _> = [\"1\", \"2\", \"x\"].iter().map(|s| s.parse::<i32>()).collect();\nprintln!(\"{}\", v.is_ok());",
+    "eng": "Collecting into Result<Vec<_>, _> stops at the first Err, so it isn't ok."
+   },
+   "code": {
+    "source": "let v: Result<Vec<i32>, _> = [\"1\", \"2\", \"x\"].iter().map(|s| s.parse::<i32>()).collect();\nprintln!(\"{}\", v.is_ok());",
+    "output": "false",
+    "wrong": [
+     "true",
+     "[1, 2]",
+     "Ok([1, 2])"
+    ],
+    "explain": "Collecting into Result<Vec<_>, _> stops at the first Err, so it isn't ok."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Error Handling",
+      "url": "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-fill-question",
+   "kind": "fill",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn ten(s: &str) -> Result<i32, std::num::ParseIntError> {\n    let n: i32 = s.parse()?;\n    Ok(n * 10)\n}\n\nfn main() {\n    println!(\"{:?}\", ten(\"1\"));\n}",
+    "eng": "Pass a parse error up to the caller."
+   },
+   "code": {
+    "source": "fn ten(s: &str) -> Result<i32, std::num::ParseIntError> {\n    let n: i32 = s.parse()___;\n    Ok(n * 10)\n}\n\nfn main() {\n    println!(\"{:?}\", ten(\"1\"));\n}",
+    "answer": "?",
+    "accept": [
+     "?"
+    ],
+    "wrong": [
+     "!",
+     ".unwrap",
+     "??"
+    ],
+    "output": "Ok(10)"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Error Handling",
+      "url": "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.7
+  },
+  {
+   "id": "rs-fill-err",
+   "kind": "fill",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn check(name: &str) -> Result<(), String> {\n    if name.is_empty() {\n        return Err(String::from(\"empty\"));\n    }\n    Ok(())\n}\n\nfn main() {\n    if let Err(e) = check(\"\") {\n        println!(\"{e}\");\n    }\n}",
+    "eng": "Return an error when the name is empty."
+   },
+   "code": {
+    "source": "fn check(name: &str) -> Result<(), String> {\n    if name.is_empty() {\n        return ___(String::from(\"empty\"));\n    }\n    Ok(())\n}\n\nfn main() {\n    if let Err(e) = check(\"\") {\n        println!(\"{e}\");\n    }\n}",
+    "answer": "Err",
+    "accept": [
+     "Err"
+    ],
+    "wrong": [
+     "Error",
+     "None",
+     "Fail"
+    ],
+    "output": "empty"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Error Handling",
+      "url": "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.7
+  },
+  {
+   "id": "rs-order-result",
+   "kind": "order",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let input = \"7\";\nlet n: i32 = input.parse().unwrap();\nlet doubled = n * 2;\nprintln!(\"{doubled}\");",
+    "eng": "Parse \"7\", double it, and print the result."
+   },
+   "code": {
+    "lines": [
+     "let input = \"7\";",
+     "let n: i32 = input.parse().unwrap();",
+     "let doubled = n * 2;",
+     "println!(\"{doubled}\");"
+    ],
+    "output": "14",
+    "alt": []
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Error Handling",
+      "url": "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.2
+  },
+  {
+   "id": "rs-bug-wrong-ok",
+   "kind": "bug",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn parse_age(s: &str) -> Result<u32, String> {\n    match s.parse::<u32>() {\n        Ok(n) => Ok(n),\n        Err(_) => Err(String::from(\"not a number\")),\n    }\n}\nfn main() {\n    match parse_age(\"abc\") {\n        Ok(n) => println!(\"age {n}\"),\n        Err(e) => println!(\"{e}\"),\n    }\n}",
+    "eng": "Bad input should print not a number."
+   },
+   "code": {
+    "lines": [
+     "fn parse_age(s: &str) -> Result<u32, String> {",
+     "    match s.parse::<u32>() {",
+     "        Ok(n) => Ok(n),",
+     "        Err(_) => Ok(0),",
+     "    }",
+     "}",
+     "fn main() {",
+     "    match parse_age(\"abc\") {",
+     "        Ok(n) => println!(\"age {n}\"),",
+     "        Err(e) => println!(\"{e}\"),",
+     "    }",
+     "}"
+    ],
+    "bug": 4,
+    "fix": "        Err(_) => Err(String::from(\"not a number\")),",
+    "why": "Failure must be reported as Err; returning Ok(0) hides the error.",
+    "expect": "not a number",
+    "actual": "age 0"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Error Handling",
+      "url": "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.4
+  },
+  {
+   "id": "rs-bug-unwrap-panic",
+   "kind": "bug",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let n: i32 = \"ten\".parse().unwrap_or(0);\nprintln!(\"{n}\");",
+    "eng": "This should print 0 when the text isn't a number."
+   },
+   "code": {
+    "lines": [
+     "let n: i32 = \"ten\".parse().unwrap();",
+     "println!(\"{n}\");"
+    ],
+    "bug": 1,
+    "fix": "let n: i32 = \"ten\".parse().unwrap_or(0);",
+    "why": "unwrap() panics on Err; unwrap_or gives a fallback.",
+    "expect": "0",
+    "actual": ""
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Error Handling",
+      "url": "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.4
+  },
+  {
+   "id": "rs-write-add-strs",
+   "kind": "write",
+   "skill": "errors",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn add_strs(a: &str, b: &str) -> Result<i32, std::num::ParseIntError> {\n    Ok(a.parse::<i32>()? + b.parse::<i32>()?)\n}",
+    "eng": "Write fn add_strs(a: &str, b: &str) -> Result<i32, std::num::ParseIntError> that parses both and adds them, using ?."
+   },
+   "code": {
+    "solution": "fn add_strs(a: &str, b: &str) -> Result<i32, std::num::ParseIntError> {\n    Ok(a.parse::<i32>()? + b.parse::<i32>()?)\n}",
+    "tests": "assert_eq!(add_strs(\"2\", \"3\"), Ok(5));\nassert!(add_strs(\"2\", \"x\").is_err());",
+    "starter": "fn add_strs(a: &str, b: &str) -> Result<i32, std::num::ParseIntError> {\n    \n}",
+    "accept": [
+     "fn add_strs(a: &str, b: &str) -> Result<i32, std::num::ParseIntError> {\n    Ok(a.parse::<i32>()? + b.parse::<i32>()?)\n}",
+     "fn add_strs(a: &str, b: &str) -> Result<i32, std::num::ParseIntError> { let x: i32 = a.parse()?; let y: i32 = b.parse()?; Ok(x + y) }",
+     "fn add_strs(a: &str, b: &str) -> Result<i32, std::num::ParseIntError> { let x = a.parse::<i32>()?; let y = b.parse::<i32>()?; Ok(x + y) }"
+    ]
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Error Handling",
+      "url": "https://doc.rust-lang.org/book/ch09-00-error-handling.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.6
+  },
+  {
+   "id": "rs-closure",
+   "kind": "predict",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let add = |a, b| a + b;\nprintln!(\"{}\", add(2, 3));",
+    "eng": "|a, b| a + b is a closure — an unnamed function."
+   },
+   "code": {
+    "source": "let add = |a, b| a + b;\nprintln!(\"{}\", add(2, 3));",
+    "output": "5",
+    "wrong": [
+     "23",
+     "a + b",
+     "6"
+    ],
+    "explain": "|a, b| a + b is a closure — an unnamed function."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-01-closures.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-closure-capture",
+   "kind": "predict",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let factor = 3;\nlet times = |x: i32| x * factor;\nprintln!(\"{}\", times(4));",
+    "eng": "The closure captures factor from its surroundings."
+   },
+   "code": {
+    "source": "let factor = 3;\nlet times = |x: i32| x * factor;\nprintln!(\"{}\", times(4));",
+    "output": "12",
+    "wrong": [
+     "7",
+     "4",
+     "3"
+    ],
+    "explain": "The closure captures factor from its surroundings."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-01-closures.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-map-collect",
+   "kind": "predict",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v: Vec<i32> = vec![1, 2, 3].iter().map(|x| x * 10).collect();\nprintln!(\"{:?}\", v);",
+    "eng": "map transforms each item; collect builds a new Vec."
+   },
+   "code": {
+    "source": "let v: Vec<i32> = vec![1, 2, 3].iter().map(|x| x * 10).collect();\nprintln!(\"{:?}\", v);",
+    "output": "[10, 20, 30]",
+    "wrong": [
+     "[1, 2, 3]",
+     "[10, 2, 3]",
+     "60"
+    ],
+    "explain": "map transforms each item; collect builds a new Vec."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Functional Language Features: Iterators and Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-00-functional-features.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-filter-collect",
+   "kind": "predict",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v: Vec<i32> = (1..=6).filter(|n| n % 2 == 0).collect();\nprintln!(\"{:?}\", v);",
+    "eng": "filter keeps the items where the closure returns true."
+   },
+   "code": {
+    "source": "let v: Vec<i32> = (1..=6).filter(|n| n % 2 == 0).collect();\nprintln!(\"{:?}\", v);",
+    "output": "[2, 4, 6]",
+    "wrong": [
+     "[1, 3, 5]",
+     "[2, 4]",
+     "[true, false]"
+    ],
+    "explain": "filter keeps the items where the closure returns true."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Functional Language Features: Iterators and Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-00-functional-features.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-fold",
+   "kind": "predict",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", (1..=4).fold(0, |acc, n| acc + n));",
+    "eng": "fold carries an accumulator from 0 through every item."
+   },
+   "code": {
+    "source": "println!(\"{}\", (1..=4).fold(0, |acc, n| acc + n));",
+    "output": "10",
+    "wrong": [
+     "4",
+     "24",
+     "0"
+    ],
+    "explain": "fold carries an accumulator from 0 through every item."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Functional Language Features: Iterators and Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-00-functional-features.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-zip",
+   "kind": "predict",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let a = [1, 2];\nlet b = [\"x\", \"y\"];\nlet z: Vec<_> = a.iter().zip(b.iter()).collect();\nprintln!(\"{:?}\", z);",
+    "eng": "zip pairs items from two iterators."
+   },
+   "code": {
+    "source": "let a = [1, 2];\nlet b = [\"x\", \"y\"];\nlet z: Vec<_> = a.iter().zip(b.iter()).collect();\nprintln!(\"{:?}\", z);",
+    "output": "[(1, \"x\"), (2, \"y\")]",
+    "wrong": [
+     "[1, 2, \"x\", \"y\"]",
+     "[(1, 2), (\"x\", \"y\")]",
+     "[1x, 2y]"
+    ],
+    "explain": "zip pairs items from two iterators."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Functional Language Features: Iterators and Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-00-functional-features.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-count",
+   "kind": "predict",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "println!(\"{}\", \"banana\".chars().filter(|&c| c == 'a').count());",
+    "eng": "filter then count() counts the matching chars."
+   },
+   "code": {
+    "source": "println!(\"{}\", \"banana\".chars().filter(|&c| c == 'a').count());",
+    "output": "3",
+    "wrong": [
+     "2",
+     "6",
+     "1"
+    ],
+    "explain": "filter then count() counts the matching chars."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Functional Language Features: Iterators and Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-00-functional-features.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-any-all",
+   "kind": "predict",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v = [2, 4, 5];\nprintln!(\"{} {}\", v.iter().any(|x| x % 2 == 1), v.iter().all(|x| x % 2 == 0));",
+    "eng": "any needs one match (5 is odd); all needs every item to match."
+   },
+   "code": {
+    "source": "let v = [2, 4, 5];\nprintln!(\"{} {}\", v.iter().any(|x| x % 2 == 1), v.iter().all(|x| x % 2 == 0));",
+    "output": "true false",
+    "wrong": [
+     "false true",
+     "true true",
+     "false false"
+    ],
+    "explain": "any needs one match (5 is odd); all needs every item to match."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Functional Language Features: Iterators and Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-00-functional-features.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-skip-take",
+   "kind": "predict",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v: Vec<i32> = (1..10).skip(2).take(3).collect();\nprintln!(\"{:?}\", v);",
+    "eng": "skip(2) drops 1 and 2; take(3) keeps the next three."
+   },
+   "code": {
+    "source": "let v: Vec<i32> = (1..10).skip(2).take(3).collect();\nprintln!(\"{:?}\", v);",
+    "output": "[3, 4, 5]",
+    "wrong": [
+     "[1, 2, 3]",
+     "[3, 4, 5, 6]",
+     "[2, 3, 4]"
+    ],
+    "explain": "skip(2) drops 1 and 2; take(3) keeps the next three."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Functional Language Features: Iterators and Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-00-functional-features.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-lazy",
+   "kind": "predict",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v = vec![1, 2, 3];\nlet _it = v.iter().map(|x| {\n    println!(\"saw {x}\");\n    x\n});\nprintln!(\"done\");",
+    "eng": "Iterators are lazy: map does nothing until something consumes it."
+   },
+   "code": {
+    "source": "let v = vec![1, 2, 3];\nlet _it = v.iter().map(|x| {\n    println!(\"saw {x}\");\n    x\n});\nprintln!(\"done\");",
+    "output": "done",
+    "wrong": [
+     "saw 1\nsaw 2\nsaw 3\ndone",
+     "done\nsaw 1\nsaw 2\nsaw 3",
+     "saw 1\ndone"
+    ],
+    "explain": "Iterators are lazy: map does nothing until something consumes it."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Processing a Series of Items with Iterators",
+      "url": "https://doc.rust-lang.org/book/ch13-02-iterators.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-hashmap",
+   "kind": "predict",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "use std::collections::HashMap;\n\nfn main() {\n    let mut m = HashMap::new();\n    m.insert(\"a\", 1);\n    m.insert(\"a\", 2);\n    println!(\"{} {}\", m.len(), m[\"a\"]);\n}",
+    "eng": "Inserting an existing key replaces its value."
+   },
+   "code": {
+    "source": "use std::collections::HashMap;\n\nfn main() {\n    let mut m = HashMap::new();\n    m.insert(\"a\", 1);\n    m.insert(\"a\", 2);\n    println!(\"{} {}\", m.len(), m[\"a\"]);\n}",
+    "output": "1 2",
+    "wrong": [
+     "2 1",
+     "2 2",
+     "1 1"
+    ],
+    "explain": "Inserting an existing key replaces its value."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Storing Keys with Associated Values in Hash Maps",
+      "url": "https://doc.rust-lang.org/book/ch08-03-hash-maps.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-hashmap-entry",
+   "kind": "predict",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "use std::collections::HashMap;\n\nfn main() {\n    let mut counts = HashMap::new();\n    for w in [\"x\", \"y\", \"x\"] {\n        *counts.entry(w).or_insert(0) += 1;\n    }\n    println!(\"{}\", counts[\"x\"]);\n}",
+    "eng": "entry().or_insert(0) gives a counter to add to."
+   },
+   "code": {
+    "source": "use std::collections::HashMap;\n\nfn main() {\n    let mut counts = HashMap::new();\n    for w in [\"x\", \"y\", \"x\"] {\n        *counts.entry(w).or_insert(0) += 1;\n    }\n    println!(\"{}\", counts[\"x\"]);\n}",
+    "output": "2",
+    "wrong": [
+     "1",
+     "3",
+     "0"
+    ],
+    "explain": "entry().or_insert(0) gives a counter to add to."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Updating a Value Based on the Old Value",
+      "url": "https://doc.rust-lang.org/book/ch08-03-hash-maps.html#updating-a-value-based-on-the-old-value"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-hashmap-get",
+   "kind": "predict",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "use std::collections::HashMap;\n\nfn main() {\n    let m: HashMap<&str, i32> = HashMap::new();\n    println!(\"{:?}\", m.get(\"k\"));\n}",
+    "eng": "get() returns None for a missing key."
+   },
+   "code": {
+    "source": "use std::collections::HashMap;\n\nfn main() {\n    let m: HashMap<&str, i32> = HashMap::new();\n    println!(\"{:?}\", m.get(\"k\"));\n}",
+    "output": "None",
+    "wrong": [
+     "0",
+     "Some(0)",
+     "\"\""
+    ],
+    "explain": "get() returns None for a missing key."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Functional Language Features: Iterators and Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-00-functional-features.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-max-by-key",
+   "kind": "predict",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let words = [\"hi\", \"hello\", \"hey\"];\nprintln!(\"{:?}\", words.iter().max_by_key(|w| w.len()));",
+    "eng": "max_by_key picks the item with the biggest key — here the longest word."
+   },
+   "code": {
+    "source": "let words = [\"hi\", \"hello\", \"hey\"];\nprintln!(\"{:?}\", words.iter().max_by_key(|w| w.len()));",
+    "output": "Some(\"hello\")",
+    "wrong": [
+     "Some(\"hey\")",
+     "\"hello\"",
+     "Some(5)"
+    ],
+    "explain": "max_by_key picks the item with the biggest key — here the longest word."
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Functional Language Features: Iterators and Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-00-functional-features.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "rs-fill-collect",
+   "kind": "fill",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v: Vec<i32> = [1, 2].iter().map(|x| x + 1).collect();\nprintln!(\"{:?}\", v);",
+    "eng": "Gather the results into a Vec."
+   },
+   "code": {
+    "source": "let v: Vec<i32> = [1, 2].iter().map(|x| x + 1).___();\nprintln!(\"{:?}\", v);",
+    "answer": "collect",
+    "accept": [
+     "collect"
+    ],
+    "wrong": [
+     "to_vec",
+     "list",
+     "gather"
+    ],
+    "output": "[2, 3]"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Functional Language Features: Iterators and Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-00-functional-features.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.7
+  },
+  {
+   "id": "rs-fill-filter",
+   "kind": "fill",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v: Vec<i32> = vec![1, 2, 3, 4].into_iter().filter(|n| *n > 2).collect();\nprintln!(\"{:?}\", v);",
+    "eng": "Keep only the numbers greater than 2."
+   },
+   "code": {
+    "source": "let v: Vec<i32> = vec![1, 2, 3, 4].into_iter().___(|n| *n > 2).collect();\nprintln!(\"{:?}\", v);",
+    "answer": "filter",
+    "accept": [
+     "filter"
+    ],
+    "wrong": [
+     "map",
+     "select",
+     "where"
+    ],
+    "output": "[3, 4]"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Functional Language Features: Iterators and Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-00-functional-features.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.7
+  },
+  {
+   "id": "rs-order-wordcount",
+   "kind": "order",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "use std::collections::HashMap;\nfn main() {\n    let mut m = HashMap::new();\n    for w in \"a b a\".split(' ') {\n        *m.entry(w).or_insert(0) += 1;\n    }\n    println!(\"{}\", m[\"a\"]);\n}",
+    "eng": "Count how often each word appears and print the count for \"a\"."
+   },
+   "code": {
+    "lines": [
+     "use std::collections::HashMap;",
+     "fn main() {",
+     "    let mut m = HashMap::new();",
+     "    for w in \"a b a\".split(' ') {",
+     "        *m.entry(w).or_insert(0) += 1;",
+     "    }",
+     "    println!(\"{}\", m[\"a\"]);",
+     "}"
+    ],
+    "output": "2",
+    "alt": []
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Functional Language Features: Iterators and Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-00-functional-features.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.2
+  },
+  {
+   "id": "rs-bug-lazy-map",
+   "kind": "bug",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let mut total: i32 = 0;\nvec![1, 2, 3].iter().for_each(|x| total += *x);\nprintln!(\"{total}\");",
+    "eng": "This should print the total, 6."
+   },
+   "code": {
+    "lines": [
+     "let mut total: i32 = 0;",
+     "vec![1, 2, 3].iter().map(|x| total += *x);",
+     "println!(\"{total}\");"
+    ],
+    "bug": 2,
+    "fix": "vec![1, 2, 3].iter().for_each(|x| total += *x);",
+    "why": "map is lazy and its result is thrown away, so the closure never runs; for_each runs it.",
+    "expect": "6",
+    "actual": "0"
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Functional Language Features: Iterators and Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-00-functional-features.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.4
+  },
+  {
+   "id": "rs-bug-collect-type",
+   "kind": "bug",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "let v: Vec<i32> = (1..4).collect();\nprintln!(\"{:?}\", v);",
+    "eng": "This should print [1, 2, 3]."
+   },
+   "code": {
+    "lines": [
+     "let v = (1..4).collect();",
+     "println!(\"{:?}\", v);"
+    ],
+    "bug": 1,
+    "fix": "let v: Vec<i32> = (1..4).collect();",
+    "why": "collect() can build many types; tell it which one with a type annotation.",
+    "expect": "[1, 2, 3]",
+    "actual": ""
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Functional Language Features: Iterators and Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-00-functional-features.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.4
+  },
+  {
+   "id": "rs-write-evens",
+   "kind": "write",
+   "skill": "iterators",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "rust": "fn evens(v: &[i32]) -> Vec<i32> {\n    v.iter().filter(|&&x| x % 2 == 0).cloned().collect()\n}",
+    "eng": "Write fn evens(v: &[i32]) -> Vec<i32> that keeps only the even numbers, using an iterator."
+   },
+   "code": {
+    "solution": "fn evens(v: &[i32]) -> Vec<i32> {\n    v.iter().filter(|&&x| x % 2 == 0).cloned().collect()\n}",
+    "tests": "assert_eq!(evens(&[1, 2, 3, 4]), vec![2, 4]);\nassert_eq!(evens(&[]), Vec::<i32>::new());",
+    "starter": "fn evens(v: &[i32]) -> Vec<i32> {\n    \n}",
+    "accept": [
+     "fn evens(v: &[i32]) -> Vec<i32> {\n    v.iter().filter(|&&x| x % 2 == 0).cloned().collect()\n}",
+     "fn evens(v: &[i32]) -> Vec<i32> { v.iter().filter(|x| *x % 2 == 0).cloned().collect() }",
+     "fn evens(v: &[i32]) -> Vec<i32> { v.iter().filter(|&&x| x % 2 == 0).copied().collect() }",
+     "fn evens(v: &[i32]) -> Vec<i32> { v.iter().copied().filter(|x| x % 2 == 0).collect() }",
+     "fn evens(v: &[i32]) -> Vec<i32> { v.iter().filter(|x| *x % 2 == 0).copied().collect() }"
+    ]
+   },
+   "source": {
+    "id": "rust-book",
+    "refs": [
+     {
+      "entry": "Functional Language Features: Iterators and Closures",
+      "url": "https://doc.rust-lang.org/book/ch13-00-functional-features.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.6
+  }
+ ]
+}

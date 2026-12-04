@@ -1,0 +1,369 @@
+{
+ "_note": "Language catalogue. code = ISO 639-3 (matches Tatoeba exports). bcp47 = speech-synthesis locale. segment = how sentences split into tokens: 'space', 'cedict' (Mandarin dictionary segmentation) or 'none' (no reliable word boundaries -> word-bank/ordering exercises disabled). Entries with type 'code' are programming languages (course content in content/code-src/, built by tools/build_code.py); runtime = how the browser runs learner code (null = answer key only).",
+ "pivot": "eng",
+ "languages": [
+  {
+   "code": "eng",
+   "name": "English",
+   "native": "English",
+   "regions": [
+    "europe",
+    "americas",
+    "africa",
+    "asia"
+   ],
+   "bcp47": "en-US",
+   "script": "Latn",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "spa",
+   "name": "Spanish",
+   "native": "Español",
+   "regions": [
+    "europe",
+    "americas"
+   ],
+   "bcp47": "es-ES",
+   "script": "Latn",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "fra",
+   "name": "French",
+   "native": "Français",
+   "regions": [
+    "europe",
+    "africa",
+    "americas"
+   ],
+   "bcp47": "fr-FR",
+   "script": "Latn",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "deu",
+   "name": "German",
+   "native": "Deutsch",
+   "regions": [
+    "europe"
+   ],
+   "bcp47": "de-DE",
+   "script": "Latn",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "ita",
+   "name": "Italian",
+   "native": "Italiano",
+   "regions": [
+    "europe"
+   ],
+   "bcp47": "it-IT",
+   "script": "Latn",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "por",
+   "name": "Portuguese",
+   "native": "Português",
+   "regions": [
+    "europe",
+    "americas",
+    "africa"
+   ],
+   "bcp47": "pt-BR",
+   "script": "Latn",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "rus",
+   "name": "Russian",
+   "native": "Русский",
+   "regions": [
+    "europe",
+    "asia"
+   ],
+   "bcp47": "ru-RU",
+   "script": "Cyrl",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "pol",
+   "name": "Polish",
+   "native": "Polski",
+   "regions": [
+    "europe"
+   ],
+   "bcp47": "pl-PL",
+   "script": "Latn",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "nld",
+   "name": "Dutch",
+   "native": "Nederlands",
+   "regions": [
+    "europe",
+    "americas"
+   ],
+   "bcp47": "nl-NL",
+   "script": "Latn",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "ukr",
+   "name": "Ukrainian",
+   "native": "Українська",
+   "regions": [
+    "europe"
+   ],
+   "bcp47": "uk-UA",
+   "script": "Cyrl",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "ell",
+   "name": "Greek",
+   "native": "Ελληνικά",
+   "regions": [
+    "europe"
+   ],
+   "bcp47": "el-GR",
+   "script": "Grek",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "swe",
+   "name": "Swedish",
+   "native": "Svenska",
+   "regions": [
+    "europe"
+   ],
+   "bcp47": "sv-SE",
+   "script": "Latn",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "tur",
+   "name": "Turkish",
+   "native": "Türkçe",
+   "regions": [
+    "europe",
+    "asia"
+   ],
+   "bcp47": "tr-TR",
+   "script": "Latn",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "cmn",
+   "name": "Mandarin Chinese",
+   "native": "中文（普通话）",
+   "regions": [
+    "asia"
+   ],
+   "bcp47": "zh-CN",
+   "script": "Hans",
+   "rtl": false,
+   "segment": "cedict"
+  },
+  {
+   "code": "jpn",
+   "name": "Japanese",
+   "native": "日本語",
+   "regions": [
+    "asia"
+   ],
+   "bcp47": "ja-JP",
+   "script": "Jpan",
+   "rtl": false,
+   "segment": "none"
+  },
+  {
+   "code": "kor",
+   "name": "Korean",
+   "native": "한국어",
+   "regions": [
+    "asia"
+   ],
+   "bcp47": "ko-KR",
+   "script": "Kore",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "hin",
+   "name": "Hindi",
+   "native": "हिन्दी",
+   "regions": [
+    "asia"
+   ],
+   "bcp47": "hi-IN",
+   "script": "Deva",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "ara",
+   "name": "Arabic",
+   "native": "العربية",
+   "regions": [
+    "asia",
+    "africa"
+   ],
+   "bcp47": "ar-SA",
+   "script": "Arab",
+   "rtl": true,
+   "segment": "space"
+  },
+  {
+   "code": "ben",
+   "name": "Bengali",
+   "native": "বাংলা",
+   "regions": [
+    "asia"
+   ],
+   "bcp47": "bn-IN",
+   "script": "Beng",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "vie",
+   "name": "Vietnamese",
+   "native": "Tiếng Việt",
+   "regions": [
+    "asia"
+   ],
+   "bcp47": "vi-VN",
+   "script": "Latn",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "ind",
+   "name": "Indonesian",
+   "native": "Bahasa Indonesia",
+   "regions": [
+    "asia"
+   ],
+   "bcp47": "id-ID",
+   "script": "Latn",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "tha",
+   "name": "Thai",
+   "native": "ไทย",
+   "regions": [
+    "asia"
+   ],
+   "bcp47": "th-TH",
+   "script": "Thai",
+   "rtl": false,
+   "segment": "none"
+  },
+  {
+   "code": "pes",
+   "name": "Persian",
+   "native": "فارسی",
+   "regions": [
+    "asia"
+   ],
+   "bcp47": "fa-IR",
+   "script": "Arab",
+   "rtl": true,
+   "segment": "space"
+  },
+  {
+   "code": "swh",
+   "name": "Swahili",
+   "native": "Kiswahili",
+   "regions": [
+    "africa"
+   ],
+   "bcp47": "sw-KE",
+   "script": "Latn",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "hau",
+   "name": "Hausa",
+   "native": "Hausa",
+   "regions": [
+    "africa"
+   ],
+   "bcp47": "ha-NG",
+   "script": "Latn",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "grn",
+   "name": "Guaraní",
+   "native": "Avañe'ẽ",
+   "regions": [
+    "americas"
+   ],
+   "bcp47": "gn-PY",
+   "script": "Latn",
+   "rtl": false,
+   "segment": "space"
+  },
+  {
+   "code": "python",
+   "name": "Python",
+   "native": "Python",
+   "type": "code",
+   "runtime": "pyodide",
+   "ext": "py",
+   "regions": [],
+   "bcp47": null,
+   "script": "Latn",
+   "rtl": false,
+   "segment": "none"
+  },
+  {
+   "code": "javascript",
+   "name": "JavaScript",
+   "native": "JavaScript",
+   "type": "code",
+   "runtime": "worker",
+   "ext": "js",
+   "regions": [],
+   "bcp47": null,
+   "script": "Latn",
+   "rtl": false,
+   "segment": "none"
+  },
+  {
+   "code": "rust",
+   "name": "Rust",
+   "native": "Rust",
+   "type": "code",
+   "runtime": null,
+   "ext": "rs",
+   "regions": [],
+   "bcp47": null,
+   "script": "Latn",
+   "rtl": false,
+   "segment": "none"
+  }
+ ]
+}

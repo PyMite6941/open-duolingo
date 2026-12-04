@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="language-study logo: an open padlock with a feathered green body and a beak for a keyhole">
+  <defs>
+    <clipPath id="body">
+      <rect x="9" y="27" width="46" height="33" rx="9"/>
+    </clipPath>
+  </defs>
+
+  <!-- shackle: left leg in the body, right leg lifted out (open) -->
+  <path d="M19 30 V17.5 a13 13 0 0 1 26 0 V21" fill="none" stroke="#7b8794" stroke-width="6" stroke-linecap="round"/>
+  <path d="M19 30 V17.5 a13 13 0 0 1 26 0 V21" fill="none" stroke="#c3cbd4" stroke-width="2" stroke-linecap="round" transform="translate(-1.2 -0.6)"/>
+
+  <!-- body -->
+  <rect x="9" y="27" width="46" height="33" rx="9" fill="#2fa65a"/>
+
+  <!-- feathers: overlapping scallop rows, clipped to the body -->
+  <g clip-path="url(#body)" fill="none" stroke-linecap="round">
+    <path d="M5 33 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" stroke="#5cc983" stroke-width="2.2"/>
+    <path d="M0 41 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" stroke="#218a47" stroke-width="2.2"/>
+    <path d="M5 49 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" stroke="#5cc983" stroke-width="2.2"/>
+    <path d="M0 57 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0" stroke="#218a47" stroke-width="2.2"/>
+  </g>
+  <rect x="9" y="27" width="46" height="33" rx="9" fill="none" stroke="#1b7a3e" stroke-width="2"/>
+
+  <!-- keyhole = open beak: the dark gap between the mandibles is the key slot -->
+  <path d="M25.5 41 L38.5 41 L32 50.5 Z" fill="#2b1d0a"/>
+  <path d="M23 36.5 Q32 33 41 36.5 L32 45 Z" fill="#f7b02b" stroke="#b86e08" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M27.5 46 L36.5 46 L32 52.5 Z" fill="#e48c10" stroke="#b86e08" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M26 37 Q32 35 38 37" fill="none" stroke="#ffd779" stroke-width="1" stroke-linecap="round"/>
+</svg>

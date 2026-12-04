@@ -1,0 +1,179 @@
+@skill loops | loop, while and for | A2
+@ref rust-book | Repetition with Loops | https://doc.rust-lang.org/book/ch03-05-control-flow.html#repetition-with-loops
+
+=== predict rs-for-range
+explain: 0..3 goes 0, 1, 2 — the end is not included.
+wrong: 0\n1\n2\n3 | 1\n2\n3 | 3
+---
+for i in 0..3 {
+    println!("{i}");
+}
+
+=== predict rs-range-incl
+explain: 1..=4 includes 4: 1 + 2 + 3 + 4.
+wrong: 6 | 4 | 15
+---
+let s: i32 = (1..=4).sum();
+println!("{s}");
+
+=== predict rs-while
+explain: while repeats as long as the condition holds.
+wrong: 3\n2\n1\n0 | 2\n1\n0 | 1\n2\n3
+---
+let mut n = 3;
+while n > 0 {
+    println!("{n}");
+    n -= 1;
+}
+
+=== predict rs-loop-break-value
+explain: break can carry a value out of a loop.
+wrong: 4 | 30 | ()
+---
+let mut c = 0;
+let r = loop {
+    c += 1;
+    if c == 4 {
+        break c * 10;
+    }
+};
+println!("{r}");
+
+=== predict rs-continue
+explain: continue skips the rest of this pass, so even numbers aren't printed.
+wrong: 2\n4 | 1\n2\n3\n4\n5 | 1
+---
+for i in 1..=5 {
+    if i % 2 == 0 {
+        continue;
+    }
+    println!("{i}");
+}
+
+=== predict rs-rev-range
+explain: (1..4).rev() runs 3, 2, 1.
+wrong: 4\n3\n2\n1 | 1\n2\n3 | 3\n2\n1\n0
+---
+for i in (1..4).rev() {
+    println!("{i}");
+}
+
+=== predict rs-step-by
+explain: step_by(3) takes every third value.
+wrong: [0, 3, 6] | [3, 6, 9] | [0, 3, 6, 9, 12]
+---
+let v: Vec<i32> = (0..10).step_by(3).collect();
+println!("{:?}", v);
+
+=== predict rs-enumerate
+explain: enumerate() gives (index, item) pairs.
+wrong: 1:a\n2:b | a:0\nb:1 | 0:a
+---
+for (i, c) in ['a', 'b'].iter().enumerate() {
+    println!("{i}:{c}");
+}
+
+=== predict rs-labeled-break
+explain: break 'outer leaves both loops at the first pair that adds up to 2.
+wrong: 1,1 | 2,0 | 0,2\n1,1\n2,0
+ref: rust-book | Loop Labels | https://doc.rust-lang.org/book/ch03-05-control-flow.html#loop-labels-to-disambiguate-between-multiple-loops
+---
+'outer: for i in 0..3 {
+    for j in 0..3 {
+        if i + j == 2 {
+            println!("{i},{j}");
+            break 'outer;
+        }
+    }
+}
+
+=== predict rs-sum-loop
+explain: The loop adds 2, 4 and 6 to total.
+wrong: 6 | 246 | 0
+---
+let mut total = 0;
+for n in [2, 4, 6] {
+    total += n;
+}
+println!("{total}");
+
+=== predict rs-empty-range
+explain: 5..5 is empty, so the loop body never runs.
+wrong: 5\ndone | done\n5 | (nothing)
+---
+for i in 5..5 {
+    println!("{i}");
+}
+println!("done");
+
+=== fill rs-fill-incl
+task: Loop over 1, 2 and 3 (including 3).
+answer: ..=
+wrong: .. | ... | to
+expect: 1\n2\n3
+---
+for i in 1___3 {
+    println!("{i}");
+}
+
+=== fill rs-fill-break
+task: Stop the loop when n reaches 3.
+answer: break
+wrong: exit | stop | end
+expect: 3
+---
+let mut n = 0;
+loop {
+    n += 1;
+    if n == 3 {
+        ___;
+    }
+}
+println!("{n}");
+
+=== order rs-order-countdown
+task: Count down from 3, then print liftoff.
+expect: 3\n2\n1\nliftoff
+---
+let mut n = 3;
+while n > 0 {
+    println!("{n}");
+    n -= 1;
+}
+println!("liftoff");
+
+=== bug rs-bug-off-by-one
+task: This should print 1 to 5.
+expect: 1\n2\n3\n4\n5
+bug: 1
+fix: for i in 1..=5 {
+why: 1..5 stops before 5; use 1..=5 to include it.
+---
+for i in 1..5 {
+    println!("{i}");
+}
+
+=== bug rs-bug-while-mut
+task: This should count n down to 0.
+expect: 0
+bug: 1
+fix: let mut n = 3;
+why: n changes inside the loop, so it must be declared mut.
+---
+let n = 3;
+while n > 0 {
+    n -= 1;
+}
+println!("{n}");
+
+=== write rs-write-factorial
+task: Write fn factorial(n: u64) -> u64 (factorial(0) is 1).
+starter: fn factorial(n: u64) -> u64 {\n    \n}
+accept: fn factorial(n: u64) -> u64 { let mut r = 1; for i in 1..=n { r *= i; } r } || fn factorial(n: u64) -> u64 { if n == 0 { 1 } else { n * factorial(n - 1) } } || fn factorial(n: u64) -> u64 { (1..=n).product::<u64>() }
+---
+fn factorial(n: u64) -> u64 {
+    (1..=n).product()
+}
+--- tests
+assert_eq!(factorial(5), 120);
+assert_eq!(factorial(0), 1);

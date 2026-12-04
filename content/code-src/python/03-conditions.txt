@@ -1,0 +1,159 @@
+@skill conditions | Decisions: if, elif, else | A1
+@ref python-docs | Tutorial 4.1: if statements | https://docs.python.org/3/tutorial/controlflow.html#if-statements
+
+=== predict py-if-basic
+explain: 7 > 5 is True, so the indented line runs.
+wrong: small | big\nsmall | (nothing)
+---
+x = 7
+if x > 5:
+    print("big")
+
+=== predict py-if-else
+explain: 3 > 5 is False, so the else branch runs.
+wrong: big | big\nsmall | False
+---
+x = 3
+if x > 5:
+    print("big")
+else:
+    print("small")
+
+=== predict py-elif
+explain: Only the first true branch runs; 15 >= 10 is checked before 15 >= 5.
+wrong: B | A\nB | C
+---
+n = 15
+if n >= 10:
+    print("A")
+elif n >= 5:
+    print("B")
+else:
+    print("C")
+
+=== predict py-compare-eq
+explain: == compares values; = would assign.
+wrong: False | 3 | None
+---
+print(3 == 3.0)
+
+=== predict py-and
+explain: and is True only when both sides are True.
+wrong: True | None | 0
+---
+print(True and False)
+
+=== predict py-or
+explain: or is True when at least one side is True.
+wrong: False | None | 1
+---
+print(False or True)
+
+=== predict py-not
+explain: not flips True and False.
+wrong: True | None | -1
+---
+print(not True)
+
+=== predict py-chained
+explain: 1 < x < 10 means 1 < x and x < 10.
+wrong: False | 5 | error
+---
+x = 5
+print(1 < x < 10)
+
+=== predict py-truthy
+explain: Empty strings, 0, [] and None count as false in a condition.
+wrong: full | (nothing) | False
+---
+name = ""
+if name:
+    print("full")
+else:
+    print("empty")
+
+=== predict py-ternary
+explain: a if condition else b picks a when the condition is true.
+wrong: even | 7 | odd even
+---
+n = 7
+print("even" if n % 2 == 0 else "odd")
+
+=== fill py-fill-elif
+task: Complete the second test so 0 prints zero.
+answer: elif
+wrong: else if | elseif | if else
+expect: zero
+---
+n = 0
+if n > 0:
+    print("positive")
+___ n == 0:
+    print("zero")
+else:
+    print("negative")
+
+=== fill py-fill-ne
+task: Print True when the two values are different.
+answer: !=
+wrong: <> | =! | ==
+expect: True
+---
+print(3 ___ 4)
+
+=== order py-order-grade
+task: Print pass when the score is 50 or more, otherwise fail. (Score is 72.)
+expect: pass
+---
+score = 72
+if score >= 50:
+    print("pass")
+else:
+    print("fail")
+
+=== bug py-bug-assign-in-if
+task: This should print match.
+expect: match
+bug: 2
+fix: if x == 3:
+why: = assigns a value; == compares. Inside if you need ==.
+---
+x = 3
+if x = 3:
+    print("match")
+
+=== bug py-bug-indent
+task: This should print only "done" (x is 0).
+expect: done
+bug: 3
+fix:     print("positive")
+why: Indentation decides what belongs to the if; the print must be indented to sit inside it.
+---
+x = 0
+if x > 0:
+print("positive")
+print("done")
+
+=== write py-write-sign
+task: Write sign(n) that returns "positive", "negative" or "zero".
+---
+def sign(n):
+    if n > 0:
+        return "positive"
+    elif n < 0:
+        return "negative"
+    return "zero"
+--- tests
+assert sign(5) == "positive"
+assert sign(-2) == "negative"
+assert sign(0) == "zero"
+
+=== write py-write-max2
+task: Write bigger(a, b) that returns the larger of two numbers, without using max().
+---
+def bigger(a, b):
+    return a if a > b else b
+--- tests
+assert bigger(3, 9) == 9
+assert bigger(9, 3) == 9
+assert bigger(-1, -5) == -1

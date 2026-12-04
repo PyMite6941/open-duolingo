@@ -1,0 +1,199 @@
+@skill ownership | Ownership and borrowing | B1
+@ref rust-book | Understanding Ownership | https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html
+
+=== predict rs-copy
+explain: Integers are Copy: b gets its own copy and a stays usable.
+wrong: 5 | 0 5 | 5 0
+---
+let a = 5;
+let b = a;
+println!("{a} {b}");
+
+=== predict rs-clone
+explain: clone() makes a deep copy, so both Strings are usable.
+wrong: hi | hi hihi | b
+---
+let a = String::from("hi");
+let b = a.clone();
+println!("{a} {b}");
+
+=== predict rs-borrow
+explain: &s lends the String without moving it, so s is still usable afterwards.
+wrong: hello | 5 | hello 4
+ref: rust-book | References and Borrowing | https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html
+---
+fn len(s: &String) -> usize {
+    s.len()
+}
+
+fn main() {
+    let s = String::from("hello");
+    let n = len(&s);
+    println!("{s} {n}");
+}
+
+=== predict rs-mut-borrow
+explain: &mut lets the function change the caller's vector.
+wrong: [] | [1] | [1, 2]
+ref: rust-book | Mutable References | https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html#mutable-references
+---
+fn add_one(v: &mut Vec<i32>) {
+    v.push(1);
+}
+
+fn main() {
+    let mut v = vec![];
+    add_one(&mut v);
+    add_one(&mut v);
+    println!("{:?}", v);
+}
+
+=== predict rs-deref
+explain: *r reaches the value behind the reference.
+wrong: 5 | 1 | &6
+---
+let mut x = 5;
+{
+    let r = &mut x;
+    *r += 1;
+}
+println!("{x}");
+
+=== predict rs-scope-drop
+explain: Values are dropped at the end of their scope: b leaves first, a after main's last line.
+wrong: drop a\ndrop b\nend | end\ndrop b\ndrop a | drop b\ndrop a\nend
+ref: rust-book | Running Code on Cleanup with the Drop Trait | https://doc.rust-lang.org/book/ch15-03-drop.html
+---
+struct Noisy(&'static str);
+
+impl Drop for Noisy {
+    fn drop(&mut self) {
+        println!("drop {}", self.0);
+    }
+}
+
+fn main() {
+    let _a = Noisy("a");
+    {
+        let _b = Noisy("b");
+    }
+    println!("end");
+}
+
+=== predict rs-move-clone-arg
+explain: Passing a clone moves the copy into the function; s itself stays.
+wrong: 4 | four | four four
+---
+fn takes(s: String) -> usize {
+    s.len()
+}
+
+fn main() {
+    let s = String::from("four");
+    let n = takes(s.clone());
+    println!("{s} {n}");
+}
+
+=== predict rs-first-word
+explain: The function returns a slice borrowed from the input.
+wrong: hello world | world | h
+ref: rust-book | The Slice Type | https://doc.rust-lang.org/book/ch04-03-slices.html
+---
+fn first_word(s: &str) -> &str {
+    s.split(' ').next().unwrap()
+}
+
+fn main() {
+    println!("{}", first_word("hello world"));
+}
+
+=== predict rs-shadow-move
+explain: s + "b" moves the old s into the new one.
+wrong: a | b | a b
+---
+let s = String::from("a");
+let s = s + "b";
+println!("{s}");
+
+=== predict rs-ref-deref-math
+explain: *r is the 3 that r points to.
+wrong: 3 | &4 | error
+---
+let a = 3;
+let r = &a;
+println!("{}", *r + 1);
+
+=== fill rs-fill-ref
+task: Borrow the String instead of taking ownership of it.
+answer: &
+wrong: * | ~ | @
+expect: Ada Ada
+---
+fn show(s: ___String) -> String {
+    s.clone()
+}
+
+fn main() {
+    let name = String::from("Ada");
+    let copy = show(&name);
+    println!("{name} {copy}");
+}
+
+=== fill rs-fill-clone
+task: Copy a so that both strings can be used.
+answer: clone
+wrong: copy | dup | borrow
+expect: x x
+---
+let a = String::from("x");
+let b = a.___();
+println!("{a} {b}");
+
+=== order rs-order-borrow
+task: Make a String, borrow it mutably, add "!", then print it.
+expect: hi!
+---
+let mut s = String::from("hi");
+let r = &mut s;
+r.push('!');
+println!("{s}");
+
+=== bug rs-bug-use-after-move
+task: This should print hi hi.
+expect: hi hi
+bug: 2
+fix: let b = a.clone();
+why: let b = a moves the String into b, so a can't be used after; clone it instead.
+---
+let a = String::from("hi");
+let b = a;
+println!("{a} {b}");
+
+=== bug rs-bug-mut-borrow
+task: This should print [0, 1].
+expect: [0, 1]
+bug: 6
+fix:     grow(&mut v);
+why: The function needs &mut Vec, so the caller must lend it with &mut.
+---
+fn grow(v: &mut Vec<i32>) {
+    v.push(1);
+}
+fn main() {
+    let mut v = vec![0];
+    grow(&v);
+    println!("{:?}", v);
+}
+
+=== write rs-write-exclaim
+task: Write fn exclaim(s: &mut String) that adds "!" to the end of s.
+starter: fn exclaim(s: &mut String) {\n    \n}
+accept: fn exclaim(s: &mut String) { s.push_str("!"); } || fn exclaim(s: &mut String) { *s += "!"; }
+---
+fn exclaim(s: &mut String) {
+    s.push('!');
+}
+--- tests
+let mut s = String::from("hi");
+exclaim(&mut s);
+assert_eq!(s, "hi!");

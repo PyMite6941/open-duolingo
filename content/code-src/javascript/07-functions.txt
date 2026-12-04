@@ -1,0 +1,183 @@
+@skill functions | Functions, arrows and closures | B1
+@ref mdn | Functions | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions
+
+=== predict js-fn-return
+explain: return sends a value back.
+wrong: add | 23 | undefined
+---
+function add(a, b) {
+  return a + b;
+}
+console.log(add(2, 3));
+
+=== predict js-fn-no-return
+explain: A function without return gives undefined.
+wrong: 5 | null | (nothing)
+---
+function nothing() {
+  const x = 5;
+}
+console.log(nothing());
+
+=== predict js-arrow
+explain: An arrow with no braces returns its expression.
+wrong: x * 2 | undefined | 25
+ref: mdn | Arrow function expressions | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
+---
+const double = x => x * 2;
+console.log(double(5));
+
+=== predict js-arrow-braces
+explain: With braces, an arrow needs an explicit return — this one returns undefined.
+wrong: 10 | x * 2 | error
+ref: mdn | Arrow function expressions | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
+---
+const double = x => { x * 2; };
+console.log(double(5));
+
+=== predict js-default-param
+explain: A default parameter is used when the argument is missing.
+wrong: Hello, undefined | Hi, Sam | error
+ref: mdn | Default parameters | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters
+---
+function greet(name, greeting = "Hello") {
+  return `${greeting}, ${name}`;
+}
+console.log(greet("Sam"));
+
+=== predict js-rest
+explain: ...nums collects all the arguments into an array.
+wrong: 1 | [ 1, 2, 3 ] | 3
+ref: mdn | Rest parameters | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters
+---
+function total(...nums) {
+  let s = 0;
+  for (const n of nums) s += n;
+  return s;
+}
+console.log(total(1, 2, 3));
+
+=== predict js-closure
+explain: The inner function remembers count between calls — a closure.
+wrong: 1\n1 | 0\n1 | 2\n2
+ref: mdn | Closures | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+---
+function makeCounter() {
+  let count = 0;
+  return () => ++count;
+}
+const next = makeCounter();
+console.log(next());
+console.log(next());
+
+=== predict js-scope-block
+explain: let is block-scoped: the inner x is a different variable.
+wrong: 2 | 1\n1 | 2\n2
+---
+let x = 1;
+{
+  let x = 2;
+  console.log(x);
+}
+console.log(x);
+
+=== predict js-hoisting
+explain: Function declarations are hoisted, so they can be called before the line that defines them.
+wrong: error | undefined | (nothing)
+ref: mdn | Hoisting | https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
+---
+console.log(hi());
+function hi() {
+  return "hi";
+}
+
+=== predict js-higher-order
+explain: Functions are values: twice() calls f two times.
+wrong: 4 | 5 | 8
+---
+const twice = (f, x) => f(f(x));
+console.log(twice(n => n + 3, 1));
+
+=== predict js-early-return
+explain: return ends the function straight away.
+wrong: one\ntwo | two | undefined
+---
+function f() {
+  return "one";
+  return "two";
+}
+console.log(f());
+
+=== fill js-fill-return
+task: Send the result back so it can be printed.
+answer: return
+wrong: print | yield | give
+expect: 7
+---
+function plusTwo(n) {
+  ___ n + 2;
+}
+console.log(plusTwo(5));
+
+=== fill js-fill-arrow
+task: Complete the arrow function.
+answer: =>
+wrong: -> | >= | ==
+expect: 9
+---
+const square = n ___ n * n;
+console.log(square(3));
+
+=== order js-order-fn
+task: Define isEven(n), then print whether 4 is even.
+expect: true
+---
+function isEven(n) {
+  return n % 2 === 0;
+}
+console.log(isEven(4));
+
+=== bug js-bug-arrow-braces
+task: This should print 9.
+expect: 9
+bug: 1
+fix: const square = n => n * n;
+why: With braces the arrow needs return; drop the braces to return the expression.
+---
+const square = n => { n * n };
+console.log(square(3));
+
+=== bug js-bug-log-not-return
+task: This should print 10.
+expect: 10
+bug: 2
+fix:   return n * n;
+why: The function logged the value but returned undefined, and undefined + 1 is NaN.
+---
+function square(n) {
+  console.log(n * n);
+}
+console.log(square(3) + 1);
+
+=== write js-write-clamp
+task: Write clamp(x, low, high) that returns x limited to the range low..high.
+---
+function clamp(x, low, high) {
+  return Math.max(low, Math.min(x, high));
+}
+--- tests
+if (clamp(5, 0, 10) !== 5) throw new Error("clamp(5, 0, 10) should be 5");
+if (clamp(-3, 0, 10) !== 0) throw new Error("clamp(-3, 0, 10) should be 0");
+if (clamp(99, 0, 10) !== 10) throw new Error("clamp(99, 0, 10) should be 10");
+
+=== write js-write-counter
+task: Write makeCounter() that returns a function; each call of that function returns 1, then 2, then 3, …
+---
+function makeCounter() {
+  let n = 0;
+  return () => ++n;
+}
+--- tests
+const c = makeCounter();
+if (c() !== 1 || c() !== 2) throw new Error("should count 1, 2, …");
+if (makeCounter()() !== 1) throw new Error("each counter starts at 1");

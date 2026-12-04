@@ -1,11 +1,13 @@
 {
-  "name": "multi-language-learning-os",
-  "version": "1.0.0",
-  "description": "Lightweight Multi-Language Learning Operating System — primary language learning + maintenance mode for others. Node.js/Express web app with persistent storage.",
+  "name": "language-study",
+  "version": "0.1.0",
+  "description": "Open-source, self-hostable adaptive language-learning app. Personalised daily sessions (FSRS + Elo learner model) over cited open content (Tatoeba, CC-CEDICT). Web UI + terminal (tux) client.",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
-    "dev": "node src/server.js"
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/engine.test.js test/ime.test.js test/code.test.js",
+    "content": "python tools/build_content.py"
   },
   "dependencies": {
     "express": "^4.19.2"

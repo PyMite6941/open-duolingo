@@ -1,428 +1,558 @@
 #!/usr/bin/env python3
 """
-tux.py — Python CLI for Multi-Language Learning OS.
+tux.py — terminal client for language-study.
 
-Shares the same data store as the Node.js web app: data/store.json (one level up
-from this file, i.e. the project's data/ directory).
+Shows the same content and uses the same engine as the web app: it talks to the local server's API
+(starting it in the background if needed). Nothing is graded or scheduled in this file.
 
-Usage examples:
-  python src/tux.py add-language Mandarin --mode primary --minutes 45 --goal conversation
-  python src/tux.py add-language French --mode maintenance --minutes 15 --goal travel
-  python src/tux.py list-languages
-  python src/tux.py add-card --lang <id> --type recognition --front "nǐ hǎo" --back "hello"
-  python src/tux.py list-cards --lang <id>
-  python src/tux.py due-cards
-  python src/tux.py log --lang <id> --type srs --minutes 20 --energy 4
-  python src/tux.py dashboard
-  python src/tux.py weekly
-  python src/tux.py fluency-test <id> 85
-  python src/tux.py export --out backup.json
-  python src/tux.py import backup.json
+    python src/tux.py                     # interactive menu
+    python src/tux.py learn [--minutes 10]
+    python src/tux.py placement [--skip]
+    python src/tux.py progress | report | metrics
+    python src/tux.py courses [--from eng]
+    python src/tux.py enroll cmn_from_eng [--goal travel] [--minutes 10] [--interests food,travel]
+    python src/tux.py use eng_from_cmn
+    python src/tux.py settings [--minutes 15] [--hearts on|off] [--translit on|off] [--target 0.85]
+    python src/tux.py profile [list | new NAME | use ID]
+    python src/tux.py content import FILE --pair cmn-eng      # .csv or .json
+    python src/tux.py content review --pair cmn-eng           # approve/reject imported items
+    python src/tux.py content validate --pair cmn-eng
+    python src/tux.py content export --pair cmn-eng > cmn-eng.json
 """
 import argparse
 import json
 import os
+import subprocess
 import sys
-import uuid
-from datetime import date, datetime, timedelta
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
 
-ROOT = os.path.dirname(os.path.abspath(__file__))
-DATA_DIR = os.path.join(ROOT, '..', 'data')
-STORE_FILE = os.path.join(DATA_DIR, 'store.json')
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PORT = os.environ.get("PORT", "3000")
+BASE = f"http://localhost:{PORT}/api"
 
+for stream in (sys.stdout, sys.stderr):
+    try:
+        stream.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
 
-def ensure_store():
-    os.makedirs(DATA_DIR, exist_ok=True)
-    if not os.path.exists(STORE_FILE):
-        seed = {
-            "languages": [],
-            "cards": [],
-            "log": [],
-            "settings": {"primary": "", "minutesPerDay": 60, "srsIntervalBase": 1},
-            "friends": [],
-            "callPartners": []
-        }
-        with open(STORE_FILE, 'w', encoding='utf-8') as f:
-            json.dump(seed, f, indent=2)
-def load():
-    ensure_store()
-    with open(STORE_FILE, 'r', encoding='utf-8') as f:
-        return json.load(f)
+USE_COLOR = sys.stdout.isatty() and os.environ.get("NO_COLOR") is None
+if os.name == "nt" and USE_COLOR:
+    os.system("")  # enable ANSI escapes on Windows terminals
 
 
-def save(store):
-    with open(STORE_FILE, 'w', encoding='utf-8') as f:
-        json.dump(store, f, indent=2)
+def c(text, code):
+    return f"\033[{code}m{text}\033[0m" if USE_COLOR else str(text)
 
 
-def uid():
-    return str(uuid.uuid4())
+bold = lambda t: c(t, "1")
+dim = lambda t: c(t, "2")
+green = lambda t: c(t, "32")
+red = lambda t: c(t, "31")
+blue = lambda t: c(t, "34")
+yellow = lambda t: c(t, "33")
 
 
-def today_str():
-    return date.today().isoformat()
+# ------------------------------------------------------------------------------ server + api
+class ApiError(Exception):
+    pass
 
 
-def short_id(uid_str):
-    return uid_str[:8]
+def request(path, body=None, method=None, raw=False):
+    data = None
+    headers = {}
+    if body is not None:
+        data = json.dumps(body).encode("utf-8")
+        headers["Content-Type"] = "application/json"
+    req = urllib.request.Request(BASE + path, data=data, headers=headers, method=method or ("POST" if body is not None else "GET"))
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            text = r.read().decode("utf-8")
+            if raw:
+                return text
+            return json.loads(text) if text else None
+    except urllib.error.HTTPError as e:
+        try:
+            msg = json.loads(e.read().decode("utf-8")).get("error")
+        except Exception:
+            msg = e.reason
+        raise ApiError(msg)
 
 
-def resolve_lang(store, lang_ref):
-    matches = [l for l in store["languages"] if l["id"] == lang_ref or l["id"].startswith(lang_ref)]
-    if not matches:
-        return None, None
-    return matches[0]["id"], matches[0]["name"]
+def server_up():
+    try:
+        with urllib.request.urlopen(BASE + "/health", timeout=1) as r:
+            return r.status == 200
+    except Exception:
+        return False
 
 
-# ---------- Commands ----------
-
-def cmd_add_language(args):
-    store = load()
-    # Prevent more than one primary
-    if args.mode == "primary":
-        for l in store["languages"]:
-            l["mode"] = "maintenance"
-    lang = {
-        "id": uid(),
-        "name": args.name,
-        "level": args.level or "",
-        "mode": args.mode,
-        "minutesPerDay": args.minutes or (45 if args.mode == "primary" else 15),
-        "goal": args.goal or ""
-    }
-    store["languages"].append(lang)
-    save(store)
-    print(f"Added language: {lang['name']} [{lang['mode']}] {lang['minutesPerDay']} min/day (id: {short_id(lang['id'])})")
-    if lang["mode"] == "primary":
-        print("  (set as primary; all other languages moved to maintenance)")
-
-
-def cmd_list_languages(args):
-    store = load()
-    if not store["languages"]:
-        print("No languages yet. Add one:  tux add-language <name> --mode primary|maintenance")
+def ensure_server():
+    if server_up():
         return
-    print(f"{'ID':<10} {'Name':<15} {'Level':<8} {'Mode':<14} {'Min/Day':<8} {'Goal'}")
-    print("-" * 70)
-    for l in store["languages"]:
-        print(f"{short_id(l['id']):<10} {l['name']:<15} {l['level']:<8} {l['mode']:<14} {l['minutesPerDay']:<8} {l.get('goal', '-')}")
-
-
-def cmd_edit_language(args):
-    store = load()
-    for l in store["languages"]:
-        if l["id"] == args.id or l["id"].startswith(args.id):
-            if args.name: l["name"] = args.name
-            if args.level: l["level"] = args.level
-            if args.mode:
-                l["mode"] = args.mode
-                if args.mode == "primary":
-                    for other in store["languages"]:
-                        if other["id"] != l["id"]:
-                            other["mode"] = "maintenance"
-            if args.minutes is not None: l["minutesPerDay"] = args.minutes
-            if args.goal: l["goal"] = args.goal
-            save(store)
-            print(f"Updated language: {l['name']} [{l['mode']}] {l['minutesPerDay']} min/day")
+    print(dim(f"starting local server on port {PORT}…"))
+    kwargs = {}
+    if os.name == "nt":
+        kwargs["creationflags"] = 0x00000008 | 0x00000200  # DETACHED_PROCESS | CREATE_NEW_PROCESS_GROUP
+    else:
+        kwargs["start_new_session"] = True
+    log = open(os.path.join(ROOT, "data", "server.log"), "a") if os.path.isdir(os.path.join(ROOT, "data")) else subprocess.DEVNULL
+    subprocess.Popen(["node", os.path.join(ROOT, "src", "server.js")], cwd=ROOT, env={**os.environ, "PORT": PORT},
+                     stdout=log, stderr=log, stdin=subprocess.DEVNULL, **kwargs)
+    for _ in range(40):
+        if server_up():
             return
-    print(f"Language not found: {args.id}")
+        time.sleep(0.25)
+    sys.exit(red("could not start the server — run `npm install` first, or start it with ./run.sh"))
 
 
-def cmd_delete_language(args):
-    store = load()
-    store["languages"] = [l for l in store["languages"] if not (l["id"] == args.id or l["id"].startswith(args.id))]
-    remaining_ids = [l["id"] for l in store["languages"]]
-    store["cards"] = [c for c in store["cards"] if c["langId"] in remaining_ids]
-    store["log"] = [e for e in store["log"] if e["langId"] in remaining_ids]
-    save(store)
-    print(f"Deleted language {args.id} and its cards and log entries.")
+# ------------------------------------------------------------------------------ helpers
+def ask(prompt, default=None):
+    try:
+        val = input(prompt).strip()
+    except EOFError:
+        raise KeyboardInterrupt  # input closed: stop cleanly instead of re-prompting forever
+    return val or default
 
 
-def cmd_fluency_test(args):
-    store = load()
-    lang_id, lang_name = resolve_lang(store, args.id)
-    if not lang_id:
-        print(f"Error: language not found: {args.id}")
-        sys.exit(1)
-    score = args.score
-    if score < 0 or score > 100:
-        print("Error: score must be 0-100")
-        sys.exit(1)
-    for l in store["languages"]:
-        if l["id"] == lang_id:
-            l["fluency"] = score
-            if score >= 80 and not l.get("goalReached", False):
-                l["goalReached"] = True
-                l["mode"] = "maintenance"
-                l["minutesPerDay"] = 15
-            save(store)
-            print(f"Fluency test for {lang_name}: {score}/100")
-            if l["goalReached"]:
-                print(f"  GOAL REACHED! {lang_name} moved to maintenance mode (15 min/day).")
-            else:
-                print(f"  Not yet at goal threshold (80). Keep studying as primary.")
-            return
+def pct(v):
+    return "—" if v is None else f"{round(v * 100)}%"
 
 
-def cmd_add_card(args):
-    store = load()
-    lang_id, lang_name = resolve_lang(store, args.lang)
-    if not lang_id:
-        print(f"Error: language not found: {args.lang}")
-        sys.exit(1)
-    card = {
-        "id": uid(),
-        "langId": lang_id,
-        "type": args.type,
-        "front": args.front,
-        "back": args.back,
-        "sentence": args.sentence or "",
-        "audio": args.audio or "",
-        "source": args.source or "",
-        "tags": args.tags or "",
-        "nextReview": today_str(),
-        "interval": 1,
-        "ease": 2.5
-    }
-    store["cards"].append(card)
-    save(store)
-    print(f"Added card [{short_id(card['id'])}] ({args.type}): {args.front} -> {args.back}")
+def bar(frac, width=20):
+    n = int(round(max(0, min(1, frac)) * width))
+    return green("█" * n) + dim("░" * (width - n))
 
 
-def cmd_list_cards(args):
-    store = load()
-    cards = store["cards"]
-    if args.lang:
-        lang_id, _ = resolve_lang(store, args.lang)
-        if not lang_id:
-            print(f"Error: language not found: {args.lang}")
-            return
-        cards = [c for c in cards if c["langId"] == lang_id]
-    if args.due:
-        cards = [c for c in cards if c["nextReview"] <= today_str()]
-    if not cards:
-        print("No cards match.")
-        return
-    print(f"{'ID':<10} {'Lang':<12} {'Type':<14} {'Next Review':<12} {'Front'}")
-    print("-" * 70)
-    lang_map = {l["id"]: l["name"] for l in store["languages"]}
-    for c in sorted(cards, key=lambda x: x["nextReview"]):
-        lang_name = lang_map.get(c["langId"], "?")
-        print(f"{short_id(c['id']):<10} {lang_name:<12} {c['type']:<14} {c['nextReview']:<12} {c['front']}")
+def show_text(card, settings):
+    if not card:
+        return ""
+    out = bold(card["text"])
+    if card.get("translit") and settings.get("showTranslit"):
+        out += "  " + dim(card["translit"])
+    return out
 
 
-def cmd_due_cards(args):
-    store = load()
-    now = today_str()
-    due = [c for c in store["cards"] if c["nextReview"] <= now]
-    if not due:
-        print("No SRS cards due today.")
-        return
-    print(f"SRS cards due ({len(due)}):")
-    lang_map = {l["id"]: l["name"] for l in store["languages"]}
-    for c in sorted(due, key=lambda x: x["nextReview"]):
-        lang_name = lang_map.get(c["langId"], "?")
-        print(f"  [{short_id(c['id'])}] {lang_name} ({c['type']}): {c['front']} -> {c['back']}")
+def header(me):
+    g = me["game"]
+    parts = [f"🔥 {g['streak']['current']}", f"⭐ {g['today']['xp']}/{g['today']['goalXp']} XP", f"Lv {g['level']}", f"🏅 {g['league']['name']}"]
+    if g.get("hearts"):
+        parts.append(f"❤ {g['hearts']['current']}/{g['hearts']['max']}")
+    print(dim("  ·  ".join(parts)))
 
 
-def cmd_log(args):
-    store = load()
-    lang_id, lang_name = resolve_lang(store, args.lang)
-    if not lang_id:
-        print(f"Error: language not found: {args.lang}")
-        sys.exit(1)
-    entry_date = args.date or today_str()
-    entry = {
-        "id": uid(),
-        "date": entry_date,
-        "langId": lang_id,
-        "type": args.type,
-        "minutes": args.minutes,
-        "energy": args.energy,
-        "notes": args.notes or ""
-    }
-    store["log"].append(entry)
-
-    # Streak tracking: consecutive days with at least one log entry
-    for l in store["languages"]:
-        if l["id"] == lang_id:
-            last = l.get("lastLogDate", "")
-            streak = l.get("streak", 0)
-            if entry_date == last:
-                pass  # already logged today
-            elif last:
-                try:
-                    last_date = date.fromisoformat(last)
-                    entry_date_obj = date.fromisoformat(entry_date)
-                    delta = (entry_date_obj - last_date).days
-                    if delta == 1:
-                        streak += 1
-                    elif delta > 1:
-                        streak = 1
-                    else:
-                        streak = 1  # same day edge case
-                except ValueError:
-                    streak = 1
-            else:
-                streak = 1
-            l["streak"] = streak
-            l["lastLogDate"] = entry_date
-            break
-
-    save(store)
-    streak = next((l.get("streak", 0) for l in store["languages"] if l["id"] == lang_id), 0)
-    streak_str = f" | streak: {streak} day{'s' if streak != 1 else ''}" if streak else ""
-    print(f"Logged {args.type} for {lang_name}: {args.minutes} min, energy {args.energy}{streak_str}")
-
-
-def cmd_export(args):
-    store = load()
-    out = args.out or "llos-export.json"
-    with open(out, 'w', encoding='utf-8') as f:
-        json.dump(store, f, indent=2)
-    print(f"Exported to {out}")
-
-
-def cmd_import(args):
-    with open(args.file, 'r', encoding='utf-8') as f:
-        store = json.load(f)
-    save(store)
-    print(f"Imported {args.file}")
-
-
-def cmd_dashboard(args):
-    store = load()
-    now = today_str()
-    due = [c for c in store["cards"] if c["nextReview"] <= now]
-    print("Multi-Language Learning OS — Dashboard")
-    print("=" * 45)
-    print(f"Languages: {len(store['languages'])}")
-    print(f"SRS cards due: {len(due)}")
-    total = sum(l.get("minutesPerDay", 0) for l in store["languages"])
-    print(f"Target min/day: {total}")
+# ------------------------------------------------------------------------------ exercises
+def run_exercise(ex, settings, index, total):
+    """Render one exercise in the terminal, return (answer, ms)."""
     print()
-    print("Languages:")
-    for l in store["languages"]:
-        marker = "PRIMARY" if l["mode"] == "primary" else "maint."
-        streak = l.get("streak", 0)
-        streak_str = f" | streak: {streak} day{'s' if streak != 1 else ''}" if streak else ""
-        print(f"  {l['name']} ({l['level']}) - {marker} - {l['minutesPerDay']} min/day{streak_str}")
+    tag = " [new]" if ex.get("isNew") else " [retry]" if ex.get("retryOf") else ""
+    print(dim(f"{index + 1}/{total}") + yellow(tag) + "  " + bold(ex["instruction"]))
+    if ex.get("prompt"):
+        print("   " + show_text(ex["prompt"], settings))
+    if ex.get("hint"):
+        print("   " + dim(ex["hint"]["text"]))
+    start = time.time()
+    t = ex["type"]
+    if t.startswith("code_"):
+        return run_code_exercise(ex, start)
+    if ex.get("options"):
+        for i, o in enumerate(ex["options"]):
+            print(f"   {i + 1}) {show_text(o, settings)}")
+        while True:
+            v = ask("   > ", "")
+            if v.isdigit() and 1 <= int(v) <= len(ex["options"]):
+                return ex["options"][int(v) - 1]["id"], int((time.time() - start) * 1000)
+            print(dim("   type the number of your answer"))
+    if ex.get("tiles"):
+        tiles = ex["tiles"]
+        print("   " + "  ".join(f"{dim(str(i + 1))}:{t_}" for i, t_ in enumerate(tiles)))
+        v = ask("   numbers in order (e.g. 3 1 2), or type the sentence > ", "")
+        parts = v.split()
+        if parts and all(p.isdigit() and 1 <= int(p) <= len(tiles) for p in parts):
+            return [tiles[int(p) - 1] for p in parts], int((time.time() - start) * 1000)
+        return v, int((time.time() - start) * 1000)
+    if t == "match":
+        letters = "abcdefgh"
+        for i, (l, r) in enumerate(zip(ex["left"], ex["right"])):
+            print(f"   {i + 1}) {show_text(l, settings):<30}   {letters[i]}) {show_text(r, settings)}")
+        v = ask("   pairs (e.g. 1b 2a 3d 4c) > ", "")
+        chosen = {}
+        for tok in v.split():
+            if len(tok) >= 2 and tok[:-1].isdigit() and tok[-1] in letters:
+                chosen[int(tok[:-1]) - 1] = letters.index(tok[-1])
+        mistakes = []
+        for i, l in enumerate(ex["left"]):
+            j = chosen.get(i)
+            if j is None or j >= len(ex["right"]) or ex["right"][j]["id"] != l["id"]:
+                mistakes.append(l["id"])
+        return {"mistakes": mistakes}, int((time.time() - start) * 1000)
+    lang = ex.get("answerLang")
+    hint = " (characters or pinyin)" if lang == "cmn" else ""
+    v = ask(f"   type your answer{hint} > ", "")
+    return convert_offer(lang, v), int((time.time() - start) * 1000)
 
 
-def cmd_weekly(args):
-    store = load()
-    today = date.today()
-    week_start = today - timedelta(days=today.weekday())
-    ws = week_start.isoformat()
-    week_log = [e for e in store["log"] if e["date"] >= ws]
-    by_lang = {}
-    for l in store["languages"]:
-        by_lang[l["id"]] = {"name": l["name"], "mode": l["mode"], "minutes": 0,
-                            "srs": 0, "input": 0, "output": 0, "entries": 0, "energy": 0}
-    for e in week_log:
-        b = by_lang.get(e["langId"])
-        if not b:
+def print_code(text):
+    print(dim("   ┌" + "─" * 40))
+    for line in text.split("\n"):
+        print(dim("   │ ") + line)
+    print(dim("   └" + "─" * 40))
+
+
+def read_block(prompt, end_on_blank):
+    """Several lines of input. Output answers end on an empty line; code ends on a line with just '.'."""
+    print(dim(f"   {prompt}"))
+    lines = []
+    while True:
+        try:
+            line = input("   | ")
+        except EOFError:
+            raise KeyboardInterrupt
+        if (end_on_blank and line == "" and lines) or (not end_on_blank and line.strip() == "."):
+            break
+        lines.append(line)
+    return "\n".join(lines)
+
+
+def run_code_exercise(ex, start):
+    ms = lambda: int((time.time() - start) * 1000)
+    if ex.get("bugPick"):
+        for o in ex["options"]:
+            print(f"   {dim(str(o['line']).rjust(2))}  {o['text']}")
+        valid = {str(o["line"]): o["id"] for o in ex["options"]}
+        while True:
+            v = ask("   line number > ", "")
+            if v in valid:
+                return valid[v], ms()
+            print(dim("   type the number of the line with the bug"))
+    if ex.get("code"):
+        print_code(ex["code"]["text"])
+    if ex.get("options"):
+        for i, o in enumerate(ex["options"]):
+            print(f"   {i + 1}) {o['text']}")
+        while True:
+            v = ask("   > ", "")
+            if v.isdigit() and 1 <= int(v) <= len(ex["options"]):
+                return ex["options"][int(v) - 1]["id"], ms()
+            print(dim("   type the number of your answer"))
+    if ex.get("tiles"):
+        tiles = ex["tiles"]
+        for i, line in enumerate(tiles):
+            print(f"   {dim(str(i + 1).rjust(2))}: {line}")
+        while True:
+            parts = ask("   line numbers in order (e.g. 3 1 2) > ", "").split()
+            if parts and all(p.isdigit() and 1 <= int(p) <= len(tiles) for p in parts):
+                return [tiles[int(p) - 1] for p in parts], ms()
+    if ex.get("answerKind") == "output":
+        return read_block("type exactly what it prints (empty line to finish)", True), ms()
+    if ex.get("editor"):
+        print(dim("   tests:"))
+        print_code(ex.get("tests", ""))
+        print(dim("   (the terminal checks against the answer key; the web app runs your code against the tests)"))
+        code = read_block("write your code (a line with just . to finish)", False)
+        return {"code": code, "run": {"ran": False}}, ms()
+    return ask("   > ", ""), ms()
+
+
+def convert_offer(lang, typed):
+    """Typed in Latin letters for a language with its own script/typing scheme: offer the converted text."""
+    if not typed or lang == "cmn" or not typed.isascii() or not any(c.isalpha() for c in typed):
+        return typed
+    try:
+        conv = request("/ime/convert", {"lang": lang, "text": typed})["text"]
+    except ApiError:
+        return typed
+    if not conv or conv == typed:
+        return typed
+    pick = ask(f"   -> {bold(conv)}   {dim('[Enter] use this / k keep what I typed / or type a correction')} > ", "")
+    if pick.lower() == "k":
+        return typed
+    return pick if pick else conv
+
+
+def show_feedback(fb, ex, settings):
+    if fb.get("correct"):
+        print("   " + green("✓ correct") + (yellow("  (watch the spelling)") if fb.get("typo") else ""))
+        if fb.get("typo") and fb.get("expected"):
+            print("   " + dim("expected: ") + fb["expected"])
+    else:
+        print("   " + red("✗ not quite") + ("  " + fb["explanation"] if fb.get("explanation") else ""))
+        if fb.get("expected"):
+            print("   " + dim("correct: ") + bold(fb["expected"]))
+        if fb.get("retry"):
+            print("   " + dim("this one comes back at the end"))
+    if fb.get("note"):
+        print("   " + dim(fb["note"]))
+    rv = fb.get("reveal") or {}
+    learn = rv.get("learn") or {}
+    if learn.get("translit") and settings.get("showTranslit"):
+        print("   " + dim(f"{learn['text']} · {learn['translit']}"))
+    src = rv.get("source") or {}
+    refs = [r.get("url") for r in src.get("refs", []) if r.get("url")]
+    if refs:
+        print("   " + dim(f"source: {src.get('id')} {refs[0]} · {rv.get('license', '')}"))
+
+
+# ------------------------------------------------------------------------------ commands
+def cmd_learn(args):
+    me = request("/me")
+    if not me["activeCourse"]:
+        print("No course yet — run: tux courses, then tux enroll <course id>")
+        return
+    if not me["course"]["placement"]["done"]:
+        print("Placement first:")
+        return cmd_placement(argparse.Namespace(skip=False))
+    header(me)
+    s = request("/sessions", {"minutes": args.minutes or me["settings"]["dailyMinutes"], "caps": {"tts": False, "typing": True}})
+    plan = s["plan"]
+    print(dim(f"session: {plan['review']} review · {plan['new']} new · {plan['weak']} tricky · ~{s['estMinutes']} min"))
+    queue = list(s["exercises"])
+    if not queue:
+        print("Nothing to study right now — no reviews due and no new material.")
+        return
+    i = 0
+    try:
+        while i < len(queue):
+            ex = queue[i]
+            answer, ms = run_exercise(ex, me["settings"], i, len(queue))
+            fb = request(f"/sessions/{s['sessionId']}/answer", {"exerciseId": ex["id"], "answer": answer, "ms": ms})
+            show_feedback(fb, ex, me["settings"])
+            if fb.get("retry"):
+                queue.append(fb["retry"])
+            if fb.get("heartsOut") and fb.get("removed"):
+                removed = set(fb["removed"])
+                queue = queue[: i + 1] + [e for e in queue[i + 1:] if not (e["id"] in removed and e["mode"] in ("new", "followup"))]
+                print(yellow("   out of hearts — the rest of this session is review only"))
+            i += 1
+    except KeyboardInterrupt:
+        print("\n" + dim("stopped early — progress so far is saved"))
+    rating = ask("\nHow did that feel? 1–5 (enter to skip) > ", "")
+    done = request(f"/sessions/{s['sessionId']}/complete", {"rating": int(rating) if rating and rating.isdigit() else None})
+    st = done["stats"]
+    print(bold(f"\nDone: {st['xp']} XP · {pct(done['accuracy'])} first-try · {st['newItems']} new items"))
+    g = done["game"]
+    print(dim(f"streak {g['streak']['current']} · level {g['level']} · {g['league']['name']} league ({g['league']['weekXp']} XP this week)"))
+
+
+def cmd_placement(args):
+    me = request("/me")
+    if args.skip:
+        r = request("/placement/skip", {})
+        print("Starting from the beginning." if not r["knownItems"] else f"{r['knownItems']} items marked known.")
+        return
+    print(bold("Placement test") + dim(" — 12 adaptive questions; it gets harder or easier as you answer."))
+    if (ask("Take it now? [Y/n] ", "y") or "y").lower().startswith("n"):
+        request("/placement/skip", {})
+        print("Starting from the beginning.")
+        return
+    cur = request("/placement", {"caps": {"tts": False}})
+    while cur.get("exercise"):
+        ex = cur["exercise"]
+        answer, ms = run_exercise(ex, me["settings"], cur["index"], cur["length"])
+        cur = request(f"/placement/{cur['placementId']}/answer", {"answer": answer, "ms": ms})
+        print("   " + (green("✓") if cur["feedback"]["correct"] else red("✗ ") + dim(cur["feedback"]["expected"])))
+    known = cur["result"]["knownItems"]
+    print(bold("\nPlacement done. ") + (f"{known} items you already know will come back as quick reviews." if known else "We'll start from the beginning."))
+
+
+def cmd_progress(_args):
+    p = request("/progress")
+    header(request("/me"))
+    print(bold(p["title"]) + dim(f"  · goal {p['goal']} · {p['due']} due · {p['newAvailable']} new left"))
+    for s in p["mastery"]:
+        print(f"  {s['name'][:26]:<26} {bar(s['mastery'])} {pct(s['mastery']):>4}  {dim(str(s['seen']) + '/' + str(s['total']) + ' seen')}"
+              + (yellow(f"  {s['due']} due") if s["due"] else ""))
+    print("\n" + bold("Next focus: ") + p["focus"]["text"])
+
+
+def cmd_report(_args):
+    w = request("/report/weekly")
+    print(bold("This week"))
+    print(f"  {w['minutes']} min · {w['activeDays']}/7 days · {w['attempts']} answers · {w['newItems']} new items")
+    print(f"  first-try success {pct(w['successRate'])} · retention {pct(w['retention'])}")
+    print(bold("Next focus: ") + w["focus"]["text"])
+
+
+def cmd_metrics(_args):
+    m = request("/metrics")
+    sr = m["successRate"]
+    print(bold("Is personalisation working?"))
+    print(f"  success: last 50 {pct(sr['last50'])} vs target {pct(sr['target'])} (overall {pct(sr['overall'])}, n={sr['n']})")
+    print(f"  model predicted {pct(m['calibration']['meanPredicted'])} on average · drift {m['calibration']['drift']}")
+    r = m["retention"]
+    print("  retention: " + " · ".join(f"{k} {pct(v['rate'])} (n={v['n']})" for k, v in r.items()))
+    ttm = ", ".join(f"{t['skill']} {t['days']}d" for t in m["timeToMastery"]) or "no skill mastered yet"
+    print(f"  time to mastery: {ttm}")
+    e = m["engagement"]
+    print(f"  sessions {e['sessionsCompleted']}/{e['sessionsStarted']} completed · {e['activeDays14']} active days / 14")
+    print(f"  rating {m['rating']['average'] or '—'} / 5 ({m['rating']['n']})")
+
+
+def cmd_courses(args):
+    courses = request("/courses")
+    me = request("/me")
+    enrolled = {e["courseId"] for e in me["enrolled"]}
+    for co in courses:
+        if args.src and co["from"] != args.src:
             continue
-        b["minutes"] += e["minutes"]
-        b["entries"] += 1
-        b["energy"] += e.get("energy", 3)
-        if e["type"] == "srs":
-            b["srs"] += 1
-        elif e["type"] == "input":
-            b["input"] += e["minutes"]
-        elif e["type"] == "output":
-            b["output"] += 1
-    print(f"Weekly review (since {ws}):")
-    for b in by_lang.values():
-        avg = round(b["energy"] / b["entries"], 1) if b["entries"] else 0
-        decision = "keep"
-        if b["mode"] == "maintenance" and b["minutes"] < 10:
-            decision = "reduce"
-        if b["entries"] == 0:
-            decision = "pause"
-        print(f"  {b['name']} ({b['mode']}): {b['minutes']} min, SRS {b['srs']}, "
-              f"input {b['input']}min, output {b['output']} reps, energy {avg} -> {decision.upper()}")
+        mark = green("●") if co["id"] == me["activeCourse"] else blue("○") if co["id"] in enrolled else " "
+        print(f" {mark} {co['id']:<14} {co['learnName']} from {co['fromName']:<12} {dim(str(co['items']) + ' items · ' + co['coverage'])}")
+    print(dim("\nenroll with: tux enroll <id>   (every course has a reverse, e.g. cmn_from_eng / eng_from_cmn)"))
 
 
+def cmd_enroll(args):
+    me = request("/me")
+    goal = args.goal or ask(f"goal {me['options']['goals']} [conversation] > ", "conversation")
+    minutes = args.minutes or int(ask("daily minutes [10] > ", "10"))
+    interests = args.interests.split(",") if args.interests else [t for t in (ask(f"topics, comma separated {me['options']['topics']} > ", "") or "").split(",") if t]
+    request("/me/courses", {"courseId": args.course, "goal": goal, "dailyMinutes": minutes, "interests": [t.strip() for t in interests]})
+    print(green(f"enrolled in {args.course}"))
+    cmd_placement(argparse.Namespace(skip=False))
 
 
+def cmd_use(args):
+    request(f"/me/courses/{args.course}/activate", {})
+    print(green(f"now studying {args.course}"))
+
+
+def onoff(v):
+    return None if v is None else v.lower() in ("on", "yes", "true", "1")
+
+
+def cmd_settings(args):
+    patch = {k: v for k, v in {
+        "dailyMinutes": args.minutes, "hearts": onoff(args.hearts), "showTranslit": onoff(args.translit),
+        "targetSuccess": args.target, "goal": args.goal, "name": args.name,
+    }.items() if v is not None}
+    me = request("/me/settings", patch, method="PUT") if patch else request("/me")
+    s = me["settings"]
+    print(f"name {me['name']} · {s['dailyMinutes']} min/day · target {pct(s['targetSuccess'])} · retention {pct(s['retention'])}")
+    print(f"hearts {'on' if s['hearts'] else 'off'} · transliteration {'on' if s['showTranslit'] else 'off'}")
+    if me.get("course"):
+        print(f"course {me['course']['courseId']} · goal {me['course']['goal']} · topics {', '.join(me['course']['interests']) or '—'}")
+
+
+def cmd_profile(args):
+    if args.action == "new":
+        request("/profiles", {"name": args.value or "Learner"})
+        print(green("created and switched — run: tux courses"))
+    elif args.action == "use":
+        request(f"/profiles/{args.value}/activate", {})
+        print(green("switched"))
+    else:
+        data = request("/profiles")
+        for p in data["profiles"]:
+            print((green("● ") if p["id"] == data["active"] else "  ") + f"{p['id']}  {p['name']}  {dim(p['activeCourse'] or '')}")
+
+
+def cmd_content(args):
+    pair = args.pair
+    if args.action == "import":
+        path = args.file
+        fmt = "json" if path.lower().endswith(".json") else "csv"
+        with open(path, encoding="utf-8") as f:
+            data = f.read()
+        r = request("/content/import", {"pair": pair, "format": fmt, "data": data})
+        print(green(f"created {r['created']}, updated {r['updated']}"))
+        for e in r["errors"]:
+            print(red(f"  row {e['row']}: {'; '.join(e['errors'])}"))
+    elif args.action == "validate":
+        r = request(f"/content/validate/{pair}")
+        if not r["problems"]:
+            print(green(f"all {r['items']} items valid"))
+        for p in r["problems"][:100]:
+            print(red(f"  {p['id']}: {p['problem']}"))
+    elif args.action == "export":
+        sys.stdout.write(request(f"/content/export/{pair}", raw=True))
+    elif args.action == "review":
+        status = args.status or "imported"
+        q = urllib.parse.urlencode({"status": status, "limit": 500})
+        items = request(f"/content/pairs/{pair}/items?{q}")["items"]
+        a, b = pair.split("-")
+        print(dim(f"{len(items)} {status} items — [a]pprove, [r]eject, [s]kip, [q]uit"))
+        for it in items:
+            tr = it.get("translit", {}).get(a)
+            print("\n" + bold(it["text"][a]) + (dim("  " + tr) if tr else "") + "\n" + it["text"][b])
+            refs = [r_.get("url") for r_ in it.get("source", {}).get("refs", []) if r_.get("url")]
+            print(dim(f"{it['skill']} · {it['license']} · {refs[0] if refs else it.get('source', {}).get('id')}"))
+            v = (ask("> ", "s") or "s").lower()
+            if v.startswith("q"):
+                break
+            if v.startswith("a") or v.startswith("r"):
+                request(f"/content/pairs/{pair}/items/{urllib.parse.quote(it['id'])}",
+                        {"reviewStatus": "reviewed" if v.startswith("a") else "rejected"}, method="PUT")
+
+
+def menu():
+    while True:
+        me = request("/me")
+        print()
+        print(bold("language-study") + (dim(f"  · {me['activeCourse']}") if me["activeCourse"] else ""))
+        header(me)
+        print("  1) Learn   2) Progress   3) Weekly report   4) Metrics   5) Courses   6) Settings   7) Quit")
+        v = ask("> ", "7")
+        try:
+            if v == "1":
+                if not me["activeCourse"]:
+                    cmd_courses(argparse.Namespace(src="eng"))
+                    cid = ask("course id to start > ")
+                    if cid:
+                        cmd_enroll(argparse.Namespace(course=cid, goal=None, minutes=None, interests=None))
+                else:
+                    cmd_learn(argparse.Namespace(minutes=None))
+            elif v == "2":
+                cmd_progress(None)
+            elif v == "3":
+                cmd_report(None)
+            elif v == "4":
+                cmd_metrics(None)
+            elif v == "5":
+                cmd_courses(argparse.Namespace(src=None))
+            elif v == "6":
+                cmd_settings(argparse.Namespace(minutes=None, hearts=None, translit=None, target=None, goal=None, name=None))
+            else:
+                return
+        except ApiError as e:
+            print(red(str(e)))
 
 
 def main():
-    parser = argparse.ArgumentParser(
-        prog="tux",
-        description="Multi-Language Learning OS — Python CLI (shares data/store.json with the web app)."
-    )
-    sub = parser.add_subparsers(dest="cmd", help="Available commands")
+    ap = argparse.ArgumentParser(prog="tux", description="language-study in the terminal")
+    sub = ap.add_subparsers(dest="cmd")
+    p = sub.add_parser("learn"); p.add_argument("--minutes", type=int)
+    p = sub.add_parser("placement"); p.add_argument("--skip", action="store_true")
+    sub.add_parser("progress"); sub.add_parser("report"); sub.add_parser("metrics")
+    p = sub.add_parser("courses"); p.add_argument("--from", dest="src")
+    p = sub.add_parser("enroll"); p.add_argument("course"); p.add_argument("--goal"); p.add_argument("--minutes", type=int); p.add_argument("--interests")
+    p = sub.add_parser("use"); p.add_argument("course")
+    p = sub.add_parser("settings")
+    for k in ("hearts", "translit", "goal", "name"):
+        p.add_argument(f"--{k}")
+    p.add_argument("--minutes", type=int); p.add_argument("--target", type=float)
+    p = sub.add_parser("profile"); p.add_argument("action", nargs="?", default="list", choices=["list", "new", "use"]); p.add_argument("value", nargs="?")
+    p = sub.add_parser("content"); p.add_argument("action", choices=["import", "review", "validate", "export"])
+    p.add_argument("file", nargs="?"); p.add_argument("--pair", required=True); p.add_argument("--status")
+    args = ap.parse_args()
 
-    p = sub.add_parser("add-language", help="Add a language")
-    p.add_argument("name")
-    p.add_argument("--level", default="", help="CEFR level (A1-C2)")
-    p.add_argument("--mode", choices=["primary", "maintenance"], default="primary")
-    p.add_argument("--minutes", type=int, help="Target minutes per day")
-    p.add_argument("--goal", default="", help="Learning goal")
-
-    p = sub.add_parser("list-languages", help="List all languages")
-
-    p = sub.add_parser("edit-language", help="Edit a language")
-    p.add_argument("id", help="Language id (short prefix ok)")
-    p.add_argument("--name"); p.add_argument("--level"); p.add_argument("--mode", choices=["primary", "maintenance"])
-    p.add_argument("--minutes", type=int); p.add_argument("--goal")
-
-    p = sub.add_parser("delete-language", help="Delete a language and its data")
-    p.add_argument("id", help="Language id (short prefix ok)")
-
-    p = sub.add_parser("fluency-test", help="Record a fluency test score (0-100). Score >= 80 marks goal reached and moves to maintenance.")
-    p.add_argument("id", help="Language id (short prefix ok)")
-    p.add_argument("score", type=int, help="Fluency score 0-100")
-
-    p = sub.add_parser("add-card", help="Add an SRS card")
-    p.add_argument("--lang", required=True)
-    p.add_argument("--type", choices=["recognition", "production", "sentence", "grammar", "pronunciation"], default="recognition")
-    p.add_argument("--front", required=True)
-    p.add_argument("--back", required=True)
-    p.add_argument("--sentence", default="")
-    p.add_argument("--audio", default="")
-    p.add_argument("--source", default="")
-    p.add_argument("--tags", default="")
-
-    p = sub.add_parser("list-cards", help="List SRS cards")
-    p.add_argument("--lang", help="Filter by language id")
-    p.add_argument("--due", action="store_true", help="Show only due cards")
-
-    p = sub.add_parser("due-cards", help="Show SRS cards due today")
-
-    p = sub.add_parser("log", help="Log a study session")
-    p.add_argument("--lang", required=True)
-    p.add_argument("--type", required=True, choices=["srs", "input", "output", "review"])
-    p.add_argument("--minutes", type=int, required=True)
-    p.add_argument("--energy", type=int, default=3, help="Energy 1-5")
-    p.add_argument("--date", default="")
-    p.add_argument("--notes", default="")
-
-    sub.add_parser("dashboard", help="Show dashboard summary")
-    sub.add_parser("weekly", help="Show weekly review scorecard")
-
-    p = sub.add_parser("export", help="Export data to JSON")
-    p.add_argument("--out", default="llos-export.json")
-
-    p = sub.add_parser("import", help="Import data from JSON")
-    p.add_argument("file")
-
-    p = sub.add_parser("clear", help="Clear all data")
-    p.add_argument("--confirm", action="store_true")
-
-    args = parser.parse_args()
-    if not args.cmd:
-        parser.print_help()
+    ensure_server()
+    handlers = {"learn": cmd_learn, "placement": cmd_placement, "progress": cmd_progress, "report": cmd_report,
+                "metrics": cmd_metrics, "courses": cmd_courses, "enroll": cmd_enroll, "use": cmd_use,
+                "settings": cmd_settings, "profile": cmd_profile, "content": cmd_content}
+    try:
+        if not args.cmd:
+            menu()
+        else:
+            if args.cmd == "content" and args.action == "import" and not args.file:
+                ap.error("content import needs a FILE")
+            handlers[args.cmd](args)
+    except ApiError as e:
+        sys.exit(red(str(e)))
+    except KeyboardInterrupt:
         print()
-        print("Quick start:")
-        print("  tux add-language Mandarin --mode primary --minutes 45")
-        print("  tux add-language French --mode maintenance --minutes 15")
-        print("  tux dashboard")
-        return
-    globals()["cmd_" + args.cmd.replace("-", "_")](args)
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

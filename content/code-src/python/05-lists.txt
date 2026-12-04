@@ -1,0 +1,156 @@
+@skill lists | Lists | A2
+@ref python-docs | Tutorial 5.1: More on lists | https://docs.python.org/3/tutorial/datastructures.html#more-on-lists
+
+=== predict py-list-append
+explain: .append() adds one item to the end of the list.
+wrong: [4, 1, 2, 3] | [1, 2, 3] | [1, 2, 3, [4]]
+---
+xs = [1, 2, 3]
+xs.append(4)
+print(xs)
+
+=== predict py-list-len
+explain: len() counts the items in a list.
+wrong: 2 | 4 | 9
+---
+print(len([3, 1, 4]))
+
+=== predict py-list-index
+explain: Lists start at index 0, so [2] is the third item.
+wrong: b | d | 2
+---
+letters = ["a", "b", "c", "d"]
+print(letters[2])
+
+=== predict py-list-slice
+explain: [:2] takes everything before index 2.
+wrong: [10, 20, 30] | [30, 40] | [20, 30]
+---
+nums = [10, 20, 30, 40]
+print(nums[:2])
+
+=== predict py-list-reverse-slice
+explain: [::-1] steps backwards through the whole list.
+wrong: [1, 2, 3] | [3] | [1]
+---
+print([1, 2, 3][::-1])
+
+=== predict py-list-pop
+explain: .pop() removes the last item and returns it.
+wrong: 1 | [1, 2] | 2
+---
+xs = [1, 2, 3]
+print(xs.pop())
+
+=== predict py-list-sorted
+explain: sorted() returns a new sorted list and leaves the original alone.
+wrong: [3, 1, 2]\n[3, 1, 2] | [1, 2, 3]\n[1, 2, 3] | [3, 2, 1]\n[3, 1, 2]
+---
+xs = [3, 1, 2]
+print(sorted(xs))
+print(xs)
+
+=== predict py-list-alias
+explain: b = a makes b another name for the same list, so changing b changes a.
+wrong: [1, 2] | [99, 2] and [1, 2] | [1, 99]
+---
+a = [1, 2]
+b = a
+b[0] = 99
+print(a)
+
+=== predict py-list-copy
+explain: a.copy() makes a separate list, so a is untouched.
+wrong: [99, 2] | [1, 99] | [99]
+---
+a = [1, 2]
+b = a.copy()
+b[0] = 99
+print(a)
+
+=== predict py-list-in
+explain: in checks whether a value is somewhere in the list.
+wrong: False | 2 | 1
+---
+print(3 in [1, 2, 3])
+
+=== predict py-list-sum-max
+explain: sum() adds the items; max() gives the largest.
+wrong: 4 10 | 10 1 | 3 10
+---
+xs = [4, 1, 3, 2]
+print(sum(xs), max(xs))
+
+=== predict py-list-plus
+explain: + joins two lists into a new one.
+wrong: [4, 6] | [[1, 2], [3, 4]] | 10
+---
+print([1, 2] + [3, 4])
+
+=== fill py-fill-append
+task: Add "pear" to the end of the list.
+answer: append
+wrong: push | add | insert_end
+expect: ['apple', 'pear']
+---
+fruit = ["apple"]
+fruit.___("pear")
+print(fruit)
+
+=== fill py-fill-sort
+task: Sort the list in place.
+answer: sort
+wrong: sorted | order | arrange
+expect: [1, 2, 3]
+---
+xs = [3, 1, 2]
+xs.___()
+print(xs)
+
+=== order py-order-shopping
+task: Start an empty list, add two items, and print how many there are.
+expect: 2
+---
+cart = []
+cart.append("milk")
+cart.append("bread")
+print(len(cart))
+
+=== bug py-bug-index-error
+task: This should print the last item, 30.
+expect: 30
+bug: 2
+fix: print(xs[2])
+why: A list of 3 items has indexes 0, 1 and 2; xs[3] is past the end.
+---
+xs = [10, 20, 30]
+print(xs[3])
+
+=== bug py-bug-sort-returns-none
+task: This should print [1, 2, 3].
+expect: [1, 2, 3]
+bug: 2
+fix: xs = sorted(xs)
+why: .sort() sorts in place and returns None; use sorted() to get a new list back.
+---
+xs = [3, 1, 2]
+xs = xs.sort()
+print(xs)
+
+=== write py-write-average
+task: Write average(xs) that returns the mean of a non-empty list of numbers.
+---
+def average(xs):
+    return sum(xs) / len(xs)
+--- tests
+assert average([2, 4]) == 3
+assert average([5]) == 5
+
+=== write py-write-last-n
+task: Write last(xs, n) that returns a list of the last n items (n is at least 1).
+---
+def last(xs, n):
+    return xs[-n:]
+--- tests
+assert last([1, 2, 3, 4], 2) == [3, 4]
+assert last([1, 2], 5) == [1, 2]

@@ -1,0 +1,70 @@
+{
+  "_note": "Registry of every content source. Each item in content/pairs/*.json points back here via item.source.id and carries its own per-sentence/per-entry reference URL.",
+  "sources": [
+    {
+      "id": "tatoeba",
+      "name": "Tatoeba",
+      "url": "https://tatoeba.org",
+      "downloads": "https://downloads.tatoeba.org/exports/per_language/",
+      "license": "CC BY 2.0 FR",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "attribution": "Example sentences and translations from Tatoeba (https://tatoeba.org), contributed by the Tatoeba community, licensed CC BY 2.0 FR. Each item links to its original sentence and names its contributor.",
+      "use": "Sentence items and their translations for every language pair. Also word frequencies that rank the typing pickers, and the Hindi/Bengali word suggestions (content/ime/)."
+    },
+    {
+      "id": "cc-cedict",
+      "name": "CC-CEDICT (via MDBG)",
+      "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+      "downloads": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Mandarin pinyin and English glosses from CC-CEDICT (https://cc-cedict.org), licensed CC BY-SA 4.0. Word items derived from it are shared under the same license.",
+      "use": "Mandarin word items (pinyin + glosses), Mandarin word segmentation and auto-generated sentence pinyin. Also the pinyin → 汉字 typing picker (content/ime/cmn.json)."
+    },
+    {
+      "id": "jmdict",
+      "name": "JMdict (via jmdict-simplified)",
+      "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+      "downloads": "https://github.com/scriptin/jmdict-simplified/releases",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Japanese readings and written forms from JMdict, property of the Electronic Dictionary Research and Development Group (EDRDG), used under CC BY-SA 4.0; JSON conversion by jmdict-simplified.",
+      "use": "The Japanese かな → 漢字 typing picker (content/ime/jpn.json)."
+    },
+    {
+      "id": "python-docs",
+      "name": "Python documentation",
+      "url": "https://docs.python.org/3/",
+      "license": "PSF License (docs), items are original",
+      "licenseUrl": "https://docs.python.org/3/license.html",
+      "attribution": "Python exercises are original writing by language-study contributors (CC BY-SA 4.0). Each one links to the section of the official Python documentation (© Python Software Foundation) that it teaches; no documentation text is copied.",
+      "use": "Reference for every item in the Python course."
+    },
+    {
+      "id": "mdn",
+      "name": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+      "license": "CC BY-SA 2.5 (docs), items are original",
+      "licenseUrl": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "attribution": "JavaScript exercises are original writing by language-study contributors (CC BY-SA 4.0). Each one links to the MDN Web Docs page (by Mozilla Contributors, CC BY-SA 2.5) that it teaches; no documentation text is copied.",
+      "use": "Reference for every item in the JavaScript course."
+    },
+    {
+      "id": "rust-book",
+      "name": "The Rust Programming Language (\"the Book\") and Rust std docs",
+      "url": "https://doc.rust-lang.org/book/",
+      "license": "MIT / Apache-2.0 (docs), items are original",
+      "licenseUrl": "https://github.com/rust-lang/book/blob/main/LICENSE-MIT",
+      "attribution": "Rust exercises are original writing by language-study contributors (CC BY-SA 4.0). Each one links to the chapter of The Rust Programming Language or the standard library docs (The Rust Project Developers, MIT/Apache-2.0) that it teaches.",
+      "use": "Reference for every item in the Rust course."
+    },
+    {
+      "id": "user",
+      "name": "User-authored content",
+      "url": "",
+      "license": "per item",
+      "attribution": "Content imported or written by the people running this instance. License and author are recorded on each item.",
+      "use": "Anything added through the Content screen, CSV/JSON import or `tux content import`."
+    }
+  ]
+}

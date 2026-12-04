@@ -1,0 +1,6988 @@
+{
+ "schemaVersion": 1,
+ "pair": [
+  "javascript",
+  "eng"
+ ],
+ "title": "javascript (programming)",
+ "mode": "code",
+ "generatedAt": "2026-12-01T11:03:37+00:00",
+ "generator": "tools/build_code.py",
+ "sources": [
+  "mdn"
+ ],
+ "stats": {
+  "items": 177,
+  "byKind": {
+   "predict": 113,
+   "fill": 20,
+   "order": 10,
+   "bug": 20,
+   "write": 14
+  }
+ },
+ "skills": [
+  {
+   "id": "basics",
+   "name": "First steps: console.log, numbers, variables",
+   "cefr": "A1",
+   "order": 0,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "18 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "strings",
+   "name": "Strings and template literals",
+   "cefr": "A1",
+   "order": 1,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "18 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "conditions",
+   "name": "Decisions and equality",
+   "cefr": "A1",
+   "order": 2,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "17 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "loops",
+   "name": "Loops",
+   "cefr": "A2",
+   "order": 3,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "17 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "arrays",
+   "name": "Arrays",
+   "cefr": "A2",
+   "order": 4,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "18 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "objects",
+   "name": "Objects, Map and Set",
+   "cefr": "A2",
+   "order": 5,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "18 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "functions",
+   "name": "Functions, arrows and closures",
+   "cefr": "B1",
+   "order": 6,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "18 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "array-methods",
+   "name": "map, filter, reduce and friends",
+   "cefr": "B1",
+   "order": 7,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "18 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "modern",
+   "name": "Destructuring, spread, ?. and ??",
+   "cefr": "B1",
+   "order": 8,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "17 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "classes-async",
+   "name": "Classes, errors and async",
+   "cefr": "B2",
+   "order": 9,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "18 exercises: bug, fill, order, predict, write."
+  }
+ ],
+ "lessons": [
+  {
+   "id": "basics-1",
+   "skill": "basics",
+   "title": "First steps: console.log, numbers, variables 1",
+   "order": 1,
+   "items": [
+    "js-log-hello",
+    "js-precedence",
+    "js-division",
+    "js-remainder",
+    "js-power",
+    "js-let",
+    "js-plus-equals",
+    "js-increment"
+   ]
+  },
+  {
+   "id": "basics-2",
+   "skill": "basics",
+   "title": "First steps: console.log, numbers, variables 2",
+   "order": 2,
+   "items": [
+    "js-log-many",
+    "js-typeof",
+    "js-string-plus-number",
+    "js-minus-coerces",
+    "js-fill-log",
+    "js-fill-const",
+    "js-order-sum",
+    "js-bug-const-reassign"
+   ]
+  },
+  {
+   "id": "basics-3",
+   "skill": "basics",
+   "title": "First steps: console.log, numbers, variables 3",
+   "order": 3,
+   "items": [
+    "js-bug-case",
+    "js-write-minutes"
+   ]
+  },
+  {
+   "id": "strings-1",
+   "skill": "strings",
+   "title": "Strings and template literals 1",
+   "order": 4,
+   "items": [
+    "js-str-concat",
+    "js-str-length",
+    "js-str-index",
+    "js-str-at",
+    "js-str-slice",
+    "js-template",
+    "js-template-expr",
+    "js-upper"
+   ]
+  },
+  {
+   "id": "strings-2",
+   "skill": "strings",
+   "title": "Strings and template literals 2",
+   "order": 5,
+   "items": [
+    "js-includes",
+    "js-split",
+    "js-index-of",
+    "js-repeat",
+    "js-fill-trim",
+    "js-fill-replaceall",
+    "js-order-greet",
+    "js-bug-quotes"
+   ]
+  },
+  {
+   "id": "strings-3",
+   "skill": "strings",
+   "title": "Strings and template literals 3",
+   "order": 6,
+   "items": [
+    "js-bug-immutable",
+    "js-write-shout"
+   ]
+  },
+  {
+   "id": "conditions-1",
+   "skill": "conditions",
+   "title": "Decisions and equality 1",
+   "order": 7,
+   "items": [
+    "js-if",
+    "js-if-else",
+    "js-else-if",
+    "js-strict-equal",
+    "js-loose-equal",
+    "js-and-or",
+    "js-not",
+    "js-falsy"
+   ]
+  },
+  {
+   "id": "conditions-2",
+   "skill": "conditions",
+   "title": "Decisions and equality 2",
+   "order": 8,
+   "items": [
+    "js-ternary",
+    "js-switch",
+    "js-nan",
+    "js-fill-strict",
+    "js-fill-else",
+    "js-order-grade",
+    "js-bug-assign-in-if",
+    "js-bug-switch-break"
+   ]
+  },
+  {
+   "id": "conditions-3",
+   "skill": "conditions",
+   "title": "Decisions and equality 3",
+   "order": 9,
+   "items": [
+    "js-write-sign"
+   ]
+  },
+  {
+   "id": "loops-1",
+   "skill": "loops",
+   "title": "Loops 1",
+   "order": 10,
+   "items": [
+    "js-for",
+    "js-for-of",
+    "js-for-in-array",
+    "js-sum-loop",
+    "js-while",
+    "js-break",
+    "js-continue",
+    "js-do-while"
+   ]
+  },
+  {
+   "id": "loops-2",
+   "skill": "loops",
+   "title": "Loops 2",
+   "order": 11,
+   "items": [
+    "js-nested",
+    "js-entries",
+    "js-fill-of",
+    "js-fill-break",
+    "js-order-countdown",
+    "js-bug-off-by-one",
+    "js-bug-for-in",
+    "js-write-factorial"
+   ]
+  },
+  {
+   "id": "loops-3",
+   "skill": "loops",
+   "title": "Loops 3",
+   "order": 12,
+   "items": [
+    "js-write-count-vowels"
+   ]
+  },
+  {
+   "id": "arrays-1",
+   "skill": "arrays",
+   "title": "Arrays 1",
+   "order": 13,
+   "items": [
+    "js-push",
+    "js-push-returns",
+    "js-arr-length",
+    "js-pop",
+    "js-out-of-range",
+    "js-sort-numbers",
+    "js-sort-compare",
+    "js-alias"
+   ]
+  },
+  {
+   "id": "arrays-2",
+   "skill": "arrays",
+   "title": "Arrays 2",
+   "order": 14,
+   "items": [
+    "js-spread-copy",
+    "js-includes-arr",
+    "js-join",
+    "js-slice-arr",
+    "js-fill-push",
+    "js-fill-indexof",
+    "js-order-cart",
+    "js-bug-last-index"
+   ]
+  },
+  {
+   "id": "arrays-3",
+   "skill": "arrays",
+   "title": "Arrays 3",
+   "order": 15,
+   "items": [
+    "js-bug-sort-numbers",
+    "js-write-average"
+   ]
+  },
+  {
+   "id": "objects-1",
+   "skill": "objects",
+   "title": "Objects, Map and Set 1",
+   "order": 16,
+   "items": [
+    "js-obj-dot",
+    "js-obj-bracket",
+    "js-obj-missing",
+    "js-obj-add",
+    "js-obj-keys",
+    "js-obj-entries",
+    "js-in",
+    "js-obj-compare"
+   ]
+  },
+  {
+   "id": "objects-2",
+   "skill": "objects",
+   "title": "Objects, Map and Set 2",
+   "order": 17,
+   "items": [
+    "js-map",
+    "js-set",
+    "js-json",
+    "js-json-parse",
+    "js-fill-keys",
+    "js-fill-new-set",
+    "js-order-count",
+    "js-bug-dot-variable"
+   ]
+  },
+  {
+   "id": "objects-3",
+   "skill": "objects",
+   "title": "Objects, Map and Set 3",
+   "order": 18,
+   "items": [
+    "js-bug-map-brackets",
+    "js-write-invert"
+   ]
+  },
+  {
+   "id": "functions-1",
+   "skill": "functions",
+   "title": "Functions, arrows and closures 1",
+   "order": 19,
+   "items": [
+    "js-fn-return",
+    "js-fn-no-return",
+    "js-arrow",
+    "js-arrow-braces",
+    "js-default-param",
+    "js-rest",
+    "js-closure",
+    "js-scope-block"
+   ]
+  },
+  {
+   "id": "functions-2",
+   "skill": "functions",
+   "title": "Functions, arrows and closures 2",
+   "order": 20,
+   "items": [
+    "js-hoisting",
+    "js-higher-order",
+    "js-early-return",
+    "js-fill-return",
+    "js-fill-arrow",
+    "js-order-fn",
+    "js-bug-arrow-braces",
+    "js-bug-log-not-return"
+   ]
+  },
+  {
+   "id": "functions-3",
+   "skill": "functions",
+   "title": "Functions, arrows and closures 3",
+   "order": 21,
+   "items": [
+    "js-write-clamp",
+    "js-write-counter"
+   ]
+  },
+  {
+   "id": "array-methods-1",
+   "skill": "array-methods",
+   "title": "map, filter, reduce and friends 1",
+   "order": 22,
+   "items": [
+    "js-map-square",
+    "js-filter",
+    "js-reduce",
+    "js-find",
+    "js-some-every",
+    "js-map-index",
+    "js-chain",
+    "js-foreach-returns"
+   ]
+  },
+  {
+   "id": "array-methods-2",
+   "skill": "array-methods",
+   "title": "map, filter, reduce and friends 2",
+   "order": 23,
+   "items": [
+    "js-flat",
+    "js-max-spread",
+    "js-sum-strings",
+    "js-fill-filter",
+    "js-fill-map",
+    "js-order-pipeline",
+    "js-bug-foreach-collect",
+    "js-bug-reduce-start"
+   ]
+  },
+  {
+   "id": "array-methods-3",
+   "skill": "array-methods",
+   "title": "map, filter, reduce and friends 3",
+   "order": 24,
+   "items": [
+    "js-write-lengths",
+    "js-write-sum-positive"
+   ]
+  },
+  {
+   "id": "modern-1",
+   "skill": "modern",
+   "title": "Destructuring, spread, ?. and ?? 1",
+   "order": 25,
+   "items": [
+    "js-destructure-array",
+    "js-destructure-object",
+    "js-swap",
+    "js-destructure-default",
+    "js-spread-obj",
+    "js-optional-chaining",
+    "js-nullish",
+    "js-or-default"
+   ]
+  },
+  {
+   "id": "modern-2",
+   "skill": "modern",
+   "title": "Destructuring, spread, ?. and ?? 2",
+   "order": 26,
+   "items": [
+    "js-rest-destructure",
+    "js-shorthand",
+    "js-label-params",
+    "js-fill-nullish",
+    "js-fill-spread",
+    "js-order-config",
+    "js-bug-or-zero",
+    "js-bug-deep-access"
+   ]
+  },
+  {
+   "id": "modern-3",
+   "skill": "modern",
+   "title": "Destructuring, spread, ?. and ?? 3",
+   "order": 27,
+   "items": [
+    "js-write-pick"
+   ]
+  },
+  {
+   "id": "classes-async-1",
+   "skill": "classes-async",
+   "title": "Classes, errors and async 1",
+   "order": 28,
+   "items": [
+    "js-class",
+    "js-class-method",
+    "js-extends",
+    "js-super",
+    "js-instanceof",
+    "js-try-catch",
+    "js-finally",
+    "js-event-loop"
+   ]
+  },
+  {
+   "id": "classes-async-2",
+   "skill": "classes-async",
+   "title": "Classes, errors and async 2",
+   "order": 29,
+   "items": [
+    "js-promise-order",
+    "js-async-await",
+    "js-async-returns-promise",
+    "js-fill-extends",
+    "js-fill-await",
+    "js-order-class",
+    "js-bug-missing-new",
+    "js-bug-this"
+   ]
+  },
+  {
+   "id": "classes-async-3",
+   "skill": "classes-async",
+   "title": "Classes, errors and async 3",
+   "order": 30,
+   "items": [
+    "js-write-rect",
+    "js-write-safe-parse"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "js-log-hello",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"Hello\");",
+    "eng": "console.log() writes its argument, then a newline."
+   },
+   "code": {
+    "source": "console.log(\"Hello\");",
+    "output": "Hello",
+    "wrong": [
+     "\"Hello\"",
+     "console.log Hello",
+     "undefined"
+    ],
+    "explain": "console.log() writes its argument, then a newline."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-precedence",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(2 + 3 * 4);",
+    "eng": "* is worked out before +."
+   },
+   "code": {
+    "source": "console.log(2 + 3 * 4);",
+    "output": "14",
+    "wrong": [
+     "20",
+     "24",
+     "9"
+    ],
+    "explain": "* is worked out before +."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-division",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(7 / 2);",
+    "eng": "There is only one number type, so 7 / 2 keeps the fraction."
+   },
+   "code": {
+    "source": "console.log(7 / 2);",
+    "output": "3.5",
+    "wrong": [
+     "3",
+     "4",
+     "3.0"
+    ],
+    "explain": "There is only one number type, so 7 / 2 keeps the fraction."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-remainder",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(7 % 2);",
+    "eng": "% gives the remainder: 7 = 2 × 3 + 1."
+   },
+   "code": {
+    "source": "console.log(7 % 2);",
+    "output": "1",
+    "wrong": [
+     "3",
+     "3.5",
+     "0"
+    ],
+    "explain": "% gives the remainder: 7 = 2 × 3 + 1."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-power",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(2 ** 3);",
+    "eng": "** raises to a power."
+   },
+   "code": {
+    "source": "console.log(2 ** 3);",
+    "output": "8",
+    "wrong": [
+     "6",
+     "9",
+     "5"
+    ],
+    "explain": "** raises to a power."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-let",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "let x = 5;\nx = 10;\nconsole.log(x);",
+    "eng": "let variables can be given a new value."
+   },
+   "code": {
+    "source": "let x = 5;\nx = 10;\nconsole.log(x);",
+    "output": "10",
+    "wrong": [
+     "5",
+     "15",
+     "undefined"
+    ],
+    "explain": "let variables can be given a new value."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-plus-equals",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "let x = 4;\nx += 3;\nconsole.log(x);",
+    "eng": "x += 3 is short for x = x + 3."
+   },
+   "code": {
+    "source": "let x = 4;\nx += 3;\nconsole.log(x);",
+    "output": "7",
+    "wrong": [
+     "3",
+     "43",
+     "4"
+    ],
+    "explain": "x += 3 is short for x = x + 3."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-increment",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "let x = 1;\nx++;\nconsole.log(x);",
+    "eng": "x++ adds one to x."
+   },
+   "code": {
+    "source": "let x = 1;\nx++;\nconsole.log(x);",
+    "output": "2",
+    "wrong": [
+     "1",
+     "0",
+     "11"
+    ],
+    "explain": "x++ adds one to x."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-log-many",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(1, 2);",
+    "eng": "console.log() puts a space between its arguments."
+   },
+   "code": {
+    "source": "console.log(1, 2);",
+    "output": "1 2",
+    "wrong": [
+     "12",
+     "1,2",
+     "[1, 2]"
+    ],
+    "explain": "console.log() puts a space between its arguments."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-typeof",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(typeof 42);",
+    "eng": "typeof tells you the type of a value; all numbers are \"number\"."
+   },
+   "code": {
+    "source": "console.log(typeof 42);",
+    "output": "number",
+    "wrong": [
+     "integer",
+     "int",
+     "float"
+    ],
+    "explain": "typeof tells you the type of a value; all numbers are \"number\"."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-string-plus-number",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"5\" + 1);",
+    "eng": "+ with a string joins as text, so 1 becomes \"1\"."
+   },
+   "code": {
+    "source": "console.log(\"5\" + 1);",
+    "output": "51",
+    "wrong": [
+     "6",
+     "15 + 1",
+     "NaN"
+    ],
+    "explain": "+ with a string joins as text, so 1 becomes \"1\"."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-minus-coerces",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"5\" - 1);",
+    "eng": "- only works on numbers, so \"5\" is turned into 5 first."
+   },
+   "code": {
+    "source": "console.log(\"5\" - 1);",
+    "output": "4",
+    "wrong": [
+     "51",
+     "5-1",
+     "NaN"
+    ],
+    "explain": "- only works on numbers, so \"5\" is turned into 5 first."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-fill-log",
+   "kind": "fill",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"Hi\");",
+    "eng": "Show the text Hi."
+   },
+   "code": {
+    "source": "___(\"Hi\");",
+    "answer": "console.log",
+    "accept": [
+     "console.log"
+    ],
+    "wrong": [
+     "print",
+     "echo",
+     "System.out.println"
+    ],
+    "output": "Hi"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "js-fill-const",
+   "kind": "fill",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const PI = 3.14;\nconsole.log(PI);",
+    "eng": "Declare a value that will never be reassigned."
+   },
+   "code": {
+    "source": "___ PI = 3.14;\nconsole.log(PI);",
+    "answer": "const",
+    "accept": [
+     "const"
+    ],
+    "wrong": [
+     "final",
+     "let const",
+     "static"
+    ],
+    "output": "3.14"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "js-order-sum",
+   "kind": "order",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const a = 3;\nconst b = 5;\nconst total = a + b;\nconsole.log(total);",
+    "eng": "Store 3 in a and 5 in b, then print their sum (8)."
+   },
+   "code": {
+    "lines": [
+     "const a = 3;",
+     "const b = 5;",
+     "const total = a + b;",
+     "console.log(total);"
+    ],
+    "output": "8",
+    "alt": []
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.8
+  },
+  {
+   "id": "js-bug-const-reassign",
+   "kind": "bug",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "let count = 1;\ncount = count + 1;\nconsole.log(count);",
+    "eng": "This should print 2."
+   },
+   "code": {
+    "lines": [
+     "const count = 1;",
+     "count = count + 1;",
+     "console.log(count);"
+    ],
+    "bug": 1,
+    "fix": "let count = 1;",
+    "why": "A const can't be reassigned; use let for values that change.",
+    "expect": "2",
+    "actual": ""
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.6
+  },
+  {
+   "id": "js-bug-case",
+   "kind": "bug",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const price = 5;\nconsole.log(price * 2);",
+    "eng": "This should print 10."
+   },
+   "code": {
+    "lines": [
+     "const price = 5;",
+     "console.log(Price * 2);"
+    ],
+    "bug": 2,
+    "fix": "console.log(price * 2);",
+    "why": "Names are case-sensitive: Price and price are different variables.",
+    "expect": "10",
+    "actual": ""
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.6
+  },
+  {
+   "id": "js-write-minutes",
+   "kind": "write",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function minutesIn(hours) {\n  return hours * 60;\n}",
+    "eng": "Write a function minutesIn(hours) that returns how many minutes are in that many hours."
+   },
+   "code": {
+    "solution": "function minutesIn(hours) {\n  return hours * 60;\n}",
+    "tests": "if (minutesIn(3) !== 180) throw new Error(\"minutesIn(3) should be 180\");\nif (minutesIn(0) !== 0) throw new Error(\"minutesIn(0) should be 0\");",
+    "starter": "",
+    "accept": [
+     "function minutesIn(hours) {\n  return hours * 60;\n}"
+    ]
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JavaScript Guide: Grammar and types",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.4
+  },
+  {
+   "id": "js-str-concat",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"ab\" + \"cd\");",
+    "eng": "+ joins strings with nothing in between."
+   },
+   "code": {
+    "source": "console.log(\"ab\" + \"cd\");",
+    "output": "abcd",
+    "wrong": [
+     "ab cd",
+     "ab + cd"
+    ],
+    "explain": "+ joins strings with nothing in between."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-str-length",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"hi you\".length);",
+    "eng": ".length counts characters, and the space counts."
+   },
+   "code": {
+    "source": "console.log(\"hi you\".length);",
+    "output": "6",
+    "wrong": [
+     "5",
+     "7",
+     "undefined"
+    ],
+    "explain": ".length counts characters, and the space counts."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-str-index",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"JavaScript\"[1]);",
+    "eng": "Indexes start at 0, so [1] is the second character."
+   },
+   "code": {
+    "source": "console.log(\"JavaScript\"[1]);",
+    "output": "a",
+    "wrong": [
+     "J",
+     "v",
+     "Ja"
+    ],
+    "explain": "Indexes start at 0, so [1] is the second character."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-str-at",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"JavaScript\".at(-1));",
+    "eng": ".at(-1) counts from the end."
+   },
+   "code": {
+    "source": "console.log(\"JavaScript\".at(-1));",
+    "output": "t",
+    "wrong": [
+     "J",
+     "p",
+     "undefined"
+    ],
+    "explain": ".at(-1) counts from the end."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-str-slice",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"JavaScript\".slice(1, 4));",
+    "eng": "slice(1, 4) takes positions 1, 2 and 3."
+   },
+   "code": {
+    "source": "console.log(\"JavaScript\".slice(1, 4));",
+    "output": "ava",
+    "wrong": [
+     "avaS",
+     "Jav",
+     "ava4"
+    ],
+    "explain": "slice(1, 4) takes positions 1, 2 and 3."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-template",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const name = \"Ada\";\nconsole.log(`Hi ${name}`);",
+    "eng": "${...} inside backticks inserts a value."
+   },
+   "code": {
+    "source": "const name = \"Ada\";\nconsole.log(`Hi ${name}`);",
+    "output": "Hi Ada",
+    "wrong": [
+     "Hi ${name}",
+     "Hi name",
+     "`Hi Ada`"
+    ],
+    "explain": "${...} inside backticks inserts a value."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Template literals",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-template-expr",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(`2 + 3 = ${2 + 3}`);",
+    "eng": "Any expression works inside ${}."
+   },
+   "code": {
+    "source": "console.log(`2 + 3 = ${2 + 3}`);",
+    "output": "2 + 3 = 5",
+    "wrong": [
+     "2 + 3 = 2 + 3",
+     "2 + 3 = 23",
+     "${2 + 3}"
+    ],
+    "explain": "Any expression works inside ${}."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Template literals",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-upper",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"hello\".toUpperCase());",
+    "eng": "toUpperCase() returns a new string in capitals."
+   },
+   "code": {
+    "source": "console.log(\"hello\".toUpperCase());",
+    "output": "HELLO",
+    "wrong": [
+     "hello",
+     "Hello",
+     "HELLO()"
+    ],
+    "explain": "toUpperCase() returns a new string in capitals."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-includes",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"concatenate\".includes(\"cat\"));",
+    "eng": "includes() checks whether the text appears inside."
+   },
+   "code": {
+    "source": "console.log(\"concatenate\".includes(\"cat\"));",
+    "output": "true",
+    "wrong": [
+     "false",
+     "3",
+     "-1"
+    ],
+    "explain": "includes() checks whether the text appears inside."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-split",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"a,b,c\".split(\",\").length);",
+    "eng": "split(\",\") cuts the string into an array."
+   },
+   "code": {
+    "source": "console.log(\"a,b,c\".split(\",\").length);",
+    "output": "3",
+    "wrong": [
+     "a b c",
+     "a,b,c",
+     "[\"a,b,c\"]"
+    ],
+    "explain": "split(\",\") cuts the string into an array."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-index-of",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"hello\".indexOf(\"z\"));",
+    "eng": "indexOf() gives the first position, or -1 when not found."
+   },
+   "code": {
+    "source": "console.log(\"hello\".indexOf(\"z\"));",
+    "output": "-1",
+    "wrong": [
+     "0",
+     "undefined",
+     "false"
+    ],
+    "explain": "indexOf() gives the first position, or -1 when not found."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-repeat",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"ab\".repeat(3));",
+    "eng": "repeat(n) repeats the string n times."
+   },
+   "code": {
+    "source": "console.log(\"ab\".repeat(3));",
+    "output": "ababab",
+    "wrong": [
+     "ab3",
+     "ab ab ab",
+     "ababab3"
+    ],
+    "explain": "repeat(n) repeats the string n times."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-fill-trim",
+   "kind": "fill",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const word = \"  hi  \";\nconsole.log(\"[\" + word.trim() + \"]\");",
+    "eng": "Remove the spaces around the word so this prints [hi]."
+   },
+   "code": {
+    "source": "const word = \"  hi  \";\nconsole.log(\"[\" + word.___() + \"]\");",
+    "answer": "trim",
+    "accept": [
+     "trim"
+    ],
+    "wrong": [
+     "strip",
+     "cut",
+     "clean"
+    ],
+    "output": "[hi]"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "js-fill-replaceall",
+   "kind": "fill",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"a-b-c\".replaceAll(\"-\", \" \"));",
+    "eng": "Replace every dash with a space."
+   },
+   "code": {
+    "source": "console.log(\"a-b-c\".___(\"-\", \" \"));",
+    "answer": "replaceAll",
+    "accept": [
+     "replaceAll"
+    ],
+    "wrong": [
+     "replaceEvery",
+     "sub",
+     "swap"
+    ],
+    "output": "a b c"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "js-order-greet",
+   "kind": "order",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const greeting = \"Hello\";\nconst who = \"Ada\";\nconst message = `${greeting}, ${who}!`;\nconsole.log(message);",
+    "eng": "Build \"Hello, Ada!\" from parts and print it."
+   },
+   "code": {
+    "lines": [
+     "const greeting = \"Hello\";",
+     "const who = \"Ada\";",
+     "const message = `${greeting}, ${who}!`;",
+     "console.log(message);"
+    ],
+    "output": "Hello, Ada!",
+    "alt": []
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.8
+  },
+  {
+   "id": "js-bug-quotes",
+   "kind": "bug",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const name = \"Ada\";\nconsole.log(`Hi ${name}`);",
+    "eng": "This should print: Hi Ada"
+   },
+   "code": {
+    "lines": [
+     "const name = \"Ada\";",
+     "console.log(\"Hi ${name}\");"
+    ],
+    "bug": 2,
+    "fix": "console.log(`Hi ${name}`);",
+    "why": "${} only works inside backticks; in \"double quotes\" it is plain text.",
+    "expect": "Hi Ada",
+    "actual": "Hi ${name}"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.6
+  },
+  {
+   "id": "js-bug-immutable",
+   "kind": "bug",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "let word = \"Hello\";\nword = \"J\" + word.slice(1);\nconsole.log(word);",
+    "eng": "This should print Jello."
+   },
+   "code": {
+    "lines": [
+     "let word = \"Hello\";",
+     "word[0] = \"J\";",
+     "console.log(word);"
+    ],
+    "bug": 2,
+    "fix": "word = \"J\" + word.slice(1);",
+    "why": "Strings can't be changed in place; build a new string.",
+    "expect": "Jello",
+    "actual": "Hello"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.6
+  },
+  {
+   "id": "js-write-shout",
+   "kind": "write",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function shout(s) {\n  return s.toUpperCase() + \"!\";\n}",
+    "eng": "Write shout(s) that returns s in capitals with \"!\" on the end."
+   },
+   "code": {
+    "solution": "function shout(s) {\n  return s.toUpperCase() + \"!\";\n}",
+    "tests": "if (shout(\"hi\") !== \"HI!\") throw new Error('shout(\"hi\") should be \"HI!\"');\nif (shout(\"\") !== \"!\") throw new Error('shout(\"\") should be \"!\"');",
+    "starter": "",
+    "accept": [
+     "function shout(s) {\n  return s.toUpperCase() + \"!\";\n}"
+    ]
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "String",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.4
+  },
+  {
+   "id": "js-if",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const x = 7;\nif (x > 5) {\n  console.log(\"big\");\n}",
+    "eng": "7 > 5 is true, so the block runs."
+   },
+   "code": {
+    "source": "const x = 7;\nif (x > 5) {\n  console.log(\"big\");\n}",
+    "output": "big",
+    "wrong": [
+     "small",
+     "(nothing)",
+     "true"
+    ],
+    "explain": "7 > 5 is true, so the block runs."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "if...else",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-if-else",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const x = 3;\nif (x > 5) {\n  console.log(\"big\");\n} else {\n  console.log(\"small\");\n}",
+    "eng": "3 > 5 is false, so else runs."
+   },
+   "code": {
+    "source": "const x = 3;\nif (x > 5) {\n  console.log(\"big\");\n} else {\n  console.log(\"small\");\n}",
+    "output": "small",
+    "wrong": [
+     "big",
+     "big\nsmall",
+     "false"
+    ],
+    "explain": "3 > 5 is false, so else runs."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "if...else",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-else-if",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const n = 15;\nif (n >= 10) console.log(\"A\");\nelse if (n >= 5) console.log(\"B\");\nelse console.log(\"C\");",
+    "eng": "Only the first true branch runs."
+   },
+   "code": {
+    "source": "const n = 15;\nif (n >= 10) console.log(\"A\");\nelse if (n >= 5) console.log(\"B\");\nelse console.log(\"C\");",
+    "output": "A",
+    "wrong": [
+     "B",
+     "A\nB",
+     "C"
+    ],
+    "explain": "Only the first true branch runs."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "if...else",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-strict-equal",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(5 === \"5\");",
+    "eng": "=== compares value AND type, so a number never equals a string."
+   },
+   "code": {
+    "source": "console.log(5 === \"5\");",
+    "output": "false",
+    "wrong": [
+     "true",
+     "\"5\"",
+     "5"
+    ],
+    "explain": "=== compares value AND type, so a number never equals a string."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Strict equality (===)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-loose-equal",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(5 == \"5\");",
+    "eng": "== converts types first, so \"5\" becomes 5. Prefer ===."
+   },
+   "code": {
+    "source": "console.log(5 == \"5\");",
+    "output": "true",
+    "wrong": [
+     "false",
+     "\"5\"",
+     "error"
+    ],
+    "explain": "== converts types first, so \"5\" becomes 5. Prefer ===."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Equality (==)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Equality"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-and-or",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(true && false, true || false);",
+    "eng": "&& needs both sides true; || needs one."
+   },
+   "code": {
+    "source": "console.log(true && false, true || false);",
+    "output": "false true",
+    "wrong": [
+     "true true",
+     "false false",
+     "true false"
+    ],
+    "explain": "&& needs both sides true; || needs one."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "if...else",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-not",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(!true);",
+    "eng": "! flips true and false."
+   },
+   "code": {
+    "source": "console.log(!true);",
+    "output": "false",
+    "wrong": [
+     "true",
+     "-1",
+     "undefined"
+    ],
+    "explain": "! flips true and false."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "if...else",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-falsy",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const name = \"\";\nif (name) console.log(\"full\");\nelse console.log(\"empty\");",
+    "eng": "\"\" is falsy, like 0, null, undefined and NaN."
+   },
+   "code": {
+    "source": "const name = \"\";\nif (name) console.log(\"full\");\nelse console.log(\"empty\");",
+    "output": "empty",
+    "wrong": [
+     "full",
+     "(nothing)",
+     "false"
+    ],
+    "explain": "\"\" is falsy, like 0, null, undefined and NaN."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Falsy",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Falsy"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-ternary",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const n = 7;\nconsole.log(n % 2 === 0 ? \"even\" : \"odd\");",
+    "eng": "condition ? a : b picks a when the condition is true."
+   },
+   "code": {
+    "source": "const n = 7;\nconsole.log(n % 2 === 0 ? \"even\" : \"odd\");",
+    "output": "odd",
+    "wrong": [
+     "even",
+     "7",
+     "true"
+    ],
+    "explain": "condition ? a : b picks a when the condition is true."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Conditional (ternary) operator",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_operator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-switch",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const n = 2;\nswitch (n) {\n  case 1: console.log(\"one\"); break;\n  case 2: console.log(\"two\"); break;\n  default: console.log(\"other\");\n}",
+    "eng": "switch jumps to the matching case; break stops it falling into the next one."
+   },
+   "code": {
+    "source": "const n = 2;\nswitch (n) {\n  case 1: console.log(\"one\"); break;\n  case 2: console.log(\"two\"); break;\n  default: console.log(\"other\");\n}",
+    "output": "two",
+    "wrong": [
+     "one\ntwo",
+     "other"
+    ],
+    "explain": "switch jumps to the matching case; break stops it falling into the next one."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "switch",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-nan",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(NaN === NaN);",
+    "eng": "NaN is the only value that is not equal to itself."
+   },
+   "code": {
+    "source": "console.log(NaN === NaN);",
+    "output": "false",
+    "wrong": [
+     "true",
+     "NaN",
+     "error"
+    ],
+    "explain": "NaN is the only value that is not equal to itself."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "if...else",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "js-fill-strict",
+   "kind": "fill",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(1 === \"1\");",
+    "eng": "Compare value and type, so this prints false."
+   },
+   "code": {
+    "source": "console.log(1 ___ \"1\");",
+    "answer": "===",
+    "accept": [
+     "==="
+    ],
+    "wrong": [
+     "==",
+     "=",
+     "=>"
+    ],
+    "output": "false"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "if...else",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "js-fill-else",
+   "kind": "fill",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const temp = 5;\nif (temp > 20) {\n  console.log(\"warm\");\n} else {\n  console.log(\"cold\");\n}",
+    "eng": "Complete the branch that runs when the test fails."
+   },
+   "code": {
+    "source": "const temp = 5;\nif (temp > 20) {\n  console.log(\"warm\");\n} ___ {\n  console.log(\"cold\");\n}",
+    "answer": "else",
+    "accept": [
+     "else"
+    ],
+    "wrong": [
+     "otherwise",
+     "elif",
+     "default"
+    ],
+    "output": "cold"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "if...else",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "js-order-grade",
+   "kind": "order",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const score = 72;\nif (score >= 50) {\n  console.log(\"pass\");\n} else {\n  console.log(\"fail\");\n}",
+    "eng": "Print pass when the score is 50 or more, otherwise fail. (Score is 72.)"
+   },
+   "code": {
+    "lines": [
+     "const score = 72;",
+     "if (score >= 50) {",
+     "  console.log(\"pass\");",
+     "} else {",
+     "  console.log(\"fail\");",
+     "}"
+    ],
+    "output": "pass",
+    "alt": []
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "if...else",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.8
+  },
+  {
+   "id": "js-bug-assign-in-if",
+   "kind": "bug",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "let n = 3;\nif (n === 5) {\n  console.log(\"five\");\n} else {\n  console.log(\"not five\");\n}",
+    "eng": "n is 3, so this should print not five."
+   },
+   "code": {
+    "lines": [
+     "let n = 3;",
+     "if (n = 5) {",
+     "  console.log(\"five\");",
+     "} else {",
+     "  console.log(\"not five\");",
+     "}"
+    ],
+    "bug": 2,
+    "fix": "if (n === 5) {",
+    "why": "n = 5 assigns 5 to n (which is truthy) instead of comparing; compare with ===.",
+    "expect": "not five",
+    "actual": "five"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "if...else",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.6
+  },
+  {
+   "id": "js-bug-switch-break",
+   "kind": "bug",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const n = 1;\nswitch (n) {\n  case 1: console.log(\"one\"); break;\n  case 2: console.log(\"two\"); break;\n}",
+    "eng": "This should print one."
+   },
+   "code": {
+    "lines": [
+     "const n = 1;",
+     "switch (n) {",
+     "  case 1: console.log(\"one\");",
+     "  case 2: console.log(\"two\"); break;",
+     "}"
+    ],
+    "bug": 3,
+    "fix": "  case 1: console.log(\"one\"); break;",
+    "why": "Without break, switch falls through into the next case.",
+    "expect": "one",
+    "actual": "one\ntwo"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "if...else",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.6
+  },
+  {
+   "id": "js-write-sign",
+   "kind": "write",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function sign(n) {\n  if (n > 0) return \"positive\";\n  if (n < 0) return \"negative\";\n  return \"zero\";\n}",
+    "eng": "Write sign(n) that returns \"positive\", \"negative\" or \"zero\"."
+   },
+   "code": {
+    "solution": "function sign(n) {\n  if (n > 0) return \"positive\";\n  if (n < 0) return \"negative\";\n  return \"zero\";\n}",
+    "tests": "if (sign(5) !== \"positive\") throw new Error(\"sign(5)\");\nif (sign(-2) !== \"negative\") throw new Error(\"sign(-2)\");\nif (sign(0) !== \"zero\") throw new Error(\"sign(0)\");",
+    "starter": "",
+    "accept": [
+     "function sign(n) {\n  if (n > 0) return \"positive\";\n  if (n < 0) return \"negative\";\n  return \"zero\";\n}"
+    ]
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "if...else",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.4
+  },
+  {
+   "id": "js-for",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "for (let i = 0; i < 3; i++) {\n  console.log(i);\n}",
+    "eng": "The loop runs while i < 3: 0, 1, 2."
+   },
+   "code": {
+    "source": "for (let i = 0; i < 3; i++) {\n  console.log(i);\n}",
+    "output": "0\n1\n2",
+    "wrong": [
+     "1\n2\n3",
+     "0\n1\n2\n3",
+     "0 1 2"
+    ],
+    "explain": "The loop runs while i < 3: 0, 1, 2."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Loops and iteration",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-for-of",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "for (const x of [\"a\", \"b\"]) {\n  console.log(x);\n}",
+    "eng": "for...of gives each value of the array."
+   },
+   "code": {
+    "source": "for (const x of [\"a\", \"b\"]) {\n  console.log(x);\n}",
+    "output": "a\nb",
+    "wrong": [
+     "0\n1",
+     "[\"a\", \"b\"]",
+     "a b"
+    ],
+    "explain": "for...of gives each value of the array."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Loops and iteration",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-for-in-array",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "for (const k in [\"a\", \"b\"]) {\n  console.log(k);\n}",
+    "eng": "for...in gives the KEYS (indexes, as strings), not the values."
+   },
+   "code": {
+    "source": "for (const k in [\"a\", \"b\"]) {\n  console.log(k);\n}",
+    "output": "0\n1",
+    "wrong": [
+     "a\nb",
+     "1\n2",
+     "a b"
+    ],
+    "explain": "for...in gives the KEYS (indexes, as strings), not the values."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "for...in",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-sum-loop",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "let total = 0;\nfor (let n = 1; n <= 4; n++) total += n;\nconsole.log(total);",
+    "eng": "The loop adds 1 + 2 + 3 + 4."
+   },
+   "code": {
+    "source": "let total = 0;\nfor (let n = 1; n <= 4; n++) total += n;\nconsole.log(total);",
+    "output": "10",
+    "wrong": [
+     "4",
+     "6",
+     "15"
+    ],
+    "explain": "The loop adds 1 + 2 + 3 + 4."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Loops and iteration",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-while",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "let n = 3;\nwhile (n > 0) {\n  console.log(n);\n  n--;\n}",
+    "eng": "It counts down 3, 2, 1 and stops at 0."
+   },
+   "code": {
+    "source": "let n = 3;\nwhile (n > 0) {\n  console.log(n);\n  n--;\n}",
+    "output": "3\n2\n1",
+    "wrong": [
+     "3\n2\n1\n0",
+     "2\n1\n0",
+     "3"
+    ],
+    "explain": "It counts down 3, 2, 1 and stops at 0."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Loops and iteration",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-break",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "for (let i = 0; i < 5; i++) {\n  if (i === 3) break;\n  console.log(i);\n}",
+    "eng": "break leaves the loop at once."
+   },
+   "code": {
+    "source": "for (let i = 0; i < 5; i++) {\n  if (i === 3) break;\n  console.log(i);\n}",
+    "output": "0\n1\n2",
+    "wrong": [
+     "0\n1\n2\n3",
+     "3",
+     "0\n1\n2\n3\n4"
+    ],
+    "explain": "break leaves the loop at once."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Loops and iteration",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-continue",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "for (let i = 0; i < 3; i++) {\n  if (i === 1) continue;\n  console.log(i);\n}",
+    "eng": "continue skips to the next round."
+   },
+   "code": {
+    "source": "for (let i = 0; i < 3; i++) {\n  if (i === 1) continue;\n  console.log(i);\n}",
+    "output": "0\n2",
+    "wrong": [
+     "1",
+     "0\n1\n2",
+     "0"
+    ],
+    "explain": "continue skips to the next round."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Loops and iteration",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-do-while",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "let n = 10;\ndo {\n  console.log(n);\n  n++;\n} while (n < 5);",
+    "eng": "do...while runs the body once before checking."
+   },
+   "code": {
+    "source": "let n = 10;\ndo {\n  console.log(n);\n  n++;\n} while (n < 5);",
+    "output": "10",
+    "wrong": [
+     "(nothing)",
+     "10\n11",
+     "11"
+    ],
+    "explain": "do...while runs the body once before checking."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "do...while",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/do...while"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-nested",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "let count = 0;\nfor (let a = 0; a < 2; a++)\n  for (let b = 0; b < 3; b++) count++;\nconsole.log(count);",
+    "eng": "The inner loop runs fully for each outer round: 2 × 3."
+   },
+   "code": {
+    "source": "let count = 0;\nfor (let a = 0; a < 2; a++)\n  for (let b = 0; b < 3; b++) count++;\nconsole.log(count);",
+    "output": "6",
+    "wrong": [
+     "5",
+     "2",
+     "3"
+    ],
+    "explain": "The inner loop runs fully for each outer round: 2 × 3."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Loops and iteration",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-entries",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "for (const [i, v] of [\"a\", \"b\"].entries()) {\n  console.log(i, v);\n}",
+    "eng": "entries() gives [index, value] pairs."
+   },
+   "code": {
+    "source": "for (const [i, v] of [\"a\", \"b\"].entries()) {\n  console.log(i, v);\n}",
+    "output": "0 a\n1 b",
+    "wrong": [
+     "a\nb",
+     "1 a\n2 b",
+     "[0, 'a']"
+    ],
+    "explain": "entries() gives [index, value] pairs."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Loops and iteration",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-fill-of",
+   "kind": "fill",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "for (const n of [3, 4]) {\n  console.log(n);\n}",
+    "eng": "Loop over the values of the array."
+   },
+   "code": {
+    "source": "for (const n ___ [3, 4]) {\n  console.log(n);\n}",
+    "answer": "of",
+    "accept": [
+     "of"
+    ],
+    "wrong": [
+     "in",
+     "from",
+     "each"
+    ],
+    "output": "3\n4"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Loops and iteration",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "js-fill-break",
+   "kind": "fill",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "for (const n of [4, 2, -1, 7]) {\n  if (n < 0) break;\n  console.log(n);\n}",
+    "eng": "Stop at the first negative number, so only 4 and 2 print."
+   },
+   "code": {
+    "source": "for (const n of [4, 2, -1, 7]) {\n  if (n < 0) ___;\n  console.log(n);\n}",
+    "answer": "break",
+    "accept": [
+     "break"
+    ],
+    "wrong": [
+     "stop",
+     "exit",
+     "return false"
+    ],
+    "output": "4\n2"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Loops and iteration",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "js-order-countdown",
+   "kind": "order",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "let n = 3;\nwhile (n > 0) {\n  console.log(n);\n  n--;\n}\nconsole.log(\"go\");",
+    "eng": "Count down from 3 to 1, then print go."
+   },
+   "code": {
+    "lines": [
+     "let n = 3;",
+     "while (n > 0) {",
+     "  console.log(n);",
+     "  n--;",
+     "}",
+     "console.log(\"go\");"
+    ],
+    "output": "3\n2\n1\ngo",
+    "alt": []
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Loops and iteration",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.8
+  },
+  {
+   "id": "js-bug-off-by-one",
+   "kind": "bug",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "for (let i = 1; i <= 5; i++) {\n  console.log(i);\n}",
+    "eng": "This should print 1 to 5."
+   },
+   "code": {
+    "lines": [
+     "for (let i = 1; i < 5; i++) {",
+     "  console.log(i);",
+     "}"
+    ],
+    "bug": 1,
+    "fix": "for (let i = 1; i <= 5; i++) {",
+    "why": "i < 5 stops at 4; use <= 5 to include 5.",
+    "expect": "1\n2\n3\n4\n5",
+    "actual": "1\n2\n3\n4"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Loops and iteration",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "js-bug-for-in",
+   "kind": "bug",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const nums = [10, 20]; let total = 0;\nfor (const n of nums) total += n;\nconsole.log(total);",
+    "eng": "This should print 30 (10 + 20)."
+   },
+   "code": {
+    "lines": [
+     "const nums = [10, 20]; let total = 0;",
+     "for (const n in nums) total += n;",
+     "console.log(total);"
+    ],
+    "bug": 2,
+    "fix": "for (const n of nums) total += n;",
+    "why": "for...in gives the indexes as strings (\"0\", \"1\"), so total becomes the text \"001\"; for...of gives the values.",
+    "expect": "30",
+    "actual": "001"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Loops and iteration",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "js-write-factorial",
+   "kind": "write",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function factorial(n) {\n  let result = 1;\n  for (let i = 2; i <= n; i++) result *= i;\n  return result;\n}",
+    "eng": "Write factorial(n) that returns 1 × 2 × … × n using a loop (factorial(0) is 1)."
+   },
+   "code": {
+    "solution": "function factorial(n) {\n  let result = 1;\n  for (let i = 2; i <= n; i++) result *= i;\n  return result;\n}",
+    "tests": "if (factorial(0) !== 1) throw new Error(\"factorial(0) should be 1\");\nif (factorial(5) !== 120) throw new Error(\"factorial(5) should be 120\");",
+    "starter": "",
+    "accept": [
+     "function factorial(n) {\n  let result = 1;\n  for (let i = 2; i <= n; i++) result *= i;\n  return result;\n}"
+    ]
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Loops and iteration",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.4
+  },
+  {
+   "id": "js-write-count-vowels",
+   "kind": "write",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function countVowels(s) {\n  let n = 0;\n  for (const ch of s) if (\"aeiou\".includes(ch)) n++;\n  return n;\n}",
+    "eng": "Write countVowels(s) that returns how many of a, e, i, o, u are in s (lower case)."
+   },
+   "code": {
+    "solution": "function countVowels(s) {\n  let n = 0;\n  for (const ch of s) if (\"aeiou\".includes(ch)) n++;\n  return n;\n}",
+    "tests": "if (countVowels(\"banana\") !== 3) throw new Error(\"banana has 3\");\nif (countVowels(\"rhythm\") !== 0) throw new Error(\"rhythm has 0\");",
+    "starter": "",
+    "accept": [
+     "function countVowels(s) {\n  let n = 0;\n  for (const ch of s) if (\"aeiou\".includes(ch)) n++;\n  return n;\n}"
+    ]
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Loops and iteration",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.4
+  },
+  {
+   "id": "js-push",
+   "kind": "predict",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const xs = [1, 2, 3];\nxs.push(4);\nconsole.log(xs);",
+    "eng": "push() adds to the end and the array changes in place."
+   },
+   "code": {
+    "source": "const xs = [1, 2, 3];\nxs.push(4);\nconsole.log(xs);",
+    "output": "[ 1, 2, 3, 4 ]",
+    "wrong": [
+     "[ 4, 1, 2, 3 ]",
+     "[ 1, 2, 3 ]",
+     "4"
+    ],
+    "explain": "push() adds to the end and the array changes in place."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-push-returns",
+   "kind": "predict",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const xs = [1];\nconsole.log(xs.push(2) + 1);",
+    "eng": "push() returns the NEW LENGTH, not the array."
+   },
+   "code": {
+    "source": "const xs = [1];\nconsole.log(xs.push(2) + 1);",
+    "output": "3",
+    "wrong": [
+     "[ 1, 2 ]",
+     "2",
+     "undefined"
+    ],
+    "explain": "push() returns the NEW LENGTH, not the array."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-arr-length",
+   "kind": "predict",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([3, 1, 4].length);",
+    "eng": ".length counts items."
+   },
+   "code": {
+    "source": "console.log([3, 1, 4].length);",
+    "output": "3",
+    "wrong": [
+     "2",
+     "4",
+     "9"
+    ],
+    "explain": ".length counts items."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-pop",
+   "kind": "predict",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([1, 2, 3].pop());",
+    "eng": "pop() removes and returns the last item."
+   },
+   "code": {
+    "source": "console.log([1, 2, 3].pop());",
+    "output": "3",
+    "wrong": [
+     "1",
+     "[ 1, 2 ]",
+     "2"
+    ],
+    "explain": "pop() removes and returns the last item."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-out-of-range",
+   "kind": "predict",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const xs = [10, 20, 30];\nconsole.log(xs[3]);",
+    "eng": "Reading past the end gives undefined (no error)."
+   },
+   "code": {
+    "source": "const xs = [10, 20, 30];\nconsole.log(xs[3]);",
+    "output": "undefined",
+    "wrong": [
+     "30",
+     "null",
+     "error"
+    ],
+    "explain": "Reading past the end gives undefined (no error)."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-sort-numbers",
+   "kind": "predict",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([10, 9, 1].sort());",
+    "eng": "sort() compares as TEXT by default, so \"10\" comes before \"9\"."
+   },
+   "code": {
+    "source": "console.log([10, 9, 1].sort());",
+    "output": "[ 1, 10, 9 ]",
+    "wrong": [
+     "[ 1, 9, 10 ]",
+     "[ 10, 9, 1 ]",
+     "[ 9, 10, 1 ]"
+    ],
+    "explain": "sort() compares as TEXT by default, so \"10\" comes before \"9\"."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-sort-compare",
+   "kind": "predict",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([10, 9, 1].sort((a, b) => a - b));",
+    "eng": "A compare function (a, b) => a - b sorts numbers properly."
+   },
+   "code": {
+    "source": "console.log([10, 9, 1].sort((a, b) => a - b));",
+    "output": "[ 1, 9, 10 ]",
+    "wrong": [
+     "[ 1, 10, 9 ]",
+     "[ 10, 9, 1 ]",
+     "[ 9, 10, 1 ]"
+    ],
+    "explain": "A compare function (a, b) => a - b sorts numbers properly."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-alias",
+   "kind": "predict",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const a = [1, 2];\nconst b = a;\nb[0] = 99;\nconsole.log(a);",
+    "eng": "b = a makes b point at the same array."
+   },
+   "code": {
+    "source": "const a = [1, 2];\nconst b = a;\nb[0] = 99;\nconsole.log(a);",
+    "output": "[ 99, 2 ]",
+    "wrong": [
+     "[ 1, 2 ]",
+     "[ 1, 99 ]",
+     "[ 99 ]"
+    ],
+    "explain": "b = a makes b point at the same array."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-spread-copy",
+   "kind": "predict",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const a = [1, 2];\nconst b = [...a];\nb[0] = 99;\nconsole.log(a);",
+    "eng": "[...a] makes a new array, so a is untouched."
+   },
+   "code": {
+    "source": "const a = [1, 2];\nconst b = [...a];\nb[0] = 99;\nconsole.log(a);",
+    "output": "[ 1, 2 ]",
+    "wrong": [
+     "[ 99, 2 ]",
+     "[ 1, 99 ]",
+     "[ 99 ]"
+    ],
+    "explain": "[...a] makes a new array, so a is untouched."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Spread syntax",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-includes-arr",
+   "kind": "predict",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([1, 2, 3].includes(3));",
+    "eng": "includes() checks for a value in the array."
+   },
+   "code": {
+    "source": "console.log([1, 2, 3].includes(3));",
+    "output": "true",
+    "wrong": [
+     "false",
+     "2",
+     "1"
+    ],
+    "explain": "includes() checks for a value in the array."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-join",
+   "kind": "predict",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([\"a\", \"b\", \"c\"].join(\"-\"));",
+    "eng": "join(\"-\") puts \"-\" between the items."
+   },
+   "code": {
+    "source": "console.log([\"a\", \"b\", \"c\"].join(\"-\"));",
+    "output": "a-b-c",
+    "wrong": [
+     "-a-b-c-",
+     "abc",
+     "a,b,c"
+    ],
+    "explain": "join(\"-\") puts \"-\" between the items."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-slice-arr",
+   "kind": "predict",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([10, 20, 30, 40].slice(0, 2));",
+    "eng": "slice(0, 2) copies the items before index 2."
+   },
+   "code": {
+    "source": "console.log([10, 20, 30, 40].slice(0, 2));",
+    "output": "[ 10, 20 ]",
+    "wrong": [
+     "[ 10, 20, 30 ]",
+     "[ 30, 40 ]",
+     "[ 20, 30 ]"
+    ],
+    "explain": "slice(0, 2) copies the items before index 2."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-fill-push",
+   "kind": "fill",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const fruit = [\"apple\"];\nfruit.push(\"pear\");\nconsole.log(fruit);",
+    "eng": "Add \"pear\" to the end."
+   },
+   "code": {
+    "source": "const fruit = [\"apple\"];\nfruit.___(\"pear\");\nconsole.log(fruit);",
+    "answer": "push",
+    "accept": [
+     "push"
+    ],
+    "wrong": [
+     "append",
+     "add",
+     "insert"
+    ],
+    "output": "[ 'apple', 'pear' ]"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "js-fill-indexof",
+   "kind": "fill",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([\"a\", \"b\", \"c\"].indexOf(\"b\"));",
+    "eng": "Find the position of \"b\"."
+   },
+   "code": {
+    "source": "console.log([\"a\", \"b\", \"c\"].___(\"b\"));",
+    "answer": "indexOf",
+    "accept": [
+     "indexOf"
+    ],
+    "wrong": [
+     "find",
+     "position",
+     "search"
+    ],
+    "output": "1"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "js-order-cart",
+   "kind": "order",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const cart = [];\ncart.push(\"milk\");\ncart.push(\"bread\");\nconsole.log(cart.length);",
+    "eng": "Start an empty array, add two items, and print how many there are."
+   },
+   "code": {
+    "lines": [
+     "const cart = [];",
+     "cart.push(\"milk\");",
+     "cart.push(\"bread\");",
+     "console.log(cart.length);"
+    ],
+    "output": "2",
+    "alt": []
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.8
+  },
+  {
+   "id": "js-bug-last-index",
+   "kind": "bug",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const xs = [10, 20, 30];\nconsole.log(xs[xs.length - 1]);",
+    "eng": "This should print the last item, 30."
+   },
+   "code": {
+    "lines": [
+     "const xs = [10, 20, 30];",
+     "console.log(xs[xs.length]);"
+    ],
+    "bug": 2,
+    "fix": "console.log(xs[xs.length - 1]);",
+    "why": "The last index is length - 1; xs[xs.length] is past the end (undefined).",
+    "expect": "30",
+    "actual": "undefined"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "js-bug-sort-numbers",
+   "kind": "bug",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const nums = [33, 2, 10];\nconsole.log(nums.sort((a, b) => a - b));",
+    "eng": "This should print [ 2, 10, 33 ]."
+   },
+   "code": {
+    "lines": [
+     "const nums = [33, 2, 10];",
+     "console.log(nums.sort());"
+    ],
+    "bug": 2,
+    "fix": "console.log(nums.sort((a, b) => a - b));",
+    "why": "Without a compare function, sort() orders numbers as strings.",
+    "expect": "[ 2, 10, 33 ]",
+    "actual": "[ 10, 2, 33 ]"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "js-write-average",
+   "kind": "write",
+   "skill": "arrays",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function average(xs) {\n  let sum = 0;\n  for (const x of xs) sum += x;\n  return sum / xs.length;\n}",
+    "eng": "Write average(xs) that returns the mean of a non-empty array of numbers."
+   },
+   "code": {
+    "solution": "function average(xs) {\n  let sum = 0;\n  for (const x of xs) sum += x;\n  return sum / xs.length;\n}",
+    "tests": "if (average([2, 4]) !== 3) throw new Error(\"average([2, 4]) should be 3\");\nif (average([5]) !== 5) throw new Error(\"average([5]) should be 5\");",
+    "starter": "",
+    "accept": [
+     "function average(xs) {\n  let sum = 0;\n  for (const x of xs) sum += x;\n  return sum / xs.length;\n}"
+    ]
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.4
+  },
+  {
+   "id": "js-obj-dot",
+   "kind": "predict",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const person = { name: \"Ada\", age: 31 };\nconsole.log(person.age);",
+    "eng": "obj.key reads a property."
+   },
+   "code": {
+    "source": "const person = { name: \"Ada\", age: 31 };\nconsole.log(person.age);",
+    "output": "31",
+    "wrong": [
+     "age",
+     "{ age: 31 }",
+     "undefined"
+    ],
+    "explain": "obj.key reads a property."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Working with objects",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-obj-bracket",
+   "kind": "predict",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const person = { name: \"Ada\" };\nconst key = \"name\";\nconsole.log(person[key]);",
+    "eng": "obj[key] reads a property whose name is in a variable."
+   },
+   "code": {
+    "source": "const person = { name: \"Ada\" };\nconst key = \"name\";\nconsole.log(person[key]);",
+    "output": "Ada",
+    "wrong": [
+     "key",
+     "undefined",
+     "name"
+    ],
+    "explain": "obj[key] reads a property whose name is in a variable."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Working with objects",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-obj-missing",
+   "kind": "predict",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const o = { a: 1 };\nconsole.log(o.b);",
+    "eng": "A missing property is undefined, not an error."
+   },
+   "code": {
+    "source": "const o = { a: 1 };\nconsole.log(o.b);",
+    "output": "undefined",
+    "wrong": [
+     "null",
+     "error",
+     "0"
+    ],
+    "explain": "A missing property is undefined, not an error."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Working with objects",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-obj-add",
+   "kind": "predict",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const o = { a: 1 };\no.b = 2;\nconsole.log(o);",
+    "eng": "Assigning to a new key adds it."
+   },
+   "code": {
+    "source": "const o = { a: 1 };\no.b = 2;\nconsole.log(o);",
+    "output": "{ a: 1, b: 2 }",
+    "wrong": [
+     "{ a: 1 }",
+     "{ b: 2 }",
+     "2"
+    ],
+    "explain": "Assigning to a new key adds it."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Working with objects",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-obj-keys",
+   "kind": "predict",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(Object.keys({ x: 1, y: 2 }));",
+    "eng": "Object.keys() lists the property names."
+   },
+   "code": {
+    "source": "console.log(Object.keys({ x: 1, y: 2 }));",
+    "output": "[ 'x', 'y' ]",
+    "wrong": [
+     "[ 1, 2 ]",
+     "[ [ 'x', 1 ], [ 'y', 2 ] ]",
+     "2"
+    ],
+    "explain": "Object.keys() lists the property names."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Working with objects",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-obj-entries",
+   "kind": "predict",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "for (const [k, v] of Object.entries({ x: 1, y: 2 })) {\n  console.log(k, v);\n}",
+    "eng": "Object.entries() gives [key, value] pairs to loop over."
+   },
+   "code": {
+    "source": "for (const [k, v] of Object.entries({ x: 1, y: 2 })) {\n  console.log(k, v);\n}",
+    "output": "x 1\ny 2",
+    "wrong": [
+     "x\ny",
+     "1\n2",
+     "x 1 y 2"
+    ],
+    "explain": "Object.entries() gives [key, value] pairs to loop over."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Working with objects",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-in",
+   "kind": "predict",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"a\" in { a: 1 });",
+    "eng": "in checks whether an object has a property name."
+   },
+   "code": {
+    "source": "console.log(\"a\" in { a: 1 });",
+    "output": "true",
+    "wrong": [
+     "false",
+     "1",
+     "undefined"
+    ],
+    "explain": "in checks whether an object has a property name."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Working with objects",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-obj-compare",
+   "kind": "predict",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log({ a: 1 } === { a: 1 });",
+    "eng": "Objects are compared by identity: two separate objects are never ===."
+   },
+   "code": {
+    "source": "console.log({ a: 1 } === { a: 1 });",
+    "output": "false",
+    "wrong": [
+     "true",
+     "undefined",
+     "error"
+    ],
+    "explain": "Objects are compared by identity: two separate objects are never ===."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Working with objects",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-map",
+   "kind": "predict",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const m = new Map();\nm.set(\"a\", 1).set(\"b\", 2);\nconsole.log(m.get(\"a\"), m.size);",
+    "eng": "A Map holds key/value pairs; .get() reads, .size counts."
+   },
+   "code": {
+    "source": "const m = new Map();\nm.set(\"a\", 1).set(\"b\", 2);\nconsole.log(m.get(\"a\"), m.size);",
+    "output": "1 2",
+    "wrong": [
+     "2 1",
+     "undefined 2",
+     "1 1"
+    ],
+    "explain": "A Map holds key/value pairs; .get() reads, .size counts."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Map",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-set",
+   "kind": "predict",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(new Set([1, 2, 2, 3, 3]).size);",
+    "eng": "A Set keeps one copy of each value."
+   },
+   "code": {
+    "source": "console.log(new Set([1, 2, 2, 3, 3]).size);",
+    "output": "3",
+    "wrong": [
+     "5",
+     "2",
+     "4"
+    ],
+    "explain": "A Set keeps one copy of each value."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Set",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-json",
+   "kind": "predict",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(JSON.stringify({ a: 1 }));",
+    "eng": "JSON.stringify turns an object into JSON text."
+   },
+   "code": {
+    "source": "console.log(JSON.stringify({ a: 1 }));",
+    "output": "{\"a\":1}",
+    "wrong": [
+     "{ a: 1 }",
+     "{a:1}",
+     "[object Object]"
+    ],
+    "explain": "JSON.stringify turns an object into JSON text."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JSON.stringify()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-json-parse",
+   "kind": "predict",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(JSON.parse('{\"n\": 5}').n);",
+    "eng": "JSON.parse turns JSON text back into a value."
+   },
+   "code": {
+    "source": "console.log(JSON.parse('{\"n\": 5}').n);",
+    "output": "5",
+    "wrong": [
+     "'{\"n\": 5}'",
+     "undefined",
+     "n"
+    ],
+    "explain": "JSON.parse turns JSON text back into a value."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "JSON.parse()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "js-fill-keys",
+   "kind": "fill",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(Object.keys({ x: 1, y: 2 }));",
+    "eng": "Get the list of property names."
+   },
+   "code": {
+    "source": "console.log(Object.___({ x: 1, y: 2 }));",
+    "answer": "keys",
+    "accept": [
+     "keys"
+    ],
+    "wrong": [
+     "names",
+     "props",
+     "values"
+    ],
+    "output": "[ 'x', 'y' ]"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Working with objects",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "js-fill-new-set",
+   "kind": "fill",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(new Set([1, 1, 2, 3]).size);",
+    "eng": "Remove duplicates by putting the values in a Set."
+   },
+   "code": {
+    "source": "console.log(new ___([1, 1, 2, 3]).size);",
+    "answer": "Set",
+    "accept": [
+     "Set"
+    ],
+    "wrong": [
+     "List",
+     "Unique",
+     "Array"
+    ],
+    "output": "3"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Working with objects",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "js-order-count",
+   "kind": "order",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const counts = {};\nfor (const w of [\"a\", \"b\", \"a\"]) {\n  counts[w] = (counts[w] || 0) + 1;\n}\nconsole.log(counts.a);",
+    "eng": "Count how often each word appears, then print the count for \"a\"."
+   },
+   "code": {
+    "lines": [
+     "const counts = {};",
+     "for (const w of [\"a\", \"b\", \"a\"]) {",
+     "  counts[w] = (counts[w] || 0) + 1;",
+     "}",
+     "console.log(counts.a);"
+    ],
+    "output": "2",
+    "alt": []
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Working with objects",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.8
+  },
+  {
+   "id": "js-bug-dot-variable",
+   "kind": "bug",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const person = { name: \"Ada\" };\nconst key = \"name\";\nconsole.log(person[key]);",
+    "eng": "This should print Ada."
+   },
+   "code": {
+    "lines": [
+     "const person = { name: \"Ada\" };",
+     "const key = \"name\";",
+     "console.log(person.key);"
+    ],
+    "bug": 3,
+    "fix": "console.log(person[key]);",
+    "why": "person.key looks for a property literally called \"key\"; use person[key] to use the variable's value.",
+    "expect": "Ada",
+    "actual": "undefined"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Working with objects",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "js-bug-map-brackets",
+   "kind": "bug",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const m = new Map();\nm.set(\"a\", 1);\nconsole.log(m.get(\"a\"));",
+    "eng": "This should print 1."
+   },
+   "code": {
+    "lines": [
+     "const m = new Map();",
+     "m.set(\"a\", 1);",
+     "console.log(m[\"a\"]);"
+    ],
+    "bug": 3,
+    "fix": "console.log(m.get(\"a\"));",
+    "why": "Map entries are read with .get(); m[\"a\"] looks for an ordinary property and finds nothing.",
+    "expect": "1",
+    "actual": "undefined"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Working with objects",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "js-write-invert",
+   "kind": "write",
+   "skill": "objects",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function invert(obj) {\n  const out = {};\n  for (const [k, v] of Object.entries(obj)) out[v] = k;\n  return out;\n}",
+    "eng": "Write invert(obj) that swaps keys and values, so { a: \"x\" } becomes { x: \"a\" }."
+   },
+   "code": {
+    "solution": "function invert(obj) {\n  const out = {};\n  for (const [k, v] of Object.entries(obj)) out[v] = k;\n  return out;\n}",
+    "tests": "const r = invert({ a: \"x\", b: \"y\" });\nif (r.x !== \"a\" || r.y !== \"b\") throw new Error(\"invert should swap keys and values\");",
+    "starter": "",
+    "accept": [
+     "function invert(obj) {\n  const out = {};\n  for (const [k, v] of Object.entries(obj)) out[v] = k;\n  return out;\n}"
+    ]
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Working with objects",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.4
+  },
+  {
+   "id": "js-fn-return",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function add(a, b) {\n  return a + b;\n}\nconsole.log(add(2, 3));",
+    "eng": "return sends a value back."
+   },
+   "code": {
+    "source": "function add(a, b) {\n  return a + b;\n}\nconsole.log(add(2, 3));",
+    "output": "5",
+    "wrong": [
+     "add",
+     "23",
+     "undefined"
+    ],
+    "explain": "return sends a value back."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Functions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-fn-no-return",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function nothing() {\n  const x = 5;\n}\nconsole.log(nothing());",
+    "eng": "A function without return gives undefined."
+   },
+   "code": {
+    "source": "function nothing() {\n  const x = 5;\n}\nconsole.log(nothing());",
+    "output": "undefined",
+    "wrong": [
+     "5",
+     "null",
+     "(nothing)"
+    ],
+    "explain": "A function without return gives undefined."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Functions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-arrow",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const double = x => x * 2;\nconsole.log(double(5));",
+    "eng": "An arrow with no braces returns its expression."
+   },
+   "code": {
+    "source": "const double = x => x * 2;\nconsole.log(double(5));",
+    "output": "10",
+    "wrong": [
+     "x * 2",
+     "undefined",
+     "25"
+    ],
+    "explain": "An arrow with no braces returns its expression."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Arrow function expressions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-arrow-braces",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const double = x => { x * 2; };\nconsole.log(double(5));",
+    "eng": "With braces, an arrow needs an explicit return — this one returns undefined."
+   },
+   "code": {
+    "source": "const double = x => { x * 2; };\nconsole.log(double(5));",
+    "output": "undefined",
+    "wrong": [
+     "10",
+     "x * 2",
+     "error"
+    ],
+    "explain": "With braces, an arrow needs an explicit return — this one returns undefined."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Arrow function expressions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-default-param",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function greet(name, greeting = \"Hello\") {\n  return `${greeting}, ${name}`;\n}\nconsole.log(greet(\"Sam\"));",
+    "eng": "A default parameter is used when the argument is missing."
+   },
+   "code": {
+    "source": "function greet(name, greeting = \"Hello\") {\n  return `${greeting}, ${name}`;\n}\nconsole.log(greet(\"Sam\"));",
+    "output": "Hello, Sam",
+    "wrong": [
+     "Hello, undefined",
+     "Hi, Sam",
+     "error"
+    ],
+    "explain": "A default parameter is used when the argument is missing."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Default parameters",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-rest",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function total(...nums) {\n  let s = 0;\n  for (const n of nums) s += n;\n  return s;\n}\nconsole.log(total(1, 2, 3));",
+    "eng": "...nums collects all the arguments into an array."
+   },
+   "code": {
+    "source": "function total(...nums) {\n  let s = 0;\n  for (const n of nums) s += n;\n  return s;\n}\nconsole.log(total(1, 2, 3));",
+    "output": "6",
+    "wrong": [
+     "1",
+     "[ 1, 2, 3 ]",
+     "3"
+    ],
+    "explain": "...nums collects all the arguments into an array."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Rest parameters",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-closure",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function makeCounter() {\n  let count = 0;\n  return () => ++count;\n}\nconst next = makeCounter();\nconsole.log(next());\nconsole.log(next());",
+    "eng": "The inner function remembers count between calls — a closure."
+   },
+   "code": {
+    "source": "function makeCounter() {\n  let count = 0;\n  return () => ++count;\n}\nconst next = makeCounter();\nconsole.log(next());\nconsole.log(next());",
+    "output": "1\n2",
+    "wrong": [
+     "1\n1",
+     "0\n1",
+     "2\n2"
+    ],
+    "explain": "The inner function remembers count between calls — a closure."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Closures",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-scope-block",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "let x = 1;\n{\n  let x = 2;\n  console.log(x);\n}\nconsole.log(x);",
+    "eng": "let is block-scoped: the inner x is a different variable."
+   },
+   "code": {
+    "source": "let x = 1;\n{\n  let x = 2;\n  console.log(x);\n}\nconsole.log(x);",
+    "output": "2\n1",
+    "wrong": [
+     "2",
+     "1\n1",
+     "2\n2"
+    ],
+    "explain": "let is block-scoped: the inner x is a different variable."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Functions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-hoisting",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(hi());\nfunction hi() {\n  return \"hi\";\n}",
+    "eng": "Function declarations are hoisted, so they can be called before the line that defines them."
+   },
+   "code": {
+    "source": "console.log(hi());\nfunction hi() {\n  return \"hi\";\n}",
+    "output": "hi",
+    "wrong": [
+     "error",
+     "undefined",
+     "(nothing)"
+    ],
+    "explain": "Function declarations are hoisted, so they can be called before the line that defines them."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Hoisting",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Hoisting"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-higher-order",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const twice = (f, x) => f(f(x));\nconsole.log(twice(n => n + 3, 1));",
+    "eng": "Functions are values: twice() calls f two times."
+   },
+   "code": {
+    "source": "const twice = (f, x) => f(f(x));\nconsole.log(twice(n => n + 3, 1));",
+    "output": "7",
+    "wrong": [
+     "4",
+     "5",
+     "8"
+    ],
+    "explain": "Functions are values: twice() calls f two times."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Functions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-early-return",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function f() {\n  return \"one\";\n  return \"two\";\n}\nconsole.log(f());",
+    "eng": "return ends the function straight away."
+   },
+   "code": {
+    "source": "function f() {\n  return \"one\";\n  return \"two\";\n}\nconsole.log(f());",
+    "output": "one",
+    "wrong": [
+     "one\ntwo",
+     "two",
+     "undefined"
+    ],
+    "explain": "return ends the function straight away."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Functions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-fill-return",
+   "kind": "fill",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function plusTwo(n) {\n  return n + 2;\n}\nconsole.log(plusTwo(5));",
+    "eng": "Send the result back so it can be printed."
+   },
+   "code": {
+    "source": "function plusTwo(n) {\n  ___ n + 2;\n}\nconsole.log(plusTwo(5));",
+    "answer": "return",
+    "accept": [
+     "return"
+    ],
+    "wrong": [
+     "print",
+     "yield",
+     "give"
+    ],
+    "output": "7"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Functions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "js-fill-arrow",
+   "kind": "fill",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const square = n => n * n;\nconsole.log(square(3));",
+    "eng": "Complete the arrow function."
+   },
+   "code": {
+    "source": "const square = n ___ n * n;\nconsole.log(square(3));",
+    "answer": "=>",
+    "accept": [
+     "=>"
+    ],
+    "wrong": [
+     "->",
+     ">=",
+     "=="
+    ],
+    "output": "9"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Functions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "js-order-fn",
+   "kind": "order",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function isEven(n) {\n  return n % 2 === 0;\n}\nconsole.log(isEven(4));",
+    "eng": "Define isEven(n), then print whether 4 is even."
+   },
+   "code": {
+    "lines": [
+     "function isEven(n) {",
+     "  return n % 2 === 0;",
+     "}",
+     "console.log(isEven(4));"
+    ],
+    "output": "true",
+    "alt": []
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Functions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.2
+  },
+  {
+   "id": "js-bug-arrow-braces",
+   "kind": "bug",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const square = n => n * n;\nconsole.log(square(3));",
+    "eng": "This should print 9."
+   },
+   "code": {
+    "lines": [
+     "const square = n => { n * n };",
+     "console.log(square(3));"
+    ],
+    "bug": 1,
+    "fix": "const square = n => n * n;",
+    "why": "With braces the arrow needs return; drop the braces to return the expression.",
+    "expect": "9",
+    "actual": "undefined"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Functions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "js-bug-log-not-return",
+   "kind": "bug",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function square(n) {\n  return n * n;\n}\nconsole.log(square(3) + 1);",
+    "eng": "This should print 10."
+   },
+   "code": {
+    "lines": [
+     "function square(n) {",
+     "  console.log(n * n);",
+     "}",
+     "console.log(square(3) + 1);"
+    ],
+    "bug": 2,
+    "fix": "  return n * n;",
+    "why": "The function logged the value but returned undefined, and undefined + 1 is NaN.",
+    "expect": "10",
+    "actual": "9\nNaN"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Functions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "js-write-clamp",
+   "kind": "write",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function clamp(x, low, high) {\n  return Math.max(low, Math.min(x, high));\n}",
+    "eng": "Write clamp(x, low, high) that returns x limited to the range low..high."
+   },
+   "code": {
+    "solution": "function clamp(x, low, high) {\n  return Math.max(low, Math.min(x, high));\n}",
+    "tests": "if (clamp(5, 0, 10) !== 5) throw new Error(\"clamp(5, 0, 10) should be 5\");\nif (clamp(-3, 0, 10) !== 0) throw new Error(\"clamp(-3, 0, 10) should be 0\");\nif (clamp(99, 0, 10) !== 10) throw new Error(\"clamp(99, 0, 10) should be 10\");",
+    "starter": "",
+    "accept": [
+     "function clamp(x, low, high) {\n  return Math.max(low, Math.min(x, high));\n}"
+    ]
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Functions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.6
+  },
+  {
+   "id": "js-write-counter",
+   "kind": "write",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function makeCounter() {\n  let n = 0;\n  return () => ++n;\n}",
+    "eng": "Write makeCounter() that returns a function; each call of that function returns 1, then 2, then 3, …"
+   },
+   "code": {
+    "solution": "function makeCounter() {\n  let n = 0;\n  return () => ++n;\n}",
+    "tests": "const c = makeCounter();\nif (c() !== 1 || c() !== 2) throw new Error(\"should count 1, 2, …\");\nif (makeCounter()() !== 1) throw new Error(\"each counter starts at 1\");",
+    "starter": "",
+    "accept": [
+     "function makeCounter() {\n  let n = 0;\n  return () => ++n;\n}"
+    ]
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Functions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.6
+  },
+  {
+   "id": "js-map-square",
+   "kind": "predict",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([1, 2, 3].map(n => n * n));",
+    "eng": "map() builds a new array from the result for each item."
+   },
+   "code": {
+    "source": "console.log([1, 2, 3].map(n => n * n));",
+    "output": "[ 1, 4, 9 ]",
+    "wrong": [
+     "[ 1, 2, 3 ]",
+     "[ 2, 4, 6 ]",
+     "14"
+    ],
+    "explain": "map() builds a new array from the result for each item."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array: map(), filter(), reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-filter",
+   "kind": "predict",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([1, 2, 3, 4, 5, 6].filter(n => n % 2 === 0));",
+    "eng": "filter() keeps the items where the function returns true."
+   },
+   "code": {
+    "source": "console.log([1, 2, 3, 4, 5, 6].filter(n => n % 2 === 0));",
+    "output": "[ 2, 4, 6 ]",
+    "wrong": [
+     "[ 1, 3, 5 ]",
+     "[ true, false ]",
+     "[ 0, 2, 4, 6 ]"
+    ],
+    "explain": "filter() keeps the items where the function returns true."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array: map(), filter(), reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-reduce",
+   "kind": "predict",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([1, 2, 3].reduce((sum, n) => sum + n, 0));",
+    "eng": "reduce() carries a running total from item to item, starting at 0."
+   },
+   "code": {
+    "source": "console.log([1, 2, 3].reduce((sum, n) => sum + n, 0));",
+    "output": "6",
+    "wrong": [
+     "[ 1, 3, 6 ]",
+     "123",
+     "3"
+    ],
+    "explain": "reduce() carries a running total from item to item, starting at 0."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array.prototype.reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-find",
+   "kind": "predict",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([3, 12, 30].find(n => n > 10));",
+    "eng": "find() returns the first matching item (or undefined)."
+   },
+   "code": {
+    "source": "console.log([3, 12, 30].find(n => n > 10));",
+    "output": "12",
+    "wrong": [
+     "3",
+     "[ 12, 30 ]",
+     "true"
+    ],
+    "explain": "find() returns the first matching item (or undefined)."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array.prototype.find()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-some-every",
+   "kind": "predict",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const xs = [0, 1, 2];\nconsole.log(xs.some(n => n > 1), xs.every(n => n > 1));",
+    "eng": "some() needs one match; every() needs all of them."
+   },
+   "code": {
+    "source": "const xs = [0, 1, 2];\nconsole.log(xs.some(n => n > 1), xs.every(n => n > 1));",
+    "output": "true false",
+    "wrong": [
+     "false true",
+     "true true",
+     "false false"
+    ],
+    "explain": "some() needs one match; every() needs all of them."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array: map(), filter(), reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-map-index",
+   "kind": "predict",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([\"a\", \"b\"].map((x, i) => i + x));",
+    "eng": "map's callback also gets the index as its second argument."
+   },
+   "code": {
+    "source": "console.log([\"a\", \"b\"].map((x, i) => i + x));",
+    "output": "[ '0a', '1b' ]",
+    "wrong": [
+     "[ 'a', 'b' ]",
+     "[ '1a', '2b' ]",
+     "[ 0, 1 ]"
+    ],
+    "explain": "map's callback also gets the index as its second argument."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array: map(), filter(), reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-chain",
+   "kind": "predict",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([1, 2, 3, 4].filter(n => n % 2 === 0).map(n => n * 2));",
+    "eng": "Methods can be chained: keep the evens, then double them."
+   },
+   "code": {
+    "source": "console.log([1, 2, 3, 4].filter(n => n % 2 === 0).map(n => n * 2));",
+    "output": "[ 4, 8 ]",
+    "wrong": [
+     "[ 2, 4 ]",
+     "[ 2, 6, 10 ]",
+     "[ 1, 2, 3, 4 ]"
+    ],
+    "explain": "Methods can be chained: keep the evens, then double them."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array: map(), filter(), reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-foreach-returns",
+   "kind": "predict",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([1, 2].forEach(n => n * 2));",
+    "eng": "forEach() always returns undefined — use map() to build an array."
+   },
+   "code": {
+    "source": "console.log([1, 2].forEach(n => n * 2));",
+    "output": "undefined",
+    "wrong": [
+     "[ 2, 4 ]",
+     "[ 1, 2 ]",
+     "null"
+    ],
+    "explain": "forEach() always returns undefined — use map() to build an array."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array: map(), filter(), reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-flat",
+   "kind": "predict",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([[1, 2], [3]].flat());",
+    "eng": "flat() removes one level of nesting."
+   },
+   "code": {
+    "source": "console.log([[1, 2], [3]].flat());",
+    "output": "[ 1, 2, 3 ]",
+    "wrong": [
+     "[ [ 1, 2 ], [ 3 ] ]",
+     "[ 1, [ 2, 3 ] ]",
+     "3"
+    ],
+    "explain": "flat() removes one level of nesting."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array: map(), filter(), reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-max-spread",
+   "kind": "predict",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(Math.max(...[4, 9, 2]));",
+    "eng": "Math.max takes separate numbers, so spread the array into it."
+   },
+   "code": {
+    "source": "console.log(Math.max(...[4, 9, 2]));",
+    "output": "9",
+    "wrong": [
+     "NaN",
+     "[ 4, 9, 2 ]",
+     "2"
+    ],
+    "explain": "Math.max takes separate numbers, so spread the array into it."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array: map(), filter(), reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-sum-strings",
+   "kind": "predict",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([\"1\", 2, 3].reduce((a, b) => a + b));",
+    "eng": "Without a start value, reduce starts from the first item — here a string — so + joins text."
+   },
+   "code": {
+    "source": "console.log([\"1\", 2, 3].reduce((a, b) => a + b));",
+    "output": "123",
+    "wrong": [
+     "6",
+     "NaN"
+    ],
+    "explain": "Without a start value, reduce starts from the first item — here a string — so + joins text."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array: map(), filter(), reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-fill-filter",
+   "kind": "fill",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([\"a\", \"tree\", \"to\", \"sky\"].filter(w => w.length > 2));",
+    "eng": "Keep only the words longer than 2 letters."
+   },
+   "code": {
+    "source": "console.log([\"a\", \"tree\", \"to\", \"sky\"].___(w => w.length > 2));",
+    "answer": "filter",
+    "accept": [
+     "filter"
+    ],
+    "wrong": [
+     "map",
+     "select",
+     "where"
+    ],
+    "output": "[ 'tree', 'sky' ]"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array: map(), filter(), reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "js-fill-map",
+   "kind": "fill",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log([\"ann\", \"bo\"].map(s => s.toUpperCase()));",
+    "eng": "Make a new array with each name in capitals."
+   },
+   "code": {
+    "source": "console.log([\"ann\", \"bo\"].___(s => s.toUpperCase()));",
+    "answer": "map",
+    "accept": [
+     "map"
+    ],
+    "wrong": [
+     "forEach",
+     "each",
+     "filter"
+    ],
+    "output": "[ 'ANN', 'BO' ]"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array: map(), filter(), reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "js-order-pipeline",
+   "kind": "order",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const scores = [40, 70, 80, 10];\nconst passing = scores.filter(s => s >= 50);\nconst total = passing.reduce((a, b) => a + b, 0);\nconsole.log(total);",
+    "eng": "Take the scores, keep the passing ones (50+), and print their total."
+   },
+   "code": {
+    "lines": [
+     "const scores = [40, 70, 80, 10];",
+     "const passing = scores.filter(s => s >= 50);",
+     "const total = passing.reduce((a, b) => a + b, 0);",
+     "console.log(total);"
+    ],
+    "output": "150",
+    "alt": []
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array: map(), filter(), reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.2
+  },
+  {
+   "id": "js-bug-foreach-collect",
+   "kind": "bug",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const doubled = [1, 2, 3].map(n => n * 2);\nconsole.log(doubled);",
+    "eng": "This should print [ 2, 4, 6 ]."
+   },
+   "code": {
+    "lines": [
+     "const doubled = [1, 2, 3].forEach(n => n * 2);",
+     "console.log(doubled);"
+    ],
+    "bug": 1,
+    "fix": "const doubled = [1, 2, 3].map(n => n * 2);",
+    "why": "forEach() returns undefined; map() returns the new array.",
+    "expect": "[ 2, 4, 6 ]",
+    "actual": "undefined"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array: map(), filter(), reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "js-bug-reduce-start",
+   "kind": "bug",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const total = [].reduce((a, b) => a + b, 0);\nconsole.log(total);",
+    "eng": "This should print 0 for an empty list."
+   },
+   "code": {
+    "lines": [
+     "const total = [].reduce((a, b) => a + b);",
+     "console.log(total);"
+    ],
+    "bug": 1,
+    "fix": "const total = [].reduce((a, b) => a + b, 0);",
+    "why": "reduce() on an empty array with no start value throws a TypeError; give it 0.",
+    "expect": "0",
+    "actual": ""
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array: map(), filter(), reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "js-write-lengths",
+   "kind": "write",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function lengths(words) {\n  return words.map(w => w.length);\n}",
+    "eng": "Write lengths(words) that returns an array with the length of each word (use map)."
+   },
+   "code": {
+    "solution": "function lengths(words) {\n  return words.map(w => w.length);\n}",
+    "tests": "if (JSON.stringify(lengths([\"a\", \"bcd\"])) !== \"[1,3]\") throw new Error('lengths([\"a\",\"bcd\"]) should be [1,3]');\nif (lengths([]).length !== 0) throw new Error(\"lengths([]) should be []\");",
+    "starter": "",
+    "accept": [
+     "function lengths(words) {\n  return words.map(w => w.length);\n}"
+    ]
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array: map(), filter(), reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.6
+  },
+  {
+   "id": "js-write-sum-positive",
+   "kind": "write",
+   "skill": "array-methods",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function sumPositive(xs) {\n  return xs.filter(x => x > 0).reduce((a, b) => a + b, 0);\n}",
+    "eng": "Write sumPositive(xs) that returns the sum of only the numbers greater than 0."
+   },
+   "code": {
+    "solution": "function sumPositive(xs) {\n  return xs.filter(x => x > 0).reduce((a, b) => a + b, 0);\n}",
+    "tests": "if (sumPositive([3, -1, 0, 5]) !== 8) throw new Error(\"should be 8\");\nif (sumPositive([-2]) !== 0) throw new Error(\"should be 0\");",
+    "starter": "",
+    "accept": [
+     "function sumPositive(xs) {\n  return xs.filter(x => x > 0).reduce((a, b) => a + b, 0);\n}"
+    ]
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Array: map(), filter(), reduce()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.6
+  },
+  {
+   "id": "js-destructure-array",
+   "kind": "predict",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const [x, y] = [3, 4];\nconsole.log(x, y);",
+    "eng": "Array destructuring takes values by position."
+   },
+   "code": {
+    "source": "const [x, y] = [3, 4];\nconsole.log(x, y);",
+    "output": "3 4",
+    "wrong": [
+     "[ 3, 4 ]",
+     "3",
+     "4 3"
+    ],
+    "explain": "Array destructuring takes values by position."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Destructuring assignment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-destructure-object",
+   "kind": "predict",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const { name, age } = { name: \"Ada\", age: 31 };\nconsole.log(name, age);",
+    "eng": "Object destructuring takes values by property name."
+   },
+   "code": {
+    "source": "const { name, age } = { name: \"Ada\", age: 31 };\nconsole.log(name, age);",
+    "output": "Ada 31",
+    "wrong": [
+     "name age",
+     "{ name: 'Ada' }",
+     "undefined 31"
+    ],
+    "explain": "Object destructuring takes values by property name."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Destructuring assignment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-swap",
+   "kind": "predict",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "let a = 1, b = 2;\n[a, b] = [b, a];\nconsole.log(a, b);",
+    "eng": "[a, b] = [b, a] swaps two values."
+   },
+   "code": {
+    "source": "let a = 1, b = 2;\n[a, b] = [b, a];\nconsole.log(a, b);",
+    "output": "2 1",
+    "wrong": [
+     "1 2",
+     "2 2",
+     "1 1"
+    ],
+    "explain": "[a, b] = [b, a] swaps two values."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Destructuring assignment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-destructure-default",
+   "kind": "predict",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const { size = \"M\" } = {};\nconsole.log(size);",
+    "eng": "A default is used when the property is missing."
+   },
+   "code": {
+    "source": "const { size = \"M\" } = {};\nconsole.log(size);",
+    "output": "M",
+    "wrong": [
+     "undefined",
+     "null",
+     "0"
+    ],
+    "explain": "A default is used when the property is missing."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Destructuring assignment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-spread-obj",
+   "kind": "predict",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const base = { a: 1, b: 2 };\nconsole.log({ ...base, b: 3 });",
+    "eng": "Spreading copies properties; later ones win."
+   },
+   "code": {
+    "source": "const base = { a: 1, b: 2 };\nconsole.log({ ...base, b: 3 });",
+    "output": "{ a: 1, b: 3 }",
+    "wrong": [
+     "{ a: 1, b: 2 }",
+     "{ a: 1, b: 2, b: 3 }",
+     "{ b: 3 }"
+    ],
+    "explain": "Spreading copies properties; later ones win."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Spread syntax",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-optional-chaining",
+   "kind": "predict",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const user = {};\nconsole.log(user.address?.city);",
+    "eng": "?. stops and gives undefined when the left side is null or undefined."
+   },
+   "code": {
+    "source": "const user = {};\nconsole.log(user.address?.city);",
+    "output": "undefined",
+    "wrong": [
+     "error",
+     "null",
+     "''"
+    ],
+    "explain": "?. stops and gives undefined when the left side is null or undefined."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Optional chaining (?.)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-nullish",
+   "kind": "predict",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const count = 0;\nconsole.log(count ?? 10);",
+    "eng": "?? uses the right side only for null or undefined — 0 is kept."
+   },
+   "code": {
+    "source": "const count = 0;\nconsole.log(count ?? 10);",
+    "output": "0",
+    "wrong": [
+     "10",
+     "null",
+     "undefined"
+    ],
+    "explain": "?? uses the right side only for null or undefined — 0 is kept."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Nullish coalescing (??)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-or-default",
+   "kind": "predict",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const count = 0;\nconsole.log(count || 10);",
+    "eng": "|| replaces ANY falsy value, so 0 becomes 10. That is why ?? exists."
+   },
+   "code": {
+    "source": "const count = 0;\nconsole.log(count || 10);",
+    "output": "10",
+    "wrong": [
+     "0",
+     "null",
+     "undefined"
+    ],
+    "explain": "|| replaces ANY falsy value, so 0 becomes 10. That is why ?? exists."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Destructuring assignment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-rest-destructure",
+   "kind": "predict",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const [first, ...rest] = [1, 2, 3];\nconsole.log(rest);",
+    "eng": "...rest collects the remaining items."
+   },
+   "code": {
+    "source": "const [first, ...rest] = [1, 2, 3];\nconsole.log(rest);",
+    "output": "[ 2, 3 ]",
+    "wrong": [
+     "[ 1, 2, 3 ]",
+     "2 3",
+     "[ 2 ]"
+    ],
+    "explain": "...rest collects the remaining items."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Destructuring assignment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-shorthand",
+   "kind": "predict",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const x = 1, y = 2;\nconsole.log({ x, y });",
+    "eng": "{ x, y } is short for { x: x, y: y }."
+   },
+   "code": {
+    "source": "const x = 1, y = 2;\nconsole.log({ x, y });",
+    "output": "{ x: 1, y: 2 }",
+    "wrong": [
+     "{ x, y }",
+     "[ 1, 2 ]",
+     "undefined"
+    ],
+    "explain": "{ x, y } is short for { x: x, y: y }."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Destructuring assignment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-label-params",
+   "kind": "predict",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const area = ({ w, h }) => w * h;\nconsole.log(area({ w: 2, h: 3 }));",
+    "eng": "Destructuring works right in a parameter list."
+   },
+   "code": {
+    "source": "const area = ({ w, h }) => w * h;\nconsole.log(area({ w: 2, h: 3 }));",
+    "output": "6",
+    "wrong": [
+     "undefined x undefined",
+     "{ w: 2, h: 3 }",
+     "5"
+    ],
+    "explain": "Destructuring works right in a parameter list."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Destructuring assignment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "js-fill-nullish",
+   "kind": "fill",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const name = null;\nconsole.log(name ?? \"guest\");",
+    "eng": "Fall back to \"guest\" only when name is null or undefined."
+   },
+   "code": {
+    "source": "const name = null;\nconsole.log(name ___ \"guest\");",
+    "answer": "??",
+    "accept": [
+     "??"
+    ],
+    "wrong": [
+     "||",
+     "?:",
+     "&&"
+    ],
+    "output": "guest"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Destructuring assignment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "js-fill-spread",
+   "kind": "fill",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const a = [1, 2], b = [3, 4];\nconsole.log([...a, ...b]);",
+    "eng": "Combine two arrays into one."
+   },
+   "code": {
+    "source": "const a = [1, 2], b = [3, 4];\nconsole.log([...a, ___b]);",
+    "answer": "...",
+    "accept": [
+     "..."
+    ],
+    "wrong": [
+     "..",
+     "*",
+     "&"
+    ],
+    "output": "[ 1, 2, 3, 4 ]"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Destructuring assignment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "js-order-config",
+   "kind": "order",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const defaults = { theme: \"light\", size: 12 };\nconst user = { theme: \"dark\" };\nconst settings = { ...defaults, ...user };\nconsole.log(settings.theme);",
+    "eng": "Merge user settings over defaults and print the theme."
+   },
+   "code": {
+    "lines": [
+     "const defaults = { theme: \"light\", size: 12 };",
+     "const user = { theme: \"dark\" };",
+     "const settings = { ...defaults, ...user };",
+     "console.log(settings.theme);"
+    ],
+    "output": "dark",
+    "alt": []
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Destructuring assignment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.2
+  },
+  {
+   "id": "js-bug-or-zero",
+   "kind": "bug",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const volume = 0;\nconst level = volume ?? 50;\nconsole.log(level);",
+    "eng": "A volume of 0 should stay 0."
+   },
+   "code": {
+    "lines": [
+     "const volume = 0;",
+     "const level = volume || 50;",
+     "console.log(level);"
+    ],
+    "bug": 2,
+    "fix": "const level = volume ?? 50;",
+    "why": "|| treats 0 as missing; ?? only replaces null and undefined.",
+    "expect": "0",
+    "actual": "50"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Destructuring assignment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "js-bug-deep-access",
+   "kind": "bug",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "const user = { name: \"Ada\" };\nconsole.log(user.address?.city ?? \"unknown\");",
+    "eng": "This should print unknown when there is no address."
+   },
+   "code": {
+    "lines": [
+     "const user = { name: \"Ada\" };",
+     "console.log(user.address.city ?? \"unknown\");"
+    ],
+    "bug": 2,
+    "fix": "console.log(user.address?.city ?? \"unknown\");",
+    "why": "user.address is undefined, so .city throws a TypeError; ?. stops safely.",
+    "expect": "unknown",
+    "actual": ""
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Destructuring assignment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "js-write-pick",
+   "kind": "write",
+   "skill": "modern",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function pick(obj, keys) {\n  const out = {};\n  for (const k of keys) if (k in obj) out[k] = obj[k];\n  return out;\n}",
+    "eng": "Write pick(obj, keys) that returns a new object with only those keys."
+   },
+   "code": {
+    "solution": "function pick(obj, keys) {\n  const out = {};\n  for (const k of keys) if (k in obj) out[k] = obj[k];\n  return out;\n}",
+    "tests": "if (JSON.stringify(pick({ a: 1, b: 2, c: 3 }, [\"a\", \"c\"])) !== '{\"a\":1,\"c\":3}') throw new Error(\"pick should keep a and c\");\nif (JSON.stringify(pick({}, [\"x\"])) !== \"{}\") throw new Error(\"missing keys are skipped\");",
+    "starter": "",
+    "accept": [
+     "function pick(obj, keys) {\n  const out = {};\n  for (const k of keys) if (k in obj) out[k] = obj[k];\n  return out;\n}"
+    ]
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Destructuring assignment",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.6
+  },
+  {
+   "id": "js-class",
+   "kind": "predict",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "class Dog {\n  constructor(name) {\n    this.name = name;\n  }\n}\nconsole.log(new Dog(\"Rex\").name);",
+    "eng": "constructor runs on new and stores values on this."
+   },
+   "code": {
+    "source": "class Dog {\n  constructor(name) {\n    this.name = name;\n  }\n}\nconsole.log(new Dog(\"Rex\").name);",
+    "output": "Rex",
+    "wrong": [
+     "name",
+     "Dog",
+     "this.name"
+    ],
+    "explain": "constructor runs on new and stores values on this."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Classes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "js-class-method",
+   "kind": "predict",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "class Counter {\n  n = 0;\n  tick() { this.n++; }\n}\nconst c = new Counter();\nc.tick(); c.tick();\nconsole.log(c.n);",
+    "eng": "Methods use this to reach the object's own data."
+   },
+   "code": {
+    "source": "class Counter {\n  n = 0;\n  tick() { this.n++; }\n}\nconst c = new Counter();\nc.tick(); c.tick();\nconsole.log(c.n);",
+    "output": "2",
+    "wrong": [
+     "1",
+     "0",
+     "undefined"
+    ],
+    "explain": "Methods use this to reach the object's own data."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Classes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "js-extends",
+   "kind": "predict",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "class Animal { speak() { return \"...\"; } }\nclass Cat extends Animal {}\nconsole.log(new Cat().speak());",
+    "eng": "Cat has no speak, so it uses Animal's."
+   },
+   "code": {
+    "source": "class Animal { speak() { return \"...\"; } }\nclass Cat extends Animal {}\nconsole.log(new Cat().speak());",
+    "output": "...",
+    "wrong": [
+     "meow",
+     "undefined",
+     "error"
+    ],
+    "explain": "Cat has no speak, so it uses Animal's."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Classes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "js-super",
+   "kind": "predict",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "class A { hello() { return \"hi\"; } }\nclass B extends A { hello() { return super.hello() + \"!!\"; } }\nconsole.log(new B().hello());",
+    "eng": "super.method() calls the parent's version."
+   },
+   "code": {
+    "source": "class A { hello() { return \"hi\"; } }\nclass B extends A { hello() { return super.hello() + \"!!\"; } }\nconsole.log(new B().hello());",
+    "output": "hi!!",
+    "wrong": [
+     "hi",
+     "hi!",
+     "!!"
+    ],
+    "explain": "super.method() calls the parent's version."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Classes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "js-instanceof",
+   "kind": "predict",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "class A {}\nclass B extends A {}\nconsole.log(new B() instanceof A, new A() instanceof B);",
+    "eng": "An instance of a subclass is also an instance of the parent."
+   },
+   "code": {
+    "source": "class A {}\nclass B extends A {}\nconsole.log(new B() instanceof A, new A() instanceof B);",
+    "output": "true false",
+    "wrong": [
+     "false true",
+     "false false"
+    ],
+    "explain": "An instance of a subclass is also an instance of the parent."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Classes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "js-try-catch",
+   "kind": "predict",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "try {\n  throw new Error(\"too big\");\n} catch (err) {\n  console.log(err.message);\n}",
+    "eng": "The thrown error is caught; err.message is its text."
+   },
+   "code": {
+    "source": "try {\n  throw new Error(\"too big\");\n} catch (err) {\n  console.log(err.message);\n}",
+    "output": "too big",
+    "wrong": [
+     "Error",
+     "error",
+     "too big!"
+    ],
+    "explain": "The thrown error is caught; err.message is its text."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "try...catch",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "js-finally",
+   "kind": "predict",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "try {\n  console.log(\"try\");\n} finally {\n  console.log(\"done\");\n}",
+    "eng": "finally runs whether or not something was thrown."
+   },
+   "code": {
+    "source": "try {\n  console.log(\"try\");\n} finally {\n  console.log(\"done\");\n}",
+    "output": "try\ndone",
+    "wrong": [
+     "try",
+     "done",
+     "try\ncatch\ndone"
+    ],
+    "explain": "finally runs whether or not something was thrown."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "try...catch",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "js-event-loop",
+   "kind": "predict",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(\"A\");\nsetTimeout(() => console.log(\"B\"), 0);\nconsole.log(\"C\");",
+    "eng": "setTimeout callbacks wait until the current code has finished, even with 0 ms."
+   },
+   "code": {
+    "source": "console.log(\"A\");\nsetTimeout(() => console.log(\"B\"), 0);\nconsole.log(\"C\");",
+    "output": "A\nC\nB",
+    "wrong": [
+     "A\nB\nC",
+     "B\nA\nC",
+     "A\nB"
+    ],
+    "explain": "setTimeout callbacks wait until the current code has finished, even with 0 ms."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "setTimeout()",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/setTimeout"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "js-promise-order",
+   "kind": "predict",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "console.log(1);\nsetTimeout(() => console.log(2), 0);\nPromise.resolve().then(() => console.log(3));\nconsole.log(4);",
+    "eng": "Promise callbacks (microtasks) run before timers, but after the current code."
+   },
+   "code": {
+    "source": "console.log(1);\nsetTimeout(() => console.log(2), 0);\nPromise.resolve().then(() => console.log(3));\nconsole.log(4);",
+    "output": "1\n4\n3\n2",
+    "wrong": [
+     "1\n2\n3\n4",
+     "1\n4\n2\n3",
+     "1\n3\n2\n4"
+    ],
+    "explain": "Promise callbacks (microtasks) run before timers, but after the current code."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Using promises",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "js-async-await",
+   "kind": "predict",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "async function run() {\n  console.log(\"before\");\n  await null;\n  console.log(\"after\");\n}\nrun();\nconsole.log(\"end\");",
+    "eng": "await pauses only this async function; \"after\" waits for the promise."
+   },
+   "code": {
+    "source": "async function run() {\n  console.log(\"before\");\n  await null;\n  console.log(\"after\");\n}\nrun();\nconsole.log(\"end\");",
+    "output": "before\nend\nafter",
+    "wrong": [
+     "before\nafter\nend",
+     "after\nbefore\nend",
+     "before\nend"
+    ],
+    "explain": "await pauses only this async function; \"after\" waits for the promise."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "async function",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "js-async-returns-promise",
+   "kind": "predict",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "async function five() { return 5; }\nconsole.log(five() instanceof Promise);",
+    "eng": "An async function always returns a Promise."
+   },
+   "code": {
+    "source": "async function five() { return 5; }\nconsole.log(five() instanceof Promise);",
+    "output": "true",
+    "wrong": [
+     "5",
+     "number",
+     "undefined"
+    ],
+    "explain": "An async function always returns a Promise."
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "async function",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "js-fill-extends",
+   "kind": "fill",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "class Animal {}\nclass Cat extends Animal {}\nconsole.log(new Cat() instanceof Animal);",
+    "eng": "Make Cat a subclass of Animal."
+   },
+   "code": {
+    "source": "class Animal {}\nclass Cat ___ Animal {}\nconsole.log(new Cat() instanceof Animal);",
+    "answer": "extends",
+    "accept": [
+     "extends"
+    ],
+    "wrong": [
+     "inherits",
+     ":",
+     "implements"
+    ],
+    "output": "true"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Classes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.7
+  },
+  {
+   "id": "js-fill-await",
+   "kind": "fill",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "async function main() {\n  const v = await Promise.resolve(42);\n  console.log(v);\n}\nmain();",
+    "eng": "Wait for the promise inside the async function."
+   },
+   "code": {
+    "source": "async function main() {\n  const v = ___ Promise.resolve(42);\n  console.log(v);\n}\nmain();",
+    "answer": "await",
+    "accept": [
+     "await"
+    ],
+    "wrong": [
+     "wait",
+     "yield",
+     "then"
+    ],
+    "output": "42"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "await",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.7
+  },
+  {
+   "id": "js-order-class",
+   "kind": "order",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "class Greeter {\n  constructor(name) { this.name = name; }\n  greet() { return `Hello, ${this.name}`; }\n}\nconst g = new Greeter(\"Ada\");\nconsole.log(g.greet());",
+    "eng": "Define a Greeter with a greet method, make one, and print the greeting."
+   },
+   "code": {
+    "lines": [
+     "class Greeter {",
+     "  constructor(name) { this.name = name; }",
+     "  greet() { return `Hello, ${this.name}`; }",
+     "}",
+     "const g = new Greeter(\"Ada\");",
+     "console.log(g.greet());"
+    ],
+    "output": "Hello, Ada",
+    "alt": []
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Classes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.2
+  },
+  {
+   "id": "js-bug-missing-new",
+   "kind": "bug",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "class Stack {\n  constructor() { this.items = [1, 2, 3]; }\n}\nconst s = new Stack();\nconsole.log(s.items.length);",
+    "eng": "This should print 3."
+   },
+   "code": {
+    "lines": [
+     "class Stack {",
+     "  constructor() { this.items = [1, 2, 3]; }",
+     "}",
+     "const s = Stack();",
+     "console.log(s.items.length);"
+    ],
+    "bug": 4,
+    "fix": "const s = new Stack();",
+    "why": "Classes must be created with new; calling Stack() directly throws a TypeError.",
+    "expect": "3",
+    "actual": ""
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Classes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.4
+  },
+  {
+   "id": "js-bug-this",
+   "kind": "bug",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "class Counter {\n  n = 1;\n  tick() { this.n++; }\n}\nconst c = new Counter();\ntry { c.tick(); } catch {}\nconsole.log(c.n);",
+    "eng": "This should print 2."
+   },
+   "code": {
+    "lines": [
+     "class Counter {",
+     "  n = 1;",
+     "  tick() { n++; }",
+     "}",
+     "const c = new Counter();",
+     "try { c.tick(); } catch {}",
+     "console.log(c.n);"
+    ],
+    "bug": 3,
+    "fix": "  tick() { this.n++; }",
+    "why": "Inside a method, the object's field must be reached through this.",
+    "expect": "2",
+    "actual": "1"
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Classes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.4
+  },
+  {
+   "id": "js-write-rect",
+   "kind": "write",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "class Rect {\n  constructor(width, height) {\n    this.width = width;\n    this.height = height;\n  }\n  area() {\n    return this.width * this.height;\n  }\n}",
+    "eng": "Write a class Rect with width and height (set in the constructor) and a method area()."
+   },
+   "code": {
+    "solution": "class Rect {\n  constructor(width, height) {\n    this.width = width;\n    this.height = height;\n  }\n  area() {\n    return this.width * this.height;\n  }\n}",
+    "tests": "if (new Rect(3, 4).area() !== 12) throw new Error(\"Rect(3, 4).area() should be 12\");",
+    "starter": "",
+    "accept": [
+     "class Rect {\n  constructor(width, height) {\n    this.width = width;\n    this.height = height;\n  }\n  area() {\n    return this.width * this.height;\n  }\n}"
+    ]
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Classes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.6
+  },
+  {
+   "id": "js-write-safe-parse",
+   "kind": "write",
+   "skill": "classes-async",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "javascript": "function safeParse(text) {\n  try {\n    return JSON.parse(text);\n  } catch {\n    return null;\n  }\n}",
+    "eng": "Write safeParse(text) that returns JSON.parse(text), or null when the text isn't valid JSON."
+   },
+   "code": {
+    "solution": "function safeParse(text) {\n  try {\n    return JSON.parse(text);\n  } catch {\n    return null;\n  }\n}",
+    "tests": "if (safeParse('{\"a\":1}').a !== 1) throw new Error(\"valid JSON should parse\");\nif (safeParse(\"{oops\") !== null) throw new Error(\"invalid JSON should give null\");",
+    "starter": "",
+    "accept": [
+     "function safeParse(text) {\n  try {\n    return JSON.parse(text);\n  } catch {\n    return null;\n  }\n}"
+    ]
+   },
+   "source": {
+    "id": "mdn",
+    "refs": [
+     {
+      "entry": "Classes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.6
+  }
+ ]
+}

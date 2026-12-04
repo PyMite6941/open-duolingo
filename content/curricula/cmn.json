@@ -1,0 +1,28 @@
+{
+  "_note": "Hand-authored curriculum for the Mandarin <-> English deep course. The importer (tools/build_content.py) looks every word up in CC-CEDICT for pinyin + glosses and pulls example sentences containing these words from Tatoeba. Write 'word|pinyin|gloss' to pin a reading (numbered pinyin, e.g. hao3) and/or the primary English gloss; either part may be empty ('请||please'). 'sentences' = how many Tatoeba sentences to select for that skill.",
+  "lang": "cmn",
+  "dictionary": "cc-cedict",
+  "core": ["的", "了", "是", "不", "很", "也", "都", "在", "有", "这", "那", "个", "吗", "呢", "吧", "和", "我", "你", "他", "她", "们", "一"],
+  "skills": [
+    { "id": "greetings", "name": "Greetings & basics", "cefr": "A1", "topics": ["greetings"], "sentences": 8,
+      "words": ["你好", "谢谢||thank you", "再见", "对不起", "没关系", "请||please", "好|hao3|good", "是||to be", "不||not", "吗||(question particle)", "早上好", "欢迎"] },
+    { "id": "people", "name": "People & pronouns", "cefr": "A1", "topics": ["greetings", "family"], "sentences": 8,
+      "words": ["我", "你", "他", "她", "我们", "你们", "他们", "人", "朋友", "老师", "学生", "名字"] },
+    { "id": "numbers", "name": "Numbers", "cefr": "A1", "topics": ["shopping", "time"], "sentences": 8,
+      "words": ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十", "两", "几", "多少", "百"] },
+    { "id": "family", "name": "Family", "cefr": "A1", "topics": ["family"], "sentences": 8,
+      "words": ["家", "爸爸", "妈妈", "哥哥", "姐姐", "弟弟", "妹妹", "儿子", "女儿", "孩子", "狗", "猫"] },
+    { "id": "food", "name": "Food & drink", "cefr": "A1", "topics": ["food", "travel"], "sentences": 8,
+      "words": ["吃", "喝", "水", "茶", "咖啡", "米饭", "菜", "饭", "苹果", "饿", "好吃", "面包"] },
+    { "id": "time", "name": "Time & days", "cefr": "A1", "topics": ["time"], "sentences": 8,
+      "words": ["今天", "明天", "昨天", "现在", "时候", "点|dian3", "年", "月", "星期", "早上", "晚上", "时间"] },
+    { "id": "places", "name": "Places & travel", "cefr": "A1", "topics": ["travel"], "sentences": 8,
+      "words": ["中国", "北京", "学校", "商店", "医院", "去", "来", "哪儿", "这儿", "车", "飞机", "火车"] },
+    { "id": "verbs", "name": "Everyday verbs", "cefr": "A1", "topics": ["school", "media"], "sentences": 8,
+      "words": ["有", "看", "听", "说", "读", "写", "做", "买", "想", "喜欢", "爱", "知道", "会", "能"] },
+    { "id": "questions", "name": "Asking questions", "cefr": "A1", "topics": ["greetings", "travel"], "sentences": 8,
+      "words": ["什么", "谁", "哪", "为什么", "怎么", "呢", "怎么样", "哪里"] },
+    { "id": "describing", "name": "Describing things", "cefr": "A1", "topics": ["feelings", "weather", "shopping"], "sentences": 8,
+      "words": ["大", "小", "多", "少", "冷", "热", "高兴", "漂亮", "贵", "很", "太", "累"] }
+  ]
+}

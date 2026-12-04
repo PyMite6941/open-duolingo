@@ -1,0 +1,162 @@
+@skill strings | String and &str | A1
+@ref rust-book | Storing UTF-8 Encoded Text with Strings | https://doc.rust-lang.org/book/ch08-02-strings.html
+
+=== predict rs-str-len
+explain: len() counts bytes, not letters — é takes 2 bytes in UTF-8.
+wrong: 5 | 4 | 7
+---
+let s = "héllo";
+println!("{}", s.len());
+
+=== predict rs-chars-count
+explain: chars().count() counts characters, so é counts once.
+wrong: 6 | 4 | 1
+---
+println!("{}", "héllo".chars().count());
+
+=== predict rs-push-str
+explain: push_str adds text to the end of a String.
+wrong: foo | foo bar | bar
+---
+let mut s = String::from("foo");
+s.push_str("bar");
+println!("{s}");
+
+=== predict rs-push
+explain: push adds one char to the end.
+wrong: ab | cab | abc c
+---
+let mut s = String::from("ab");
+s.push('c');
+println!("{s}");
+
+=== predict rs-format
+explain: format! works like println! but returns the String.
+wrong: a1 | {}-{} | "a"-1
+---
+let s = format!("{}-{}", "a", 1);
+println!("{s}");
+
+=== predict rs-concat
+explain: String + &str joins them (and moves the left String).
+wrong: Hi | , you | Hi , you
+---
+let a = String::from("Hi");
+let b = a + ", you";
+println!("{b}");
+
+=== predict rs-upper
+explain: to_uppercase() returns a new String in capitals.
+wrong: Rust | rust | RUst
+---
+println!("{}", "rust".to_uppercase());
+
+=== predict rs-trim
+explain: trim() removes spaces at both ends.
+wrong: [  hi  ] | [hi  ] | [  hi]
+---
+println!("[{}]", "  hi  ".trim());
+
+=== predict rs-split
+explain: split(',') yields the pieces; {:?} prints a Vec of &str with quotes.
+wrong: [a, b, c] | a b c | ["a,b,c"]
+---
+let v: Vec<&str> = "a,b,c".split(',').collect();
+println!("{:?}", v);
+
+=== predict rs-slice
+explain: &s[1..3] takes bytes 1 and 2 (the end is not included).
+wrong: ell | he | hel
+---
+let s = "hello";
+println!("{}", &s[1..3]);
+
+=== predict rs-contains
+explain: contains() checks for a substring.
+wrong: false | 3 | pot
+---
+println!("{}", "teapot".contains("pot"));
+
+=== predict rs-replace
+explain: replace() changes every match.
+wrong: a+b-c | a-b-c | abc
+---
+println!("{}", "a-b-c".replace("-", "+"));
+
+=== predict rs-debug-str
+explain: {:?} prints a string with its quotes.
+wrong: hi | 'hi' | Some("hi")
+---
+println!("{:?}", "hi");
+
+=== predict rs-parse
+explain: parse() turns text into a number (here an i32).
+wrong: 421 | 42 | "43"
+---
+let n: i32 = "42".parse().unwrap();
+println!("{}", n + 1);
+
+=== predict rs-rev
+explain: chars().rev() walks the characters backwards; collect() builds a String.
+wrong: abc | cab | ['c', 'b', 'a']
+---
+let r: String = "abc".chars().rev().collect();
+println!("{r}");
+
+=== fill rs-fill-from
+task: Make an owned String from a literal.
+answer: from
+wrong: new | of | str
+expect: hi
+---
+let s = String::___("hi");
+println!("{s}");
+
+=== fill rs-fill-trim
+task: Remove the spaces around the text.
+answer: trim
+wrong: strip | chomp | clean
+expect: [ok]
+---
+println!("[{}]", "  ok ".___());
+
+=== order rs-order-greet
+task: Build a greeting for Ada and print it.
+expect: Hello, Ada!
+---
+let name = "Ada";
+let greeting = format!("Hello, {name}!");
+println!("{greeting}");
+
+=== bug rs-bug-str-push
+task: This should print hi!
+expect: hi!
+bug: 1
+fix: let mut s = String::from("hi");
+why: A "literal" is a borrowed &str that can't grow; String::from makes an owned String (and it must be mut).
+---
+let s = "hi";
+s.push_str("!");
+println!("{s}");
+
+=== bug rs-bug-index-str
+task: This should print the first letter, h.
+expect: h
+bug: 2
+fix: println!("{}", s.chars().next().unwrap());
+why: Rust strings can't be indexed by position; take characters with .chars().
+---
+let s = String::from("hey");
+println!("{}", s[0]);
+
+=== write rs-write-shout
+task: Write fn shout(s: &str) -> String that returns s in capitals followed by "!".
+starter: fn shout(s: &str) -> String {\n    \n}
+accept: fn shout(s: &str) -> String { format!("{}!", s.to_uppercase()) } || fn shout(s: &str) -> String { return s.to_uppercase() + "!"; }
+---
+fn shout(s: &str) -> String {
+    s.to_uppercase() + "!"
+}
+--- tests
+assert_eq!(shout("hi"), "HI!");
+assert_eq!(shout(""), "!");

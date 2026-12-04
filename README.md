@@ -1,72 +1,111 @@
-# Multi-Language Learning OS
+# language-study
 
-Lightweight study system: **one primary language** (learning, 70–80% of effort) + **maintenance mode** for everything else (e.g. maintain French while learning Mandarin). Two interfaces share the **same data store at `/data/`**: a Node.js web app and a Python CLI (`tux.py`).
+Open-source, self-hostable language learning with **adaptive daily sessions** over **openly licensed, per-item-cited content**. Web UI and a terminal client (`tux`) share one engine.
 
-## Structure
+- **25 languages ↔ English, both directions** — Europe, Asia, Africa, the Americas. Learn Mandarin from English or English from Mandarin.
+- **Mandarin ↔ English deep course** — 10 skills, ~200 items: CC-CEDICT words with pinyin plus Tatoeba example sentences.
+- **Personalised** — placement test, per-skill ability model, FSRS spaced repetition, a 70/20/10 review/new/weak mix sized to your daily minutes, and exercise types chosen to keep you at ~82% success.
+- **Honest** — every item links to its source; the Progress screen shows whether personalisation is actually working (success vs target, retention, time to mastery).
+- **No lock-in** — content is JSON in the repo, progress is one local file, no accounts, no paid APIs.
 
-| Path | Purpose |
-|------|---------|
-| `src/server.js` | Node.js/Express web server (REST API + static UI) |
-| `src/public/` | Web UI: `index.html`, `style.css`, `app.js` |
-| `tux.py` | Python CLI / optional local API server (shares `/data/store.json`) |
-| `data/` | Shared persistent store (`store.json`) — created on first run, gitignored |
-| `templates/` | Copy-paste spec deliverables (4-week plan, dashboard, SRS schema, palace protocol, weekly review, maintenance rules, first 7 days) |
-| `docs/` | GitHub Pages landing page |
-| `install.sh` | One-time setup (Node check + `npm install`) |
-| `run.sh` | Start the web server (`http://localhost:3000`) |
+## Run it
 
-## Quick start (under 60 minutes)
+Requires Node ≥ 18 and Python 3.
 
 ```bash
-# 1. Install (requires Node.js >= 18)
-./install.sh
-
-# 2. Run the web app
-./run.sh
-# open http://localhost:3000
+./install.sh        # once
+./run.sh            # web UI → http://localhost:3000
+./run.sh tux        # same lessons in the terminal
 ```
 
-Or use the Python CLI (same `/data/store.json`):
+Windows without bash: `npm install`, then `python src/run.py`.
+
+## Terminal client
 
 ```bash
-python tux.py add-language Mandarin --mode primary --minutes 45
-python tux.py add-language French --mode maintenance --minutes 15
-python tux.py log --lang <id> --type srs --minutes 20 --energy 4
-python tux.py dashboard
-python tux.py weekly
-python tux.py export   # backup store.json
+python src/tux.py                         # menu
+python src/tux.py courses --from eng
+python src/tux.py enroll cmn_from_eng --goal travel --minutes 10 --interests food,travel
+python src/tux.py learn
+python src/tux.py progress | report | metrics
+python src/tux.py content import my-items.csv --pair cmn-eng
+python src/tux.py content review --pair cmn-eng
 ```
 
-## Example: learn Mandarin, maintain French
+`tux` starts the server in the background if it isn't running.
 
-- **Mandarin (primary):** 30–40 min/day — SRS + graded-reader input + speaking/writing output
-- **French (maintenance):** 10–15 min/day — due SRS cards only + one input task
-- **Memory palace:** Mandarin tones/characters only (discrete items)
-- **Weekly review:** keep / reduce / pause / drop per language
+## Typing other writing systems
 
-## Data & backup
+Every answer box works on any keyboard — no OS input method needed:
 
-All data lives in `/data/store.json` — the one shared spot for both the Node.js web app and the Python CLI. The `data/` directory is created on first run and is gitignored so your personal study data is never committed.
+| Language | How you type |
+|---|---|
+| Russian, Ukrainian | phonetic (`privet` → привет) or the ЙЦУКЕН layout |
+| Greek | Greek layout, `;` before a vowel for the accent, final ς automatic |
+| Hindi, Bengali | phonetic plus word suggestions (`bolte` → बोलते) |
+| Korean | 2-set (dubeolsik) — jamo compose into syllables |
+| Japanese | romaji → かな, then pick 漢字 |
+| Mandarin | pinyin → pick 汉字 (pinyin answers are accepted too) |
+| Vietnamese | Telex (`vieetj` → việt) |
+| Arabic, Persian, Thai | standard layouts |
 
-Export from the web UI Settings or via `python tux.py export`. Re-import to move between devices.
+There's an on-screen keyboard (⌨) for each, and an accent row for Latin-script languages. "How to type" under the box lists the keys. The choice is saved per language; "System keyboard" turns it off.
 
-## Git
+Answers also forgive the usual variants (हिन्दी = हिंदी, hoà = hòa, Arabic vowel marks optional). Missing accents and answers written in Latin letters (`privet`) are accepted but scheduled like a typo, so learning the script still pays off. In `tux`, Latin input is converted for you and shown for confirmation.
 
-```bash
-git add .
-git commit -m "Multi-Language Learning OS: Node.js web app + Python CLI, shared /data/ store"
-git remote add origin git@github.com:YOU/multi-language-learning-os.git
-git push -u origin master
-```
+The rules live in `src/engine/ime.js`, which is shared by the server and the browser. The pickers' dictionaries (`content/ime/`) come from `python tools/build_ime.py`.
 
-> SSH/HTTPS push is blocked on this machine per your environment notes. Create the GitHub repo and push from a machine with auth (PAT over HTTPS or SSH key).
+## Programming courses
 
-## Acceptance criteria
+Python, JavaScript and Rust are taught from scratch, with the same adaptive engine (placement, FSRS reviews, weak-spot practice). Five kinds of exercise:
 
-- [ ] Set up in under 60 minutes — `./install.sh` then `./run.sh`
-- [ ] Every day has a clear default task — dashboard time blocks + 7-day plan
-- [ ] Distinguishes primary vs maintenance languages — mode chip on every language
-- [ ] Memory palaces only where appropriate — discrete items only, with stop rules
-- [ ] Includes input, output, and retrieval — log types cover SRS/input/output/palace
-- [ ] Explicit rules for dropping or pausing a language — weekly review scorecard
-- [ ] One shared data store — Node.js web app and Python CLI both use `/data/store.json`
+| Exercise | You… |
+|---|---|
+| Predict the output | pick or type what the program prints |
+| Fill the blank | choose the missing keyword or operator |
+| Order the lines | arrange shuffled lines into a working program |
+| Spot the bug | pick the broken line, then see the fix and why |
+| Write the code | solve a plain-English task in an editor, with Run and the tests visible |
+
+Code runs **in your browser only**, inside a Web Worker. Nothing is executed on the server.
+
+| Language | Runtime | Write-the-code is checked by |
+|---|---|---|
+| JavaScript | the browser's own engine | running the tests |
+| Python | [Pyodide](https://pyodide.org) (~10 MB, downloaded the first time you press Run) | running the tests |
+| Rust | none yet | comparing with the reference answers. A different correct solution may be marked wrong, and the feedback says so |
+
+In `tux`, write-the-code is checked against the reference answers.
+
+Every snippet was run with the real toolchain at build time (python, node, rustc), so outputs, bugs and fixes are verified rather than hand-typed. Items are written in `content/code-src/<language>/*.txt`, and `python tools/build_code.py python javascript rust` rebuilds `content/pairs/<language>-eng.json`. The file format is documented at the top of `tools/build_code.py`.
+
+## Layout
+
+| Path | What |
+|---|---|
+| `content/` | **content DB** — languages, sources, curricula, `pairs/*.json` (committed) |
+| `data/learner.json` | **learner DB** — profiles, progress, attempt log (gitignored, created on first run) |
+| `src/engine/` | learner model, FSRS, session generator, placement, grading, gamification, reports |
+| `src/server.js` | JSON API |
+| `src/public/` | web UI |
+| `src/tux.py` | terminal UI |
+| `tools/build_content.py` | builds `content/pairs/` from Tatoeba + CC-CEDICT |
+| `tools/build_ime.py` | builds the typing dictionaries in `content/ime/` |
+| `tools/build_code.py` | builds and verifies the programming courses from `content/code-src/` |
+| `test/` | `npm test` |
+| `docs/` | PRD, architecture, schema, API, algorithm, evaluation, content guide, plan |
+
+## Content & licenses
+
+- Sentences: [Tatoeba](https://tatoeba.org), **CC BY 2.0 FR** — each item links to its sentence and names its contributor.
+- Mandarin words, pinyin, segmentation: [CC-CEDICT](https://cc-cedict.org), **CC BY-SA 4.0**.
+- Japanese typing dictionary: [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) (EDRDG) via jmdict-simplified, **CC BY-SA 4.0**.
+- Programming exercises: written for this project, **CC BY-SA 4.0**. Each cites the reference page it teaches from: [Python docs](https://docs.python.org/3/tutorial/), [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript), or [The Rust Programming Language](https://doc.rust-lang.org/book/).
+- Python in the browser: [Pyodide](https://pyodide.org), MPL-2.0, loaded from jsDelivr on demand.
+- Code: MIT.
+
+Rebuild content from the sources: `python tools/build_content.py --all` (downloads are cached in `.cache/`). See [docs/CONTENT.md](docs/CONTENT.md) to author, import and review items.
+
+## Docs
+
+[PRD](docs/PRD.md) · [Architecture](docs/ARCHITECTURE.md) · [Schema](docs/SCHEMA.md) · [API](docs/API.md) · [Algorithm](docs/ALGORITHM.md) · [Evaluation](docs/EVALUATION.md) · [Content guide](docs/CONTENT.md) · [Plan & backlog](docs/PLAN.md)

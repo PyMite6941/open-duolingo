@@ -1,0 +1,144 @@
+@skill arrays | Arrays | A2
+@ref mdn | Array | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array
+
+=== predict js-push
+explain: push() adds to the end and the array changes in place.
+wrong: [ 4, 1, 2, 3 ] | [ 1, 2, 3 ] | 4
+---
+const xs = [1, 2, 3];
+xs.push(4);
+console.log(xs);
+
+=== predict js-push-returns
+explain: push() returns the NEW LENGTH, not the array.
+wrong: [ 1, 2 ] | 2 | undefined
+---
+const xs = [1];
+console.log(xs.push(2) + 1);
+
+=== predict js-arr-length
+explain: .length counts items.
+wrong: 2 | 4 | 9
+---
+console.log([3, 1, 4].length);
+
+=== predict js-pop
+explain: pop() removes and returns the last item.
+wrong: 1 | [ 1, 2 ] | 2
+---
+console.log([1, 2, 3].pop());
+
+=== predict js-out-of-range
+explain: Reading past the end gives undefined (no error).
+wrong: 30 | null | error
+---
+const xs = [10, 20, 30];
+console.log(xs[3]);
+
+=== predict js-sort-numbers
+explain: sort() compares as TEXT by default, so "10" comes before "9".
+wrong: [ 1, 9, 10 ] | [ 10, 9, 1 ] | [ 9, 10, 1 ]
+---
+console.log([10, 9, 1].sort());
+
+=== predict js-sort-compare
+explain: A compare function (a, b) => a - b sorts numbers properly.
+wrong: [ 1, 10, 9 ] | [ 10, 9, 1 ] | [ 9, 10, 1 ]
+---
+console.log([10, 9, 1].sort((a, b) => a - b));
+
+=== predict js-alias
+explain: b = a makes b point at the same array.
+wrong: [ 1, 2 ] | [ 1, 99 ] | [ 99 ]
+---
+const a = [1, 2];
+const b = a;
+b[0] = 99;
+console.log(a);
+
+=== predict js-spread-copy
+explain: [...a] makes a new array, so a is untouched.
+wrong: [ 99, 2 ] | [ 1, 99 ] | [ 99 ]
+ref: mdn | Spread syntax | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax
+---
+const a = [1, 2];
+const b = [...a];
+b[0] = 99;
+console.log(a);
+
+=== predict js-includes-arr
+explain: includes() checks for a value in the array.
+wrong: false | 2 | 1
+---
+console.log([1, 2, 3].includes(3));
+
+=== predict js-join
+explain: join("-") puts "-" between the items.
+wrong: -a-b-c- | abc | a,b,c
+---
+console.log(["a", "b", "c"].join("-"));
+
+=== predict js-slice-arr
+explain: slice(0, 2) copies the items before index 2.
+wrong: [ 10, 20, 30 ] | [ 30, 40 ] | [ 20, 30 ]
+---
+console.log([10, 20, 30, 40].slice(0, 2));
+
+=== fill js-fill-push
+task: Add "pear" to the end.
+answer: push
+wrong: append | add | insert
+expect: [ 'apple', 'pear' ]
+---
+const fruit = ["apple"];
+fruit.___("pear");
+console.log(fruit);
+
+=== fill js-fill-indexof
+task: Find the position of "b".
+answer: indexOf
+wrong: find | position | search
+expect: 1
+---
+console.log(["a", "b", "c"].___("b"));
+
+=== order js-order-cart
+task: Start an empty array, add two items, and print how many there are.
+expect: 2
+---
+const cart = [];
+cart.push("milk");
+cart.push("bread");
+console.log(cart.length);
+
+=== bug js-bug-last-index
+task: This should print the last item, 30.
+expect: 30
+bug: 2
+fix: console.log(xs[xs.length - 1]);
+why: The last index is length - 1; xs[xs.length] is past the end (undefined).
+---
+const xs = [10, 20, 30];
+console.log(xs[xs.length]);
+
+=== bug js-bug-sort-numbers
+task: This should print [ 2, 10, 33 ].
+expect: [ 2, 10, 33 ]
+bug: 2
+fix: console.log(nums.sort((a, b) => a - b));
+why: Without a compare function, sort() orders numbers as strings.
+---
+const nums = [33, 2, 10];
+console.log(nums.sort());
+
+=== write js-write-average
+task: Write average(xs) that returns the mean of a non-empty array of numbers.
+---
+function average(xs) {
+  let sum = 0;
+  for (const x of xs) sum += x;
+  return sum / xs.length;
+}
+--- tests
+if (average([2, 4]) !== 3) throw new Error("average([2, 4]) should be 3");
+if (average([5]) !== 5) throw new Error("average([5]) should be 5");

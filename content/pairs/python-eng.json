@@ -1,0 +1,7041 @@
+{
+ "schemaVersion": 1,
+ "pair": [
+  "python",
+  "eng"
+ ],
+ "title": "python (programming)",
+ "mode": "code",
+ "generatedAt": "2026-12-01T11:03:08+00:00",
+ "generator": "tools/build_code.py",
+ "sources": [
+  "python-docs"
+ ],
+ "stats": {
+  "items": 179,
+  "byKind": {
+   "predict": 108,
+   "fill": 21,
+   "order": 11,
+   "bug": 20,
+   "write": 19
+  }
+ },
+ "skills": [
+  {
+   "id": "basics",
+   "name": "First steps: print, numbers, variables",
+   "cefr": "A1",
+   "order": 0,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "18 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "strings",
+   "name": "Text (strings)",
+   "cefr": "A1",
+   "order": 1,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "18 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "conditions",
+   "name": "Decisions: if, elif, else",
+   "cefr": "A1",
+   "order": 2,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "17 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "loops",
+   "name": "Loops: for, while, range",
+   "cefr": "A2",
+   "order": 3,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "19 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "lists",
+   "name": "Lists",
+   "cefr": "A2",
+   "order": 4,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "19 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "dicts",
+   "name": "Dictionaries, sets and tuples",
+   "cefr": "A2",
+   "order": 5,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "19 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "functions",
+   "name": "Functions",
+   "cefr": "B1",
+   "order": 6,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "18 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "comprehensions",
+   "name": "Comprehensions and built-ins",
+   "cefr": "B1",
+   "order": 7,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "18 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "errors",
+   "name": "Errors and exceptions",
+   "cefr": "B1",
+   "order": 8,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "16 exercises: bug, fill, order, predict, write."
+  },
+  {
+   "id": "classes",
+   "name": "Classes and objects",
+   "cefr": "B2",
+   "order": 9,
+   "cefrEstimated": true,
+   "topics": [],
+   "description": "17 exercises: bug, fill, order, predict, write."
+  }
+ ],
+ "lessons": [
+  {
+   "id": "basics-1",
+   "skill": "basics",
+   "title": "First steps: print, numbers, variables 1",
+   "order": 1,
+   "items": [
+    "py-print-hello",
+    "py-precedence",
+    "py-parens",
+    "py-true-division",
+    "py-floor-division",
+    "py-modulo",
+    "py-power",
+    "py-variables"
+   ]
+  },
+  {
+   "id": "basics-2",
+   "skill": "basics",
+   "title": "First steps: print, numbers, variables 2",
+   "order": 2,
+   "items": [
+    "py-augmented",
+    "py-print-many",
+    "py-print-sep",
+    "py-fill-print",
+    "py-fill-floor",
+    "py-fill-type",
+    "py-order-swap",
+    "py-bug-name"
+   ]
+  },
+  {
+   "id": "basics-3",
+   "skill": "basics",
+   "title": "First steps: print, numbers, variables 3",
+   "order": 3,
+   "items": [
+    "py-bug-string-number",
+    "py-write-minutes"
+   ]
+  },
+  {
+   "id": "strings-1",
+   "skill": "strings",
+   "title": "Text (strings) 1",
+   "order": 4,
+   "items": [
+    "py-str-concat",
+    "py-str-repeat",
+    "py-str-len",
+    "py-str-index",
+    "py-str-negative",
+    "py-str-slice",
+    "py-str-upper",
+    "py-fstring"
+   ]
+  },
+  {
+   "id": "strings-2",
+   "skill": "strings",
+   "title": "Text (strings) 2",
+   "order": 5,
+   "items": [
+    "py-fstring-expr",
+    "py-str-split",
+    "py-str-join",
+    "py-str-in",
+    "py-fill-strip",
+    "py-fill-replace",
+    "py-order-greet",
+    "py-bug-immutable"
+   ]
+  },
+  {
+   "id": "strings-3",
+   "skill": "strings",
+   "title": "Text (strings) 3",
+   "order": 6,
+   "items": [
+    "py-bug-str-int",
+    "py-write-shout"
+   ]
+  },
+  {
+   "id": "conditions-1",
+   "skill": "conditions",
+   "title": "Decisions: if, elif, else 1",
+   "order": 7,
+   "items": [
+    "py-if-basic",
+    "py-if-else",
+    "py-elif",
+    "py-compare-eq",
+    "py-and",
+    "py-or",
+    "py-not",
+    "py-chained"
+   ]
+  },
+  {
+   "id": "conditions-2",
+   "skill": "conditions",
+   "title": "Decisions: if, elif, else 2",
+   "order": 8,
+   "items": [
+    "py-truthy",
+    "py-ternary",
+    "py-fill-elif",
+    "py-fill-ne",
+    "py-order-grade",
+    "py-bug-assign-in-if",
+    "py-bug-indent",
+    "py-write-sign"
+   ]
+  },
+  {
+   "id": "conditions-3",
+   "skill": "conditions",
+   "title": "Decisions: if, elif, else 3",
+   "order": 9,
+   "items": [
+    "py-write-max2"
+   ]
+  },
+  {
+   "id": "loops-1",
+   "skill": "loops",
+   "title": "Loops: for, while, range 1",
+   "order": 10,
+   "items": [
+    "py-for-range",
+    "py-range-start",
+    "py-range-step",
+    "py-for-string",
+    "py-sum-loop",
+    "py-while",
+    "py-break",
+    "py-continue"
+   ]
+  },
+  {
+   "id": "loops-2",
+   "skill": "loops",
+   "title": "Loops: for, while, range 2",
+   "order": 11,
+   "items": [
+    "py-enumerate",
+    "py-nested-loop",
+    "py-for-else",
+    "py-fill-range",
+    "py-fill-break",
+    "py-order-countdown",
+    "py-order-evens",
+    "py-bug-while-bound"
+   ]
+  },
+  {
+   "id": "loops-3",
+   "skill": "loops",
+   "title": "Loops: for, while, range 3",
+   "order": 12,
+   "items": [
+    "py-bug-range-off-by-one",
+    "py-write-factorial",
+    "py-write-count-vowels"
+   ]
+  },
+  {
+   "id": "lists-1",
+   "skill": "lists",
+   "title": "Lists 1",
+   "order": 13,
+   "items": [
+    "py-list-append",
+    "py-list-len",
+    "py-list-index",
+    "py-list-slice",
+    "py-list-reverse-slice",
+    "py-list-pop",
+    "py-list-sorted",
+    "py-list-alias"
+   ]
+  },
+  {
+   "id": "lists-2",
+   "skill": "lists",
+   "title": "Lists 2",
+   "order": 14,
+   "items": [
+    "py-list-copy",
+    "py-list-in",
+    "py-list-sum-max",
+    "py-list-plus",
+    "py-fill-append",
+    "py-fill-sort",
+    "py-order-shopping",
+    "py-bug-index-error"
+   ]
+  },
+  {
+   "id": "lists-3",
+   "skill": "lists",
+   "title": "Lists 3",
+   "order": 15,
+   "items": [
+    "py-bug-sort-returns-none",
+    "py-write-average",
+    "py-write-last-n"
+   ]
+  },
+  {
+   "id": "dicts-1",
+   "skill": "dicts",
+   "title": "Dictionaries, sets and tuples 1",
+   "order": 16,
+   "items": [
+    "py-dict-get",
+    "py-dict-set",
+    "py-dict-get-default",
+    "py-dict-len",
+    "py-dict-loop",
+    "py-dict-in",
+    "py-dict-overwrite",
+    "py-set-dedupe"
+   ]
+  },
+  {
+   "id": "dicts-2",
+   "skill": "dicts",
+   "title": "Dictionaries, sets and tuples 2",
+   "order": 17,
+   "items": [
+    "py-set-ops",
+    "py-tuple-unpack",
+    "py-swap",
+    "py-tuple-one",
+    "py-fill-items",
+    "py-fill-keys",
+    "py-order-count-words",
+    "py-bug-keyerror"
+   ]
+  },
+  {
+   "id": "dicts-3",
+   "skill": "dicts",
+   "title": "Dictionaries, sets and tuples 3",
+   "order": 18,
+   "items": [
+    "py-bug-tuple-assign",
+    "py-write-invert",
+    "py-write-unique"
+   ]
+  },
+  {
+   "id": "functions-1",
+   "skill": "functions",
+   "title": "Functions 1",
+   "order": 19,
+   "items": [
+    "py-fn-return",
+    "py-fn-no-return",
+    "py-fn-default",
+    "py-fn-keyword",
+    "py-fn-scope",
+    "py-fn-args",
+    "py-fn-kwargs",
+    "py-lambda"
+   ]
+  },
+  {
+   "id": "functions-2",
+   "skill": "functions",
+   "title": "Functions 2",
+   "order": 20,
+   "items": [
+    "py-sort-key",
+    "py-fn-early-return",
+    "py-mutable-default",
+    "py-fill-def",
+    "py-fill-return",
+    "py-order-fn",
+    "py-bug-print-not-return",
+    "py-bug-missing-arg"
+   ]
+  },
+  {
+   "id": "functions-3",
+   "skill": "functions",
+   "title": "Functions 3",
+   "order": 21,
+   "items": [
+    "py-write-clamp",
+    "py-write-apply-twice"
+   ]
+  },
+  {
+   "id": "comprehensions-1",
+   "skill": "comprehensions",
+   "title": "Comprehensions and built-ins 1",
+   "order": 22,
+   "items": [
+    "py-comp-square",
+    "py-comp-filter",
+    "py-comp-dict",
+    "py-comp-set",
+    "py-zip",
+    "py-map",
+    "py-any-all",
+    "py-gen-sum"
+   ]
+  },
+  {
+   "id": "comprehensions-2",
+   "skill": "comprehensions",
+   "title": "Comprehensions and built-ins 2",
+   "order": 23,
+   "items": [
+    "py-nested-comp",
+    "py-min-key",
+    "py-reversed",
+    "py-fill-comp-if",
+    "py-fill-zip",
+    "py-order-upper-words",
+    "py-bug-comp-var",
+    "py-bug-map-not-list"
+   ]
+  },
+  {
+   "id": "comprehensions-3",
+   "skill": "comprehensions",
+   "title": "Comprehensions and built-ins 3",
+   "order": 24,
+   "items": [
+    "py-write-lengths",
+    "py-write-positives"
+   ]
+  },
+  {
+   "id": "errors-1",
+   "skill": "errors",
+   "title": "Errors and exceptions 1",
+   "order": 25,
+   "items": [
+    "py-try-except",
+    "py-try-int",
+    "py-finally",
+    "py-else-clause",
+    "py-raise",
+    "py-exc-order",
+    "py-exc-type",
+    "py-exc-after"
+   ]
+  },
+  {
+   "id": "errors-2",
+   "skill": "errors",
+   "title": "Errors and exceptions 2",
+   "order": 26,
+   "items": [
+    "py-fill-except",
+    "py-fill-raise",
+    "py-order-safe-int",
+    "py-bug-bare-name",
+    "py-bug-finally-indent",
+    "py-write-safe-div",
+    "py-write-parse",
+    "py-write-require"
+   ]
+  },
+  {
+   "id": "classes-1",
+   "skill": "classes",
+   "title": "Classes and objects 1",
+   "order": 27,
+   "items": [
+    "py-class-attr",
+    "py-class-method",
+    "py-class-separate",
+    "py-class-str",
+    "py-inherit",
+    "py-override",
+    "py-super",
+    "py-isinstance"
+   ]
+  },
+  {
+   "id": "classes-2",
+   "skill": "classes",
+   "title": "Classes and objects 2",
+   "order": 28,
+   "items": [
+    "py-class-variable",
+    "py-dataclass",
+    "py-fill-self",
+    "py-fill-init",
+    "py-order-class",
+    "py-bug-missing-self",
+    "py-bug-local-not-attr",
+    "py-write-rect"
+   ]
+  },
+  {
+   "id": "classes-3",
+   "skill": "classes",
+   "title": "Classes and objects 3",
+   "order": 29,
+   "items": [
+    "py-write-stack"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "py-print-hello",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(\"Hello\")",
+    "eng": "print() writes its argument, then a newline."
+   },
+   "code": {
+    "source": "print(\"Hello\")",
+    "output": "Hello",
+    "wrong": [
+     "\"Hello\"",
+     "print Hello",
+     "Hello\nHello"
+    ],
+    "explain": "print() writes its argument, then a newline."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-precedence",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(2 + 3 * 4)",
+    "eng": "* binds tighter than +, so 3 * 4 is worked out first."
+   },
+   "code": {
+    "source": "print(2 + 3 * 4)",
+    "output": "14",
+    "wrong": [
+     "20",
+     "9",
+     "24"
+    ],
+    "explain": "* binds tighter than +, so 3 * 4 is worked out first."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-parens",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print((2 + 3) * 4)",
+    "eng": "Brackets are worked out first."
+   },
+   "code": {
+    "source": "print((2 + 3) * 4)",
+    "output": "20",
+    "wrong": [
+     "14",
+     "11",
+     "24"
+    ],
+    "explain": "Brackets are worked out first."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-true-division",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(7 / 2)",
+    "eng": "/ always gives a float in Python 3, even when it divides evenly."
+   },
+   "code": {
+    "source": "print(7 / 2)",
+    "output": "3.5",
+    "wrong": [
+     "3",
+     "4"
+    ],
+    "explain": "/ always gives a float in Python 3, even when it divides evenly."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-floor-division",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(7 // 2)",
+    "eng": "// divides and rounds down to a whole number."
+   },
+   "code": {
+    "source": "print(7 // 2)",
+    "output": "3",
+    "wrong": [
+     "3.5",
+     "4",
+     "1"
+    ],
+    "explain": "// divides and rounds down to a whole number."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-modulo",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(7 % 2)",
+    "eng": "% gives the remainder after division: 7 = 2 * 3 + 1."
+   },
+   "code": {
+    "source": "print(7 % 2)",
+    "output": "1",
+    "wrong": [
+     "3",
+     "2",
+     "3.5"
+    ],
+    "explain": "% gives the remainder after division: 7 = 2 * 3 + 1."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-power",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(2 ** 3)",
+    "eng": "** is \"to the power of\": 2 * 2 * 2."
+   },
+   "code": {
+    "source": "print(2 ** 3)",
+    "output": "8",
+    "wrong": [
+     "6",
+     "5",
+     "9"
+    ],
+    "explain": "** is \"to the power of\": 2 * 2 * 2."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-variables",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "x = 5\nx = 10\nprint(x)",
+    "eng": "The second assignment replaces the value stored in x."
+   },
+   "code": {
+    "source": "x = 5\nx = 10\nprint(x)",
+    "output": "10",
+    "wrong": [
+     "5",
+     "15",
+     "x"
+    ],
+    "explain": "The second assignment replaces the value stored in x."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-augmented",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "x = 4\nx += 3\nprint(x)",
+    "eng": "x += 3 is short for x = x + 3."
+   },
+   "code": {
+    "source": "x = 4\nx += 3\nprint(x)",
+    "output": "7",
+    "wrong": [
+     "3",
+     "4",
+     "43"
+    ],
+    "explain": "x += 3 is short for x = x + 3."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-print-many",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(1, 2)",
+    "eng": "print() puts a space between its arguments."
+   },
+   "code": {
+    "source": "print(1, 2)",
+    "output": "1 2",
+    "wrong": [
+     "12",
+     "1,2",
+     "1\n2"
+    ],
+    "explain": "print() puts a space between its arguments."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-print-sep",
+   "kind": "predict",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(\"a\", \"b\", \"c\", sep=\"-\")",
+    "eng": "sep= replaces the space print() puts between arguments."
+   },
+   "code": {
+    "source": "print(\"a\", \"b\", \"c\", sep=\"-\")",
+    "output": "a-b-c",
+    "wrong": [
+     "a b c",
+     "abc",
+     "a,b,c,"
+    ],
+    "explain": "sep= replaces the space print() puts between arguments."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-fill-print",
+   "kind": "fill",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(\"Hi\")",
+    "eng": "Show the text Hi on the screen."
+   },
+   "code": {
+    "source": "___(\"Hi\")",
+    "answer": "print",
+    "accept": [
+     "print"
+    ],
+    "wrong": [
+     "echo",
+     "say",
+     "write"
+    ],
+    "output": "Hi"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "py-fill-floor",
+   "kind": "fill",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(9 // 2)",
+    "eng": "Divide 9 by 2 and keep only the whole-number part, so this prints 4."
+   },
+   "code": {
+    "source": "print(9 ___ 2)",
+    "answer": "//",
+    "accept": [
+     "//"
+    ],
+    "wrong": [
+     "/",
+     "%",
+     "**"
+    ],
+    "output": "4"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "py-fill-type",
+   "kind": "fill",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(type(42))",
+    "eng": "Print the type of the value (it prints <class 'int'>)."
+   },
+   "code": {
+    "source": "print(___(42))",
+    "answer": "type",
+    "accept": [
+     "type"
+    ],
+    "wrong": [
+     "kind",
+     "class",
+     "typeof"
+    ],
+    "output": "<class 'int'>"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "py-order-swap",
+   "kind": "order",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "a = 3\nb = 5\ntotal = a + b\nprint(total)",
+    "eng": "Store 3 in a, 5 in b, then print their sum (8)."
+   },
+   "code": {
+    "lines": [
+     "a = 3",
+     "b = 5",
+     "total = a + b",
+     "print(total)"
+    ],
+    "output": "8",
+    "alt": []
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.8
+  },
+  {
+   "id": "py-bug-name",
+   "kind": "bug",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "price = 5\nprint(price * 2)",
+    "eng": "This should print 10."
+   },
+   "code": {
+    "lines": [
+     "price = 5",
+     "print(Price * 2)"
+    ],
+    "bug": 2,
+    "fix": "print(price * 2)",
+    "why": "Python names are case-sensitive: Price and price are different variables.",
+    "expect": "10",
+    "actual": ""
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.6
+  },
+  {
+   "id": "py-bug-string-number",
+   "kind": "bug",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "a = 3\nprint(a + 4)",
+    "eng": "This should print 7."
+   },
+   "code": {
+    "lines": [
+     "a = \"3\"",
+     "print(a + 4)"
+    ],
+    "bug": 1,
+    "fix": "a = 3",
+    "why": "\"3\" in quotes is text, and text + a number is a TypeError.",
+    "expect": "7",
+    "actual": ""
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.6
+  },
+  {
+   "id": "py-write-minutes",
+   "kind": "write",
+   "skill": "basics",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "minutes = 3 * 60\nprint(minutes)",
+    "eng": "Store the number of minutes in 3 hours in a variable called minutes, then print it."
+   },
+   "code": {
+    "solution": "minutes = 3 * 60\nprint(minutes)",
+    "tests": "assert minutes == 180",
+    "starter": "",
+    "accept": [
+     "minutes = 3 * 60\nprint(minutes)"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1: Using Python as a calculator",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.4
+  },
+  {
+   "id": "py-str-concat",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(\"ab\" + \"cd\")",
+    "eng": "+ joins two strings into one, with no space added."
+   },
+   "code": {
+    "source": "print(\"ab\" + \"cd\")",
+    "output": "abcd",
+    "wrong": [
+     "ab cd",
+     "ab + cd"
+    ],
+    "explain": "+ joins two strings into one, with no space added."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-str-repeat",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(\"ha\" * 3)",
+    "eng": "A string times a number repeats it."
+   },
+   "code": {
+    "source": "print(\"ha\" * 3)",
+    "output": "hahaha",
+    "wrong": [
+     "ha3",
+     "ha ha ha",
+     "hahaha3"
+    ],
+    "explain": "A string times a number repeats it."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-str-len",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(len(\"hi you\"))",
+    "eng": "len() counts characters, and the space counts too."
+   },
+   "code": {
+    "source": "print(len(\"hi you\"))",
+    "output": "6",
+    "wrong": [
+     "4",
+     "5"
+    ],
+    "explain": "len() counts characters, and the space counts too."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-str-index",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "s = \"Python\"\nprint(s[1])",
+    "eng": "Indexes start at 0, so [1] is the second character."
+   },
+   "code": {
+    "source": "s = \"Python\"\nprint(s[1])",
+    "output": "y",
+    "wrong": [
+     "P",
+     "t",
+     "Py"
+    ],
+    "explain": "Indexes start at 0, so [1] is the second character."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-str-negative",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "s = \"Python\"\nprint(s[-1])",
+    "eng": "Negative indexes count from the end: [-1] is the last character."
+   },
+   "code": {
+    "source": "s = \"Python\"\nprint(s[-1])",
+    "output": "n",
+    "wrong": [
+     "P",
+     "o",
+     "-1"
+    ],
+    "explain": "Negative indexes count from the end: [-1] is the last character."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-str-slice",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "s = \"Python\"\nprint(s[1:4])",
+    "eng": "[1:4] takes positions 1, 2 and 3; the end position is left out."
+   },
+   "code": {
+    "source": "s = \"Python\"\nprint(s[1:4])",
+    "output": "yth",
+    "wrong": [
+     "ytho",
+     "Pyt",
+     "yth4"
+    ],
+    "explain": "[1:4] takes positions 1, 2 and 3; the end position is left out."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-str-upper",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(\"hello\".upper())",
+    "eng": ".upper() returns a new string in capitals."
+   },
+   "code": {
+    "source": "print(\"hello\".upper())",
+    "output": "HELLO",
+    "wrong": [
+     "hello",
+     "Hello",
+     "hELLO"
+    ],
+    "explain": ".upper() returns a new string in capitals."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-fstring",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "name = \"Ada\"\nprint(f\"Hi {name}\")",
+    "eng": "An f-string replaces {name} with the variable's value."
+   },
+   "code": {
+    "source": "name = \"Ada\"\nprint(f\"Hi {name}\")",
+    "output": "Hi Ada",
+    "wrong": [
+     "Hi {name}",
+     "Hi name",
+     "f\"Hi Ada\""
+    ],
+    "explain": "An f-string replaces {name} with the variable's value."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-fstring-expr",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(f\"2 + 3 = {2 + 3}\")",
+    "eng": "Any expression can go inside the braces of an f-string."
+   },
+   "code": {
+    "source": "print(f\"2 + 3 = {2 + 3}\")",
+    "output": "2 + 3 = 5",
+    "wrong": [
+     "2 + 3 = 2 + 3",
+     "{2 + 3}",
+     "2 + 3 = 23"
+    ],
+    "explain": "Any expression can go inside the braces of an f-string."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-str-split",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(\"a,b,c\".split(\",\"))",
+    "eng": ".split(\",\") cuts the string at every comma and gives a list."
+   },
+   "code": {
+    "source": "print(\"a,b,c\".split(\",\"))",
+    "output": "['a', 'b', 'c']",
+    "wrong": [
+     "a b c",
+     "('a', 'b', 'c')",
+     "['a,b,c']"
+    ],
+    "explain": ".split(\",\") cuts the string at every comma and gives a list."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-str-join",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(\"-\".join([\"a\", \"b\", \"c\"]))",
+    "eng": "\"-\".join(list) puts \"-\" between the items."
+   },
+   "code": {
+    "source": "print(\"-\".join([\"a\", \"b\", \"c\"]))",
+    "output": "a-b-c",
+    "wrong": [
+     "-a-b-c-",
+     "abc",
+     "a b c"
+    ],
+    "explain": "\"-\".join(list) puts \"-\" between the items."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-str-in",
+   "kind": "predict",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(\"cat\" in \"concatenate\")",
+    "eng": "in checks whether one string appears inside another."
+   },
+   "code": {
+    "source": "print(\"cat\" in \"concatenate\")",
+    "output": "True",
+    "wrong": [
+     "False",
+     "1",
+     "yes"
+    ],
+    "explain": "in checks whether one string appears inside another."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-fill-strip",
+   "kind": "fill",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "word = \"  hi  \"\nprint(\"[\" + word.strip() + \"]\")",
+    "eng": "Remove the spaces around the word so this prints [hi]."
+   },
+   "code": {
+    "source": "word = \"  hi  \"\nprint(\"[\" + word.___() + \"]\")",
+    "answer": "strip",
+    "accept": [
+     "strip"
+    ],
+    "wrong": [
+     "trim",
+     "cut",
+     "clean"
+    ],
+    "output": "[hi]"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "py-fill-replace",
+   "kind": "fill",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(\"cat\".replace(\"t\", \"r\"))",
+    "eng": "Turn \"cat\" into \"car\"."
+   },
+   "code": {
+    "source": "print(\"cat\".___(\"t\", \"r\"))",
+    "answer": "replace",
+    "accept": [
+     "replace"
+    ],
+    "wrong": [
+     "swap",
+     "change",
+     "sub"
+    ],
+    "output": "car"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "py-order-greet",
+   "kind": "order",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "greeting = \"Hello\"\nname = \"Ada\"\nmessage = f\"{greeting}, {name}!\"\nprint(message)",
+    "eng": "Ask nothing, just build \"Hello, Ada!\" from parts and print it."
+   },
+   "code": {
+    "lines": [
+     "greeting = \"Hello\"",
+     "name = \"Ada\"",
+     "message = f\"{greeting}, {name}!\"",
+     "print(message)"
+    ],
+    "output": "Hello, Ada!",
+    "alt": []
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.8
+  },
+  {
+   "id": "py-bug-immutable",
+   "kind": "bug",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "word = \"Hello\"\nword = \"J\" + word[1:]\nprint(word)",
+    "eng": "This should print Jello."
+   },
+   "code": {
+    "lines": [
+     "word = \"Hello\"",
+     "word[0] = \"J\"",
+     "print(word)"
+    ],
+    "bug": 2,
+    "fix": "word = \"J\" + word[1:]",
+    "why": "Strings can't be changed in place; build a new one instead.",
+    "expect": "Jello",
+    "actual": ""
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.6
+  },
+  {
+   "id": "py-bug-str-int",
+   "kind": "bug",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "age = 30\nprint(\"I am \" + str(age))",
+    "eng": "This should print: I am 30"
+   },
+   "code": {
+    "lines": [
+     "age = 30",
+     "print(\"I am \" + age)"
+    ],
+    "bug": 2,
+    "fix": "print(\"I am \" + str(age))",
+    "why": "Turn the number into text with str() before joining it to a string.",
+    "expect": "I am 30",
+    "actual": ""
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.6
+  },
+  {
+   "id": "py-write-shout",
+   "kind": "write",
+   "skill": "strings",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def shout(s):\n    return s.upper() + \"!\"",
+    "eng": "Write a function shout(s) that returns s in capitals with \"!\" on the end, so shout(\"hi\") is \"HI!\"."
+   },
+   "code": {
+    "solution": "def shout(s):\n    return s.upper() + \"!\"",
+    "tests": "assert shout(\"hi\") == \"HI!\"\nassert shout(\"\") == \"!\"",
+    "starter": "",
+    "accept": [
+     "def shout(s):\n    return s.upper() + \"!\""
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 3.1.2: Text",
+      "url": "https://docs.python.org/3/tutorial/introduction.html#text"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.4
+  },
+  {
+   "id": "py-if-basic",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "x = 7\nif x > 5:\n    print(\"big\")",
+    "eng": "7 > 5 is True, so the indented line runs."
+   },
+   "code": {
+    "source": "x = 7\nif x > 5:\n    print(\"big\")",
+    "output": "big",
+    "wrong": [
+     "small",
+     "big\nsmall",
+     "(nothing)"
+    ],
+    "explain": "7 > 5 is True, so the indented line runs."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-if-else",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "x = 3\nif x > 5:\n    print(\"big\")\nelse:\n    print(\"small\")",
+    "eng": "3 > 5 is False, so the else branch runs."
+   },
+   "code": {
+    "source": "x = 3\nif x > 5:\n    print(\"big\")\nelse:\n    print(\"small\")",
+    "output": "small",
+    "wrong": [
+     "big",
+     "big\nsmall",
+     "False"
+    ],
+    "explain": "3 > 5 is False, so the else branch runs."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-elif",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "n = 15\nif n >= 10:\n    print(\"A\")\nelif n >= 5:\n    print(\"B\")\nelse:\n    print(\"C\")",
+    "eng": "Only the first true branch runs; 15 >= 10 is checked before 15 >= 5."
+   },
+   "code": {
+    "source": "n = 15\nif n >= 10:\n    print(\"A\")\nelif n >= 5:\n    print(\"B\")\nelse:\n    print(\"C\")",
+    "output": "A",
+    "wrong": [
+     "B",
+     "A\nB",
+     "C"
+    ],
+    "explain": "Only the first true branch runs; 15 >= 10 is checked before 15 >= 5."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-compare-eq",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(3 == 3.0)",
+    "eng": "== compares values; = would assign."
+   },
+   "code": {
+    "source": "print(3 == 3.0)",
+    "output": "True",
+    "wrong": [
+     "False",
+     "3",
+     "None"
+    ],
+    "explain": "== compares values; = would assign."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-and",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(True and False)",
+    "eng": "and is True only when both sides are True."
+   },
+   "code": {
+    "source": "print(True and False)",
+    "output": "False",
+    "wrong": [
+     "True",
+     "None",
+     "0"
+    ],
+    "explain": "and is True only when both sides are True."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-or",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(False or True)",
+    "eng": "or is True when at least one side is True."
+   },
+   "code": {
+    "source": "print(False or True)",
+    "output": "True",
+    "wrong": [
+     "False",
+     "None",
+     "1"
+    ],
+    "explain": "or is True when at least one side is True."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-not",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(not True)",
+    "eng": "not flips True and False."
+   },
+   "code": {
+    "source": "print(not True)",
+    "output": "False",
+    "wrong": [
+     "True",
+     "None",
+     "-1"
+    ],
+    "explain": "not flips True and False."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-chained",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "x = 5\nprint(1 < x < 10)",
+    "eng": "1 < x < 10 means 1 < x and x < 10."
+   },
+   "code": {
+    "source": "x = 5\nprint(1 < x < 10)",
+    "output": "True",
+    "wrong": [
+     "False",
+     "5",
+     "error"
+    ],
+    "explain": "1 < x < 10 means 1 < x and x < 10."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-truthy",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "name = \"\"\nif name:\n    print(\"full\")\nelse:\n    print(\"empty\")",
+    "eng": "Empty strings, 0, [] and None count as false in a condition."
+   },
+   "code": {
+    "source": "name = \"\"\nif name:\n    print(\"full\")\nelse:\n    print(\"empty\")",
+    "output": "empty",
+    "wrong": [
+     "full",
+     "(nothing)",
+     "False"
+    ],
+    "explain": "Empty strings, 0, [] and None count as false in a condition."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-ternary",
+   "kind": "predict",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "n = 7\nprint(\"even\" if n % 2 == 0 else \"odd\")",
+    "eng": "a if condition else b picks a when the condition is true."
+   },
+   "code": {
+    "source": "n = 7\nprint(\"even\" if n % 2 == 0 else \"odd\")",
+    "output": "odd",
+    "wrong": [
+     "even",
+     "7",
+     "odd even"
+    ],
+    "explain": "a if condition else b picks a when the condition is true."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.0
+  },
+  {
+   "id": "py-fill-elif",
+   "kind": "fill",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "n = 0\nif n > 0:\n    print(\"positive\")\nelif n == 0:\n    print(\"zero\")\nelse:\n    print(\"negative\")",
+    "eng": "Complete the second test so 0 prints zero."
+   },
+   "code": {
+    "source": "n = 0\nif n > 0:\n    print(\"positive\")\n___ n == 0:\n    print(\"zero\")\nelse:\n    print(\"negative\")",
+    "answer": "elif",
+    "accept": [
+     "elif"
+    ],
+    "wrong": [
+     "else if",
+     "elseif",
+     "if else"
+    ],
+    "output": "zero"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "py-fill-ne",
+   "kind": "fill",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(3 != 4)",
+    "eng": "Print True when the two values are different."
+   },
+   "code": {
+    "source": "print(3 ___ 4)",
+    "answer": "!=",
+    "accept": [
+     "!="
+    ],
+    "wrong": [
+     "<>",
+     "=!",
+     "=="
+    ],
+    "output": "True"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -2.3
+  },
+  {
+   "id": "py-order-grade",
+   "kind": "order",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "score = 72\nif score >= 50:\n    print(\"pass\")\nelse:\n    print(\"fail\")",
+    "eng": "Print pass when the score is 50 or more, otherwise fail. (Score is 72.)"
+   },
+   "code": {
+    "lines": [
+     "score = 72",
+     "if score >= 50:",
+     "    print(\"pass\")",
+     "else:",
+     "    print(\"fail\")"
+    ],
+    "output": "pass",
+    "alt": []
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.8
+  },
+  {
+   "id": "py-bug-assign-in-if",
+   "kind": "bug",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "x = 3\nif x == 3:\n    print(\"match\")",
+    "eng": "This should print match."
+   },
+   "code": {
+    "lines": [
+     "x = 3",
+     "if x = 3:",
+     "    print(\"match\")"
+    ],
+    "bug": 2,
+    "fix": "if x == 3:",
+    "why": "= assigns a value; == compares. Inside if you need ==.",
+    "expect": "match",
+    "actual": ""
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.6
+  },
+  {
+   "id": "py-bug-indent",
+   "kind": "bug",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "x = 0\nif x > 0:\n    print(\"positive\")\nprint(\"done\")",
+    "eng": "This should print only \"done\" (x is 0)."
+   },
+   "code": {
+    "lines": [
+     "x = 0",
+     "if x > 0:",
+     "print(\"positive\")",
+     "print(\"done\")"
+    ],
+    "bug": 3,
+    "fix": "    print(\"positive\")",
+    "why": "Indentation decides what belongs to the if; the print must be indented to sit inside it.",
+    "expect": "done",
+    "actual": ""
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.6
+  },
+  {
+   "id": "py-write-sign",
+   "kind": "write",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def sign(n):\n    if n > 0:\n        return \"positive\"\n    elif n < 0:\n        return \"negative\"\n    return \"zero\"",
+    "eng": "Write sign(n) that returns \"positive\", \"negative\" or \"zero\"."
+   },
+   "code": {
+    "solution": "def sign(n):\n    if n > 0:\n        return \"positive\"\n    elif n < 0:\n        return \"negative\"\n    return \"zero\"",
+    "tests": "assert sign(5) == \"positive\"\nassert sign(-2) == \"negative\"\nassert sign(0) == \"zero\"",
+    "starter": "",
+    "accept": [
+     "def sign(n):\n    if n > 0:\n        return \"positive\"\n    elif n < 0:\n        return \"negative\"\n    return \"zero\""
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.4
+  },
+  {
+   "id": "py-write-max2",
+   "kind": "write",
+   "skill": "conditions",
+   "cefr": "A1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def bigger(a, b):\n    return a if a > b else b",
+    "eng": "Write bigger(a, b) that returns the larger of two numbers, without using max()."
+   },
+   "code": {
+    "solution": "def bigger(a, b):\n    return a if a > b else b",
+    "tests": "assert bigger(3, 9) == 9\nassert bigger(9, 3) == 9\nassert bigger(-1, -5) == -1",
+    "starter": "",
+    "accept": [
+     "def bigger(a, b):\n    return a if a > b else b"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.1: if statements",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.4
+  },
+  {
+   "id": "py-for-range",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "for i in range(3):\n    print(i)",
+    "eng": "range(3) gives 0, 1, 2 — it stops before 3."
+   },
+   "code": {
+    "source": "for i in range(3):\n    print(i)",
+    "output": "0\n1\n2",
+    "wrong": [
+     "1\n2\n3",
+     "0\n1\n2\n3",
+     "0 1 2"
+    ],
+    "explain": "range(3) gives 0, 1, 2 — it stops before 3."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-range-start",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(list(range(2, 5)))",
+    "eng": "range(2, 5) starts at 2 and stops before 5."
+   },
+   "code": {
+    "source": "print(list(range(2, 5)))",
+    "output": "[2, 3, 4]",
+    "wrong": [
+     "[2, 3, 4, 5]",
+     "[3, 4, 5]",
+     "[2, 5]"
+    ],
+    "explain": "range(2, 5) starts at 2 and stops before 5."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-range-step",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(list(range(0, 10, 3)))",
+    "eng": "The third number is the step: count up in 3s, stopping before 10."
+   },
+   "code": {
+    "source": "print(list(range(0, 10, 3)))",
+    "output": "[0, 3, 6, 9]",
+    "wrong": [
+     "[0, 3, 6, 9, 10]",
+     "[3, 6, 9]",
+     "[0, 3, 6]"
+    ],
+    "explain": "The third number is the step: count up in 3s, stopping before 10."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-for-string",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "for ch in \"hi\":\n    print(ch)",
+    "eng": "Looping over a string gives one character at a time."
+   },
+   "code": {
+    "source": "for ch in \"hi\":\n    print(ch)",
+    "output": "h\ni",
+    "wrong": [
+     "hi",
+     "h i",
+     "['h', 'i']"
+    ],
+    "explain": "Looping over a string gives one character at a time."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-sum-loop",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "total = 0\nfor n in range(1, 5):\n    total += n\nprint(total)",
+    "eng": "The loop adds 1 + 2 + 3 + 4."
+   },
+   "code": {
+    "source": "total = 0\nfor n in range(1, 5):\n    total += n\nprint(total)",
+    "output": "10",
+    "wrong": [
+     "4",
+     "6",
+     "15"
+    ],
+    "explain": "The loop adds 1 + 2 + 3 + 4."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-while",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "n = 3\nwhile n > 0:\n    print(n)\n    n -= 1",
+    "eng": "The loop runs while n > 0: 3, 2, 1, then n is 0 and it stops."
+   },
+   "code": {
+    "source": "n = 3\nwhile n > 0:\n    print(n)\n    n -= 1",
+    "output": "3\n2\n1",
+    "wrong": [
+     "3\n2\n1\n0",
+     "2\n1\n0",
+     "3"
+    ],
+    "explain": "The loop runs while n > 0: 3, 2, 1, then n is 0 and it stops."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-break",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "for i in range(5):\n    if i == 3:\n        break\n    print(i)",
+    "eng": "break leaves the loop straight away, so 3 and later are never printed."
+   },
+   "code": {
+    "source": "for i in range(5):\n    if i == 3:\n        break\n    print(i)",
+    "output": "0\n1\n2",
+    "wrong": [
+     "0\n1\n2\n3",
+     "0\n1\n2\n3\n4",
+     "3"
+    ],
+    "explain": "break leaves the loop straight away, so 3 and later are never printed."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-continue",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "for i in range(3):\n    if i == 1:\n        continue\n    print(i)",
+    "eng": "continue skips the rest of this round and moves on to the next one."
+   },
+   "code": {
+    "source": "for i in range(3):\n    if i == 1:\n        continue\n    print(i)",
+    "output": "0\n2",
+    "wrong": [
+     "1",
+     "0\n1\n2",
+     "0"
+    ],
+    "explain": "continue skips the rest of this round and moves on to the next one."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-enumerate",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "for i, letter in enumerate(\"ab\"):\n    print(i, letter)",
+    "eng": "enumerate() gives each item together with its position."
+   },
+   "code": {
+    "source": "for i, letter in enumerate(\"ab\"):\n    print(i, letter)",
+    "output": "0 a\n1 b",
+    "wrong": [
+     "a\nb",
+     "1 a\n2 b",
+     "(0, 'a')\n(1, 'b')"
+    ],
+    "explain": "enumerate() gives each item together with its position."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-nested-loop",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "count = 0\nfor a in range(2):\n    for b in range(3):\n        count += 1\nprint(count)",
+    "eng": "The inner loop runs fully for each round of the outer loop."
+   },
+   "code": {
+    "source": "count = 0\nfor a in range(2):\n    for b in range(3):\n        count += 1\nprint(count)",
+    "output": "6",
+    "wrong": [
+     "4",
+     "2",
+     "3"
+    ],
+    "explain": "The inner loop runs fully for each round of the outer loop."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-for-else",
+   "kind": "predict",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "for i in range(3):\n    if i == 10:\n        print(\"found\")\n        break\nelse:\n    print(\"not found\")",
+    "eng": "A loop's else runs when the loop finishes without break."
+   },
+   "code": {
+    "source": "for i in range(3):\n    if i == 10:\n        print(\"found\")\n        break\nelse:\n    print(\"not found\")",
+    "output": "not found",
+    "wrong": [
+     "found",
+     "(nothing)",
+     "0\n1\n2"
+    ],
+    "explain": "A loop's else runs when the loop finishes without break."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-fill-range",
+   "kind": "fill",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "for i in range(5):\n    print(i)",
+    "eng": "Print 0 to 4, one per line."
+   },
+   "code": {
+    "source": "for i in ___(5):\n    print(i)",
+    "answer": "range",
+    "accept": [
+     "range"
+    ],
+    "wrong": [
+     "list",
+     "len",
+     "count"
+    ],
+    "output": "0\n1\n2\n3\n4"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "py-fill-break",
+   "kind": "fill",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "for n in [4, 2, -1, 7]:\n    if n < 0:\n        break\n    print(n)",
+    "eng": "Stop the loop as soon as a negative number appears, so only 4 and 2 are printed."
+   },
+   "code": {
+    "source": "for n in [4, 2, -1, 7]:\n    if n < 0:\n        ___\n    print(n)",
+    "answer": "break",
+    "accept": [
+     "break"
+    ],
+    "wrong": [
+     "stop",
+     "exit",
+     "continue"
+    ],
+    "output": "4\n2"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "py-order-countdown",
+   "kind": "order",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "n = 3\nwhile n > 0:\n    print(n)\n    n -= 1\nprint(\"go\")",
+    "eng": "Count down from 3 to 1, then print go."
+   },
+   "code": {
+    "lines": [
+     "n = 3",
+     "while n > 0:",
+     "    print(n)",
+     "    n -= 1",
+     "print(\"go\")"
+    ],
+    "output": "3\n2\n1\ngo",
+    "alt": []
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.8
+  },
+  {
+   "id": "py-order-evens",
+   "kind": "order",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "evens = []\nfor n in range(10):\n    if n % 2 == 0:\n        evens.append(n)\nprint(evens)",
+    "eng": "Collect the even numbers from 0 to 9 in a list and print it."
+   },
+   "code": {
+    "lines": [
+     "evens = []",
+     "for n in range(10):",
+     "    if n % 2 == 0:",
+     "        evens.append(n)",
+     "print(evens)"
+    ],
+    "output": "[0, 2, 4, 6, 8]",
+    "alt": []
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.8
+  },
+  {
+   "id": "py-bug-while-bound",
+   "kind": "bug",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "i = 0\nwhile i < 3:\n    print(i)\n    i += 1",
+    "eng": "This should print 0, 1, 2 and stop."
+   },
+   "code": {
+    "lines": [
+     "i = 0",
+     "while i <= 3:",
+     "    print(i)",
+     "    i += 1"
+    ],
+    "bug": 2,
+    "fix": "while i < 3:",
+    "why": "<= also lets the loop run when i is 3, one round too many.",
+    "expect": "0\n1\n2",
+    "actual": "0\n1\n2\n3"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "py-bug-range-off-by-one",
+   "kind": "bug",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "for i in range(1, 6):\n    print(i)",
+    "eng": "This should print 1, 2, 3, 4, 5."
+   },
+   "code": {
+    "lines": [
+     "for i in range(1, 5):",
+     "    print(i)"
+    ],
+    "bug": 1,
+    "fix": "for i in range(1, 6):",
+    "why": "range stops before its end value, so to include 5 the end must be 6.",
+    "expect": "1\n2\n3\n4\n5",
+    "actual": "1\n2\n3\n4"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "py-write-factorial",
+   "kind": "write",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def factorial(n):\n    result = 1\n    for i in range(2, n + 1):\n        result *= i\n    return result",
+    "eng": "Write factorial(n) that returns 1 * 2 * … * n using a loop (factorial(0) is 1)."
+   },
+   "code": {
+    "solution": "def factorial(n):\n    result = 1\n    for i in range(2, n + 1):\n        result *= i\n    return result",
+    "tests": "assert factorial(0) == 1\nassert factorial(1) == 1\nassert factorial(5) == 120",
+    "starter": "",
+    "accept": [
+     "def factorial(n):\n    result = 1\n    for i in range(2, n + 1):\n        result *= i\n    return result"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.4
+  },
+  {
+   "id": "py-write-count-vowels",
+   "kind": "write",
+   "skill": "loops",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def count_vowels(s):\n    return sum(1 for ch in s if ch in \"aeiou\")",
+    "eng": "Write count_vowels(s) that returns how many of a, e, i, o, u appear in s (lower case only)."
+   },
+   "code": {
+    "solution": "def count_vowels(s):\n    return sum(1 for ch in s if ch in \"aeiou\")",
+    "tests": "assert count_vowels(\"banana\") == 3\nassert count_vowels(\"rhythm\") == 0\nassert count_vowels(\"\") == 0",
+    "starter": "",
+    "accept": [
+     "def count_vowels(s):\n    return sum(1 for ch in s if ch in \"aeiou\")"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.2–4.4: for, range, break and continue",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.4
+  },
+  {
+   "id": "py-list-append",
+   "kind": "predict",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "xs = [1, 2, 3]\nxs.append(4)\nprint(xs)",
+    "eng": ".append() adds one item to the end of the list."
+   },
+   "code": {
+    "source": "xs = [1, 2, 3]\nxs.append(4)\nprint(xs)",
+    "output": "[1, 2, 3, 4]",
+    "wrong": [
+     "[4, 1, 2, 3]",
+     "[1, 2, 3]",
+     "[1, 2, 3, [4]]"
+    ],
+    "explain": ".append() adds one item to the end of the list."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-list-len",
+   "kind": "predict",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(len([3, 1, 4]))",
+    "eng": "len() counts the items in a list."
+   },
+   "code": {
+    "source": "print(len([3, 1, 4]))",
+    "output": "3",
+    "wrong": [
+     "2",
+     "4",
+     "9"
+    ],
+    "explain": "len() counts the items in a list."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-list-index",
+   "kind": "predict",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "letters = [\"a\", \"b\", \"c\", \"d\"]\nprint(letters[2])",
+    "eng": "Lists start at index 0, so [2] is the third item."
+   },
+   "code": {
+    "source": "letters = [\"a\", \"b\", \"c\", \"d\"]\nprint(letters[2])",
+    "output": "c",
+    "wrong": [
+     "b",
+     "d",
+     "2"
+    ],
+    "explain": "Lists start at index 0, so [2] is the third item."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-list-slice",
+   "kind": "predict",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "nums = [10, 20, 30, 40]\nprint(nums[:2])",
+    "eng": "[:2] takes everything before index 2."
+   },
+   "code": {
+    "source": "nums = [10, 20, 30, 40]\nprint(nums[:2])",
+    "output": "[10, 20]",
+    "wrong": [
+     "[10, 20, 30]",
+     "[30, 40]",
+     "[20, 30]"
+    ],
+    "explain": "[:2] takes everything before index 2."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-list-reverse-slice",
+   "kind": "predict",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print([1, 2, 3][::-1])",
+    "eng": "[::-1] steps backwards through the whole list."
+   },
+   "code": {
+    "source": "print([1, 2, 3][::-1])",
+    "output": "[3, 2, 1]",
+    "wrong": [
+     "[1, 2, 3]",
+     "[3]",
+     "[1]"
+    ],
+    "explain": "[::-1] steps backwards through the whole list."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-list-pop",
+   "kind": "predict",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "xs = [1, 2, 3]\nprint(xs.pop())",
+    "eng": ".pop() removes the last item and returns it."
+   },
+   "code": {
+    "source": "xs = [1, 2, 3]\nprint(xs.pop())",
+    "output": "3",
+    "wrong": [
+     "1",
+     "[1, 2]",
+     "2"
+    ],
+    "explain": ".pop() removes the last item and returns it."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-list-sorted",
+   "kind": "predict",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "xs = [3, 1, 2]\nprint(sorted(xs))\nprint(xs)",
+    "eng": "sorted() returns a new sorted list and leaves the original alone."
+   },
+   "code": {
+    "source": "xs = [3, 1, 2]\nprint(sorted(xs))\nprint(xs)",
+    "output": "[1, 2, 3]\n[3, 1, 2]",
+    "wrong": [
+     "[3, 1, 2]\n[3, 1, 2]",
+     "[1, 2, 3]\n[1, 2, 3]",
+     "[3, 2, 1]\n[3, 1, 2]"
+    ],
+    "explain": "sorted() returns a new sorted list and leaves the original alone."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-list-alias",
+   "kind": "predict",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "a = [1, 2]\nb = a\nb[0] = 99\nprint(a)",
+    "eng": "b = a makes b another name for the same list, so changing b changes a."
+   },
+   "code": {
+    "source": "a = [1, 2]\nb = a\nb[0] = 99\nprint(a)",
+    "output": "[99, 2]",
+    "wrong": [
+     "[1, 2]",
+     "[99, 2] and [1, 2]",
+     "[1, 99]"
+    ],
+    "explain": "b = a makes b another name for the same list, so changing b changes a."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-list-copy",
+   "kind": "predict",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "a = [1, 2]\nb = a.copy()\nb[0] = 99\nprint(a)",
+    "eng": "a.copy() makes a separate list, so a is untouched."
+   },
+   "code": {
+    "source": "a = [1, 2]\nb = a.copy()\nb[0] = 99\nprint(a)",
+    "output": "[1, 2]",
+    "wrong": [
+     "[99, 2]",
+     "[1, 99]",
+     "[99]"
+    ],
+    "explain": "a.copy() makes a separate list, so a is untouched."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-list-in",
+   "kind": "predict",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(3 in [1, 2, 3])",
+    "eng": "in checks whether a value is somewhere in the list."
+   },
+   "code": {
+    "source": "print(3 in [1, 2, 3])",
+    "output": "True",
+    "wrong": [
+     "False",
+     "2",
+     "1"
+    ],
+    "explain": "in checks whether a value is somewhere in the list."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-list-sum-max",
+   "kind": "predict",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "xs = [4, 1, 3, 2]\nprint(sum(xs), max(xs))",
+    "eng": "sum() adds the items; max() gives the largest."
+   },
+   "code": {
+    "source": "xs = [4, 1, 3, 2]\nprint(sum(xs), max(xs))",
+    "output": "10 4",
+    "wrong": [
+     "4 10",
+     "10 1",
+     "3 10"
+    ],
+    "explain": "sum() adds the items; max() gives the largest."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-list-plus",
+   "kind": "predict",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print([1, 2] + [3, 4])",
+    "eng": "+ joins two lists into a new one."
+   },
+   "code": {
+    "source": "print([1, 2] + [3, 4])",
+    "output": "[1, 2, 3, 4]",
+    "wrong": [
+     "[4, 6]",
+     "[[1, 2], [3, 4]]",
+     "10"
+    ],
+    "explain": "+ joins two lists into a new one."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-fill-append",
+   "kind": "fill",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "fruit = [\"apple\"]\nfruit.append(\"pear\")\nprint(fruit)",
+    "eng": "Add \"pear\" to the end of the list."
+   },
+   "code": {
+    "source": "fruit = [\"apple\"]\nfruit.___(\"pear\")\nprint(fruit)",
+    "answer": "append",
+    "accept": [
+     "append"
+    ],
+    "wrong": [
+     "push",
+     "add",
+     "insert_end"
+    ],
+    "output": "['apple', 'pear']"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "py-fill-sort",
+   "kind": "fill",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "xs = [3, 1, 2]\nxs.sort()\nprint(xs)",
+    "eng": "Sort the list in place."
+   },
+   "code": {
+    "source": "xs = [3, 1, 2]\nxs.___()\nprint(xs)",
+    "answer": "sort",
+    "accept": [
+     "sort"
+    ],
+    "wrong": [
+     "sorted",
+     "order",
+     "arrange"
+    ],
+    "output": "[1, 2, 3]"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "py-order-shopping",
+   "kind": "order",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "cart = []\ncart.append(\"milk\")\ncart.append(\"bread\")\nprint(len(cart))",
+    "eng": "Start an empty list, add two items, and print how many there are."
+   },
+   "code": {
+    "lines": [
+     "cart = []",
+     "cart.append(\"milk\")",
+     "cart.append(\"bread\")",
+     "print(len(cart))"
+    ],
+    "output": "2",
+    "alt": []
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.8
+  },
+  {
+   "id": "py-bug-index-error",
+   "kind": "bug",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "xs = [10, 20, 30]\nprint(xs[2])",
+    "eng": "This should print the last item, 30."
+   },
+   "code": {
+    "lines": [
+     "xs = [10, 20, 30]",
+     "print(xs[3])"
+    ],
+    "bug": 2,
+    "fix": "print(xs[2])",
+    "why": "A list of 3 items has indexes 0, 1 and 2; xs[3] is past the end.",
+    "expect": "30",
+    "actual": ""
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "py-bug-sort-returns-none",
+   "kind": "bug",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "xs = [3, 1, 2]\nxs = sorted(xs)\nprint(xs)",
+    "eng": "This should print [1, 2, 3]."
+   },
+   "code": {
+    "lines": [
+     "xs = [3, 1, 2]",
+     "xs = xs.sort()",
+     "print(xs)"
+    ],
+    "bug": 2,
+    "fix": "xs = sorted(xs)",
+    "why": ".sort() sorts in place and returns None; use sorted() to get a new list back.",
+    "expect": "[1, 2, 3]",
+    "actual": "None"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "py-write-average",
+   "kind": "write",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def average(xs):\n    return sum(xs) / len(xs)",
+    "eng": "Write average(xs) that returns the mean of a non-empty list of numbers."
+   },
+   "code": {
+    "solution": "def average(xs):\n    return sum(xs) / len(xs)",
+    "tests": "assert average([2, 4]) == 3\nassert average([5]) == 5",
+    "starter": "",
+    "accept": [
+     "def average(xs):\n    return sum(xs) / len(xs)"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.4
+  },
+  {
+   "id": "py-write-last-n",
+   "kind": "write",
+   "skill": "lists",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def last(xs, n):\n    return xs[-n:]",
+    "eng": "Write last(xs, n) that returns a list of the last n items (n is at least 1)."
+   },
+   "code": {
+    "solution": "def last(xs, n):\n    return xs[-n:]",
+    "tests": "assert last([1, 2, 3, 4], 2) == [3, 4]\nassert last([1, 2], 5) == [1, 2]",
+    "starter": "",
+    "accept": [
+     "def last(xs, n):\n    return xs[-n:]"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1: More on lists",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.4
+  },
+  {
+   "id": "py-dict-get",
+   "kind": "predict",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "person = {\"name\": \"Ada\", \"age\": 31}\nprint(person[\"age\"])",
+    "eng": "d[key] looks up the value stored under that key."
+   },
+   "code": {
+    "source": "person = {\"name\": \"Ada\", \"age\": 31}\nprint(person[\"age\"])",
+    "output": "31",
+    "wrong": [
+     "age",
+     "{'age': 31}",
+     "0"
+    ],
+    "explain": "d[key] looks up the value stored under that key."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-dict-set",
+   "kind": "predict",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "d = {\"a\": 1}\nd[\"b\"] = 2\nprint(d)",
+    "eng": "Assigning to a new key adds it to the dictionary."
+   },
+   "code": {
+    "source": "d = {\"a\": 1}\nd[\"b\"] = 2\nprint(d)",
+    "output": "{'a': 1, 'b': 2}",
+    "wrong": [
+     "{'a': 1}",
+     "{'b': 2}",
+     "{'a': 1, 'b': 1}"
+    ],
+    "explain": "Assigning to a new key adds it to the dictionary."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-dict-get-default",
+   "kind": "predict",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "stock = {\"apples\": 3}\nprint(stock.get(\"pears\", 0))",
+    "eng": ".get() returns the default instead of raising an error when the key is missing."
+   },
+   "code": {
+    "source": "stock = {\"apples\": 3}\nprint(stock.get(\"pears\", 0))",
+    "output": "0",
+    "wrong": [
+     "None",
+     "KeyError",
+     "3"
+    ],
+    "explain": ".get() returns the default instead of raising an error when the key is missing."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-dict-len",
+   "kind": "predict",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(len({\"x\": 1, \"y\": 2, \"z\": 3}))",
+    "eng": "len() counts keys."
+   },
+   "code": {
+    "source": "print(len({\"x\": 1, \"y\": 2, \"z\": 3}))",
+    "output": "3",
+    "wrong": [
+     "6",
+     "2",
+     "1"
+    ],
+    "explain": "len() counts keys."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-dict-loop",
+   "kind": "predict",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "for k, v in {\"a\": 1, \"b\": 2}.items():\n    print(k, v)",
+    "eng": "Looping over .items() gives (key, value) pairs in insertion order."
+   },
+   "code": {
+    "source": "for k, v in {\"a\": 1, \"b\": 2}.items():\n    print(k, v)",
+    "output": "a 1\nb 2",
+    "wrong": [
+     "a\nb",
+     "1\n2",
+     "a b\n1 2"
+    ],
+    "explain": "Looping over .items() gives (key, value) pairs in insertion order."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-dict-in",
+   "kind": "predict",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(1 in {\"one\": 1})",
+    "eng": "in on a dictionary checks the keys, not the values."
+   },
+   "code": {
+    "source": "print(1 in {\"one\": 1})",
+    "output": "False",
+    "wrong": [
+     "True",
+     "1",
+     "error"
+    ],
+    "explain": "in on a dictionary checks the keys, not the values."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-dict-overwrite",
+   "kind": "predict",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "d = {\"k\": 1, \"k\": 2}\nprint(d)",
+    "eng": "A key can only appear once; the later value wins."
+   },
+   "code": {
+    "source": "d = {\"k\": 1, \"k\": 2}\nprint(d)",
+    "output": "{'k': 2}",
+    "wrong": [
+     "{'k': 1, 'k': 2}",
+     "{'k': 1}",
+     "1"
+    ],
+    "explain": "A key can only appear once; the later value wins."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-set-dedupe",
+   "kind": "predict",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(len(set([1, 2, 2, 3, 3])))",
+    "eng": "A set keeps one copy of each value."
+   },
+   "code": {
+    "source": "print(len(set([1, 2, 2, 3, 3])))",
+    "output": "3",
+    "wrong": [
+     "5",
+     "4",
+     "2"
+    ],
+    "explain": "A set keeps one copy of each value."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-set-ops",
+   "kind": "predict",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print({1, 2, 3} & {2, 3, 4})",
+    "eng": "& gives the values that are in both sets."
+   },
+   "code": {
+    "source": "print({1, 2, 3} & {2, 3, 4})",
+    "output": "{2, 3}",
+    "wrong": [
+     "{1, 2, 3, 4}",
+     "{1, 4}",
+     "set()"
+    ],
+    "explain": "& gives the values that are in both sets."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-tuple-unpack",
+   "kind": "predict",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "point = (3, 4)\nx, y = point\nprint(x, y)",
+    "eng": "Unpacking puts each value of the tuple into its own name."
+   },
+   "code": {
+    "source": "point = (3, 4)\nx, y = point\nprint(x, y)",
+    "output": "3 4",
+    "wrong": [
+     "(3, 4)",
+     "3",
+     "4 3"
+    ],
+    "explain": "Unpacking puts each value of the tuple into its own name."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-swap",
+   "kind": "predict",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "a, b = 1, 2\na, b = b, a\nprint(a, b)",
+    "eng": "a, b = b, a swaps two values in one step."
+   },
+   "code": {
+    "source": "a, b = 1, 2\na, b = b, a\nprint(a, b)",
+    "output": "2 1",
+    "wrong": [
+     "1 2",
+     "2 2",
+     "1 1"
+    ],
+    "explain": "a, b = b, a swaps two values in one step."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-tuple-one",
+   "kind": "predict",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(type((5)))",
+    "eng": "A one-item tuple needs a trailing comma; (5) is just the number 5."
+   },
+   "code": {
+    "source": "print(type((5)))",
+    "output": "<class 'int'>",
+    "wrong": [
+     "<class 'tuple'>",
+     "5",
+     "<class 'list'>"
+    ],
+    "explain": "A one-item tuple needs a trailing comma; (5) is just the number 5."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.0
+  },
+  {
+   "id": "py-fill-items",
+   "kind": "fill",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "for k, v in {\"a\": 1, \"b\": 2}.items():\n    print(f\"{k}={v}\")",
+    "eng": "Loop over keys and values together."
+   },
+   "code": {
+    "source": "for k, v in {\"a\": 1, \"b\": 2}.___():\n    print(f\"{k}={v}\")",
+    "answer": "items",
+    "accept": [
+     "items"
+    ],
+    "wrong": [
+     "pairs",
+     "entries",
+     "keys"
+    ],
+    "output": "a=1\nb=2"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "py-fill-keys",
+   "kind": "fill",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(list({\"x\": 1, \"y\": 2}.keys()))",
+    "eng": "Print the keys as a list."
+   },
+   "code": {
+    "source": "print(list({\"x\": 1, \"y\": 2}.___()))",
+    "answer": "keys",
+    "accept": [
+     "keys"
+    ],
+    "wrong": [
+     "names",
+     "index",
+     "values"
+    ],
+    "output": "['x', 'y']"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -1.3
+  },
+  {
+   "id": "py-order-count-words",
+   "kind": "order",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "counts = {}\nfor word in [\"a\", \"b\", \"a\"]:\n    counts[word] = counts.get(word, 0) + 1\nprint(counts[\"a\"])",
+    "eng": "Count how often each word appears, then print the count for \"a\"."
+   },
+   "code": {
+    "lines": [
+     "counts = {}",
+     "for word in [\"a\", \"b\", \"a\"]:",
+     "    counts[word] = counts.get(word, 0) + 1",
+     "print(counts[\"a\"])"
+    ],
+    "output": "2",
+    "alt": []
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.8
+  },
+  {
+   "id": "py-bug-keyerror",
+   "kind": "bug",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "colours = {\"red\": 2}\nprint(colours.get(\"blue\", 0))",
+    "eng": "This should print 0 for a missing colour."
+   },
+   "code": {
+    "lines": [
+     "colours = {\"red\": 2}",
+     "print(colours[\"blue\"])"
+    ],
+    "bug": 2,
+    "fix": "print(colours.get(\"blue\", 0))",
+    "why": "d[\"blue\"] raises KeyError when the key is missing; .get() with a default does not.",
+    "expect": "0",
+    "actual": ""
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "py-bug-tuple-assign",
+   "kind": "bug",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "t = (1, 2)\nt = (9,) + t[1:]\nprint(t)",
+    "eng": "This should print (9, 2)."
+   },
+   "code": {
+    "lines": [
+     "t = (1, 2)",
+     "t[0] = 9",
+     "print(t)"
+    ],
+    "bug": 2,
+    "fix": "t = (9,) + t[1:]",
+    "why": "Tuples can't be changed in place; build a new tuple instead.",
+    "expect": "(9, 2)",
+    "actual": ""
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.6
+  },
+  {
+   "id": "py-write-invert",
+   "kind": "write",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def invert(d):\n    return {v: k for k, v in d.items()}",
+    "eng": "Write invert(d) that swaps keys and values, so {\"a\": 1} becomes {1: \"a\"}."
+   },
+   "code": {
+    "solution": "def invert(d):\n    return {v: k for k, v in d.items()}",
+    "tests": "assert invert({\"a\": 1, \"b\": 2}) == {1: \"a\", 2: \"b\"}\nassert invert({}) == {}",
+    "starter": "",
+    "accept": [
+     "def invert(d):\n    return {v: k for k, v in d.items()}"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.4
+  },
+  {
+   "id": "py-write-unique",
+   "kind": "write",
+   "skill": "dicts",
+   "cefr": "A2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def unique_count(xs):\n    return len(set(xs))",
+    "eng": "Write unique_count(xs) that returns how many different values are in the list."
+   },
+   "code": {
+    "solution": "def unique_count(xs):\n    return len(set(xs))",
+    "tests": "assert unique_count([1, 1, 2]) == 2\nassert unique_count([]) == 0",
+    "starter": "",
+    "accept": [
+     "def unique_count(xs):\n    return len(set(xs))"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.3–5.5: Tuples, sets and dictionaries",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.4
+  },
+  {
+   "id": "py-fn-return",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def add(a, b):\n    return a + b\nprint(add(2, 3))",
+    "eng": "return sends a value back to the caller."
+   },
+   "code": {
+    "source": "def add(a, b):\n    return a + b\nprint(add(2, 3))",
+    "output": "5",
+    "wrong": [
+     "add",
+     "2 3",
+     "None"
+    ],
+    "explain": "return sends a value back to the caller."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-fn-no-return",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def nothing():\n    x = 5\nprint(nothing())",
+    "eng": "A function without return gives back None."
+   },
+   "code": {
+    "source": "def nothing():\n    x = 5\nprint(nothing())",
+    "output": "None",
+    "wrong": [
+     "5",
+     "(nothing)",
+     "0"
+    ],
+    "explain": "A function without return gives back None."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-fn-default",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def greet(name, greeting=\"Hello\"):\n    return f\"{greeting}, {name}\"\nprint(greet(\"Sam\"))",
+    "eng": "A default value is used when the argument is left out."
+   },
+   "code": {
+    "source": "def greet(name, greeting=\"Hello\"):\n    return f\"{greeting}, {name}\"\nprint(greet(\"Sam\"))",
+    "output": "Hello, Sam",
+    "wrong": [
+     "Hello, !",
+     "Hi, Sam",
+     "error"
+    ],
+    "explain": "A default value is used when the argument is left out."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-fn-keyword",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def divide(a, b):\n    return a // b\nprint(divide(b=3, a=10))",
+    "eng": "Keyword arguments are matched by name, not position."
+   },
+   "code": {
+    "source": "def divide(a, b):\n    return a // b\nprint(divide(b=3, a=10))",
+    "output": "3",
+    "wrong": [
+     "5",
+     "0.6"
+    ],
+    "explain": "Keyword arguments are matched by name, not position."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-fn-scope",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "x = 1\ndef change():\n    x = 2\n    return x\nprint(change())\nprint(x)",
+    "eng": "Assigning inside a function makes a new local x; the outer x is unchanged."
+   },
+   "code": {
+    "source": "x = 1\ndef change():\n    x = 2\n    return x\nprint(change())\nprint(x)",
+    "output": "2\n1",
+    "wrong": [
+     "2",
+     "1\n1",
+     "2\n2"
+    ],
+    "explain": "Assigning inside a function makes a new local x; the outer x is unchanged."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-fn-args",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def total(*args):\n    return sum(args)\nprint(total(1, 2, 3))",
+    "eng": "*args collects any number of positional arguments into a tuple."
+   },
+   "code": {
+    "source": "def total(*args):\n    return sum(args)\nprint(total(1, 2, 3))",
+    "output": "6",
+    "wrong": [
+     "3",
+     "(1, 2, 3)",
+     "1"
+    ],
+    "explain": "*args collects any number of positional arguments into a tuple."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-fn-kwargs",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def show(**kwargs):\n    return kwargs\nprint(show(a=1, b=2))",
+    "eng": "**kwargs collects keyword arguments into a dictionary."
+   },
+   "code": {
+    "source": "def show(**kwargs):\n    return kwargs\nprint(show(a=1, b=2))",
+    "output": "{'a': 1, 'b': 2}",
+    "wrong": [
+     "['a', 'b']",
+     "{a: 1, b: 2}",
+     "2"
+    ],
+    "explain": "**kwargs collects keyword arguments into a dictionary."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-lambda",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "double = lambda x: x * 2\nprint(double(5))",
+    "eng": "A lambda is a small function written in one expression."
+   },
+   "code": {
+    "source": "double = lambda x: x * 2\nprint(double(5))",
+    "output": "10",
+    "wrong": [
+     "x * 2",
+     "5",
+     "25"
+    ],
+    "explain": "A lambda is a small function written in one expression."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-sort-key",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(sorted([\"ccc\", \"a\", \"bb\"], key=len))",
+    "eng": "key=len sorts by length instead of alphabetically."
+   },
+   "code": {
+    "source": "print(sorted([\"ccc\", \"a\", \"bb\"], key=len))",
+    "output": "['a', 'bb', 'ccc']",
+    "wrong": [
+     "['bb', 'a', 'ccc']",
+     "['ccc', 'bb', 'a']",
+     "['a', 'ccc', 'bb']"
+    ],
+    "explain": "key=len sorts by length instead of alphabetically."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-fn-early-return",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def f():\n    return \"one\"\n    return \"two\"\nprint(f())",
+    "eng": "return ends the function immediately."
+   },
+   "code": {
+    "source": "def f():\n    return \"one\"\n    return \"two\"\nprint(f())",
+    "output": "one",
+    "wrong": [
+     "one\ntwo",
+     "two",
+     "None"
+    ],
+    "explain": "return ends the function immediately."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-mutable-default",
+   "kind": "predict",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def add_item(item, bucket=[]):\n    bucket.append(item)\n    return bucket\nprint(add_item(1))\nprint(add_item(1))",
+    "eng": "A default list is created once and shared between calls — a classic surprise."
+   },
+   "code": {
+    "source": "def add_item(item, bucket=[]):\n    bucket.append(item)\n    return bucket\nprint(add_item(1))\nprint(add_item(1))",
+    "output": "[1]\n[1, 1]",
+    "wrong": [
+     "[1]\n[1]",
+     "[1]\n[2]",
+     "[1, 1]\n[1, 1]"
+    ],
+    "explain": "A default list is created once and shared between calls — a classic surprise."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-fill-def",
+   "kind": "fill",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def square(n):\n    return n * n\nprint(square(4))",
+    "eng": "Start the definition of a function called square."
+   },
+   "code": {
+    "source": "___ square(n):\n    return n * n\nprint(square(4))",
+    "answer": "def",
+    "accept": [
+     "def"
+    ],
+    "wrong": [
+     "function",
+     "fn",
+     "func"
+    ],
+    "output": "16"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "py-fill-return",
+   "kind": "fill",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def plus_two(n):\n    return n + 2\nprint(plus_two(5))",
+    "eng": "Send the result back so it can be printed."
+   },
+   "code": {
+    "source": "def plus_two(n):\n    ___ n + 2\nprint(plus_two(5))",
+    "answer": "return",
+    "accept": [
+     "return"
+    ],
+    "wrong": [
+     "print",
+     "yield back",
+     "give"
+    ],
+    "output": "7"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "py-order-fn",
+   "kind": "order",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def is_even(n):\n    return n % 2 == 0\nprint(is_even(4))",
+    "eng": "Define is_even(n), then print whether 4 is even."
+   },
+   "code": {
+    "lines": [
+     "def is_even(n):",
+     "    return n % 2 == 0",
+     "print(is_even(4))"
+    ],
+    "output": "True",
+    "alt": []
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.2
+  },
+  {
+   "id": "py-bug-print-not-return",
+   "kind": "bug",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def square(n):\n    return n * n\nresult = square(3)\nprint(result)",
+    "eng": "This should print 9."
+   },
+   "code": {
+    "lines": [
+     "def square(n):",
+     "    print(n * n)",
+     "result = square(3)",
+     "print(result)"
+    ],
+    "bug": 2,
+    "fix": "    return n * n",
+    "why": "The function printed the value but returned None, so the caller got None.",
+    "expect": "9",
+    "actual": "9\nNone"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "py-bug-missing-arg",
+   "kind": "bug",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def area(w, h):\n    return w * h\nprint(area(3, 4))",
+    "eng": "This should print 12."
+   },
+   "code": {
+    "lines": [
+     "def area(w, h):",
+     "    return w * h",
+     "print(area(3))"
+    ],
+    "bug": 3,
+    "fix": "print(area(3, 4))",
+    "why": "area takes two arguments; calling it with one raises a TypeError.",
+    "expect": "12",
+    "actual": ""
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "py-write-clamp",
+   "kind": "write",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def clamp(x, low, high):\n    return max(low, min(x, high))",
+    "eng": "Write clamp(x, low, high) that returns x limited to the range low..high."
+   },
+   "code": {
+    "solution": "def clamp(x, low, high):\n    return max(low, min(x, high))",
+    "tests": "assert clamp(5, 0, 10) == 5\nassert clamp(-3, 0, 10) == 0\nassert clamp(99, 0, 10) == 10",
+    "starter": "",
+    "accept": [
+     "def clamp(x, low, high):\n    return max(low, min(x, high))"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.6
+  },
+  {
+   "id": "py-write-apply-twice",
+   "kind": "write",
+   "skill": "functions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def twice(f, x):\n    return f(f(x))",
+    "eng": "Write twice(f, x) that returns f(f(x))."
+   },
+   "code": {
+    "solution": "def twice(f, x):\n    return f(f(x))",
+    "tests": "assert twice(lambda n: n + 3, 1) == 7\nassert twice(str.upper, \"a\") == \"A\"",
+    "starter": "",
+    "accept": [
+     "def twice(f, x):\n    return f(f(x))"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 4.7–4.9: Defining functions",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.6
+  },
+  {
+   "id": "py-comp-square",
+   "kind": "predict",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print([n * n for n in [1, 2, 3]])",
+    "eng": "The comprehension builds a list of n * n for each n."
+   },
+   "code": {
+    "source": "print([n * n for n in [1, 2, 3]])",
+    "output": "[1, 4, 9]",
+    "wrong": [
+     "[1, 2, 3]",
+     "[2, 4, 6]",
+     "[0, 1, 4]"
+    ],
+    "explain": "The comprehension builds a list of n * n for each n."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-comp-filter",
+   "kind": "predict",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print([n for n in range(7) if n % 2 == 0])",
+    "eng": "The if part keeps only the items that pass the test."
+   },
+   "code": {
+    "source": "print([n for n in range(7) if n % 2 == 0])",
+    "output": "[0, 2, 4, 6]",
+    "wrong": [
+     "[1, 3, 5]",
+     "[2, 4, 6]"
+    ],
+    "explain": "The if part keeps only the items that pass the test."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-comp-dict",
+   "kind": "predict",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print({w: len(w) for w in [\"a\", \"b\"]})",
+    "eng": "A dict comprehension builds key: value pairs."
+   },
+   "code": {
+    "source": "print({w: len(w) for w in [\"a\", \"b\"]})",
+    "output": "{'a': 1, 'b': 1}",
+    "wrong": [
+     "{'a', 'b'}",
+     "[('a', 1), ('b', 1)]",
+     "{'a': 0, 'b': 1}"
+    ],
+    "explain": "A dict comprehension builds key: value pairs."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-comp-set",
+   "kind": "predict",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print({n % 2 for n in range(4)})",
+    "eng": "A set comprehension removes duplicates."
+   },
+   "code": {
+    "source": "print({n % 2 for n in range(4)})",
+    "output": "{0, 1}",
+    "wrong": [
+     "[0, 1, 0, 1]",
+     "{0, 1, 0, 1}",
+     "2"
+    ],
+    "explain": "A set comprehension removes duplicates."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-zip",
+   "kind": "predict",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(list(zip([1, 2], [\"a\", \"b\"])))",
+    "eng": "zip pairs up items from two lists, position by position."
+   },
+   "code": {
+    "source": "print(list(zip([1, 2], [\"a\", \"b\"])))",
+    "output": "[(1, 'a'), (2, 'b')]",
+    "wrong": [
+     "[1, 2, 'a', 'b']",
+     "[(1, 2), ('a', 'b')]",
+     "{1: 'a', 2: 'b'}"
+    ],
+    "explain": "zip pairs up items from two lists, position by position."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-map",
+   "kind": "predict",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(list(map(int, [\"1\", \"2\"])))",
+    "eng": "map applies a function to every item."
+   },
+   "code": {
+    "source": "print(list(map(int, [\"1\", \"2\"])))",
+    "output": "[1, 2]",
+    "wrong": [
+     "['1', '2']",
+     "12"
+    ],
+    "explain": "map applies a function to every item."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-any-all",
+   "kind": "predict",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "xs = [0, 1, 2]\nprint(any(xs), all(xs))",
+    "eng": "any() is True if one item is true; all() only if every item is."
+   },
+   "code": {
+    "source": "xs = [0, 1, 2]\nprint(any(xs), all(xs))",
+    "output": "True False",
+    "wrong": [
+     "False True",
+     "True True",
+     "False False"
+    ],
+    "explain": "any() is True if one item is true; all() only if every item is."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-gen-sum",
+   "kind": "predict",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(sum(n * n for n in [1, 2, 3]))",
+    "eng": "A generator expression feeds values to sum() one at a time."
+   },
+   "code": {
+    "source": "print(sum(n * n for n in [1, 2, 3]))",
+    "output": "14",
+    "wrong": [
+     "[1, 4, 9]",
+     "6",
+     "13"
+    ],
+    "explain": "A generator expression feeds values to sum() one at a time."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-nested-comp",
+   "kind": "predict",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print([f\"{n}{c}\" for n in [1, 2] for c in \"ab\"])",
+    "eng": "The left for runs first, the right for inside it."
+   },
+   "code": {
+    "source": "print([f\"{n}{c}\" for n in [1, 2] for c in \"ab\"])",
+    "output": "['1a', '1b', '2a', '2b']",
+    "wrong": [
+     "[(1, 'a'), (2, 'b')]",
+     "[1, 'a', 1, 'b']",
+     "['1a', '2b']"
+    ],
+    "explain": "The left for runs first, the right for inside it."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-min-key",
+   "kind": "predict",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "people = [(\"Ann\", 41), (\"Bo\", 23)]\nprint(min(people, key=lambda p: p[1])[0])",
+    "eng": "key= tells min() what to compare — here the age."
+   },
+   "code": {
+    "source": "people = [(\"Ann\", 41), (\"Bo\", 23)]\nprint(min(people, key=lambda p: p[1])[0])",
+    "output": "Bo",
+    "wrong": [
+     "Ann",
+     "23",
+     "('Ann', 41)"
+    ],
+    "explain": "key= tells min() what to compare — here the age."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-reversed",
+   "kind": "predict",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "print(list(reversed([\"a\", \"b\", \"c\"])))",
+    "eng": "reversed() gives the items back to front."
+   },
+   "code": {
+    "source": "print(list(reversed([\"a\", \"b\", \"c\"])))",
+    "output": "['c', 'b', 'a']",
+    "wrong": [
+     "['a', 'b', 'c']",
+     "cba",
+     "['c']"
+    ],
+    "explain": "reversed() gives the items back to front."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-fill-comp-if",
+   "kind": "fill",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "words = [\"a\", \"tree\", \"to\", \"sky\"]\nprint([w for w in words if len(w) > 2])",
+    "eng": "Keep only the words longer than 2 letters."
+   },
+   "code": {
+    "source": "words = [\"a\", \"tree\", \"to\", \"sky\"]\nprint([w for w in words ___ len(w) > 2])",
+    "answer": "if",
+    "accept": [
+     "if"
+    ],
+    "wrong": [
+     "where",
+     "when",
+     "filter"
+    ],
+    "output": "['tree', 'sky']"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "py-fill-zip",
+   "kind": "fill",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "names = [\"Ann\", \"Bo\"]\nscores = [90, 75]\nprint(dict(zip(names, scores)))",
+    "eng": "Pair each name with its score."
+   },
+   "code": {
+    "source": "names = [\"Ann\", \"Bo\"]\nscores = [90, 75]\nprint(dict(___(names, scores)))",
+    "answer": "zip",
+    "accept": [
+     "zip"
+    ],
+    "wrong": [
+     "pair",
+     "join",
+     "merge"
+    ],
+    "output": "{'Ann': 90, 'Bo': 75}"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "py-order-upper-words",
+   "kind": "order",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "text = \"hello big world\"\nwords = text.split()\nloud = [w.upper() for w in words]\nprint(\" \".join(loud))",
+    "eng": "Turn every word into capitals and join them with spaces."
+   },
+   "code": {
+    "lines": [
+     "text = \"hello big world\"",
+     "words = text.split()",
+     "loud = [w.upper() for w in words]",
+     "print(\" \".join(loud))"
+    ],
+    "output": "HELLO BIG WORLD",
+    "alt": []
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.2
+  },
+  {
+   "id": "py-bug-comp-var",
+   "kind": "bug",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "nums = [1, 2, 3]\nprint([x * 2 for x in nums])",
+    "eng": "This should print [2, 4, 6]."
+   },
+   "code": {
+    "lines": [
+     "nums = [1, 2, 3]",
+     "print([n * 2 for x in nums])"
+    ],
+    "bug": 2,
+    "fix": "print([x * 2 for x in nums])",
+    "why": "The expression uses n but the loop variable is called x.",
+    "expect": "[2, 4, 6]",
+    "actual": ""
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "py-bug-map-not-list",
+   "kind": "bug",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "digits = \"123\"\nprint(list(map(int, digits)))",
+    "eng": "This should print [1, 2, 3]."
+   },
+   "code": {
+    "lines": [
+     "digits = \"123\"",
+     "print(map(int, digits))"
+    ],
+    "bug": 2,
+    "fix": "print(list(map(int, digits)))",
+    "why": "map() returns a lazy map object; wrap it in list() to see the values.",
+    "expect": "[1, 2, 3]",
+    "actual": "<map object at 0x000002C9FC537D00>"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "py-write-lengths",
+   "kind": "write",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def lengths(words):\n    return [len(w) for w in words]",
+    "eng": "Write lengths(words) that returns a list of the length of each word, using a comprehension."
+   },
+   "code": {
+    "solution": "def lengths(words):\n    return [len(w) for w in words]",
+    "tests": "assert lengths([\"a\", \"bcd\"]) == [1, 3]\nassert lengths([]) == []",
+    "starter": "",
+    "accept": [
+     "def lengths(words):\n    return [len(w) for w in words]"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.6
+  },
+  {
+   "id": "py-write-positives",
+   "kind": "write",
+   "skill": "comprehensions",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def positives(xs):\n    return [x for x in xs if x > 0]",
+    "eng": "Write positives(xs) that returns only the numbers greater than 0, in order."
+   },
+   "code": {
+    "solution": "def positives(xs):\n    return [x for x in xs if x > 0]",
+    "tests": "assert positives([3, -1, 0, 5]) == [3, 5]\nassert positives([-2]) == []",
+    "starter": "",
+    "accept": [
+     "def positives(xs):\n    return [x for x in xs if x > 0]"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 5.1.3: List comprehensions",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.6
+  },
+  {
+   "id": "py-try-except",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "try:\n    print(1 / 0)\nexcept ZeroDivisionError:\n    print(\"cannot divide by zero\")",
+    "eng": "The division fails, so the except block runs instead."
+   },
+   "code": {
+    "source": "try:\n    print(1 / 0)\nexcept ZeroDivisionError:\n    print(\"cannot divide by zero\")",
+    "output": "cannot divide by zero",
+    "wrong": [
+     "0",
+     "inf",
+     "ZeroDivisionError"
+    ],
+    "explain": "The division fails, so the except block runs instead."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 8: Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-try-int",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "try:\n    n = int(\"abc\")\nexcept ValueError:\n    n = -1\nprint(n)",
+    "eng": "int(\"abc\") raises ValueError, which is caught."
+   },
+   "code": {
+    "source": "try:\n    n = int(\"abc\")\nexcept ValueError:\n    n = -1\nprint(n)",
+    "output": "-1",
+    "wrong": [
+     "abc",
+     "0",
+     "ValueError"
+    ],
+    "explain": "int(\"abc\") raises ValueError, which is caught."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 8: Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-finally",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "try:\n    print(\"try\")\nfinally:\n    print(\"done\")",
+    "eng": "finally runs whether or not there was an error."
+   },
+   "code": {
+    "source": "try:\n    print(\"try\")\nfinally:\n    print(\"done\")",
+    "output": "try\ndone",
+    "wrong": [
+     "try",
+     "done",
+     "try\nerror\ndone"
+    ],
+    "explain": "finally runs whether or not there was an error."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 8: Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-else-clause",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "try:\n    x = 2\nexcept Exception:\n    print(\"failed\")\nelse:\n    print(\"ok\", x)",
+    "eng": "else on a try runs only when no exception happened."
+   },
+   "code": {
+    "source": "try:\n    x = 2\nexcept Exception:\n    print(\"failed\")\nelse:\n    print(\"ok\", x)",
+    "output": "ok 2",
+    "wrong": [
+     "ok",
+     "ok\nfailed",
+     "fine"
+    ],
+    "explain": "else on a try runs only when no exception happened."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 8: Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-raise",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "try:\n    raise ValueError(\"too big\")\nexcept ValueError as e:\n    print(e)",
+    "eng": "raise throws an exception; except catches it and str(e) is the message."
+   },
+   "code": {
+    "source": "try:\n    raise ValueError(\"too big\")\nexcept ValueError as e:\n    print(e)",
+    "output": "too big",
+    "wrong": [
+     "ValueError",
+     "error",
+     "too big!"
+    ],
+    "explain": "raise throws an exception; except catches it and str(e) is the message."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 8: Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-exc-order",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "try:\n    {}[\"x\"]\nexcept LookupError:\n    print(\"lookup\")\nexcept KeyError:\n    print(\"key\")",
+    "eng": "Only the first matching except runs; KeyError is a subclass of LookupError."
+   },
+   "code": {
+    "source": "try:\n    {}[\"x\"]\nexcept LookupError:\n    print(\"lookup\")\nexcept KeyError:\n    print(\"key\")",
+    "output": "lookup",
+    "wrong": [
+     "key",
+     "lookup\nkey",
+     "error"
+    ],
+    "explain": "Only the first matching except runs; KeyError is a subclass of LookupError."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 8: Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-exc-type",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "try:\n    [1, 2][3]\nexcept Exception as e:\n    print(type(e).__name__)",
+    "eng": "type(e).__name__ is the name of the exception class."
+   },
+   "code": {
+    "source": "try:\n    [1, 2][3]\nexcept Exception as e:\n    print(type(e).__name__)",
+    "output": "IndexError",
+    "wrong": [
+     "3",
+     "list index out of range",
+     "Exception"
+    ],
+    "explain": "type(e).__name__ is the name of the exception class."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 8: Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-exc-after",
+   "kind": "predict",
+   "skill": "errors",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "try:\n    print(\"a\")\n    int(\"x\")\n    print(\"b\")\nexcept ValueError:\n    pass\nprint(\"c\")",
+    "eng": "After the except block finishes, the program carries on below it."
+   },
+   "code": {
+    "source": "try:\n    print(\"a\")\n    int(\"x\")\n    print(\"b\")\nexcept ValueError:\n    pass\nprint(\"c\")",
+    "output": "a\nc",
+    "wrong": [
+     "a",
+     "a\nb",
+     "b\nc"
+    ],
+    "explain": "After the except block finishes, the program carries on below it."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 8: Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.0
+  },
+  {
+   "id": "py-fill-except",
+   "kind": "fill",
+   "skill": "errors",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "try:\n    int(\"x\")\nexcept ValueError:\n    print(\"oops\")",
+    "eng": "Catch the error so the program prints oops."
+   },
+   "code": {
+    "source": "try:\n    int(\"x\")\n___ ValueError:\n    print(\"oops\")",
+    "answer": "except",
+    "accept": [
+     "except"
+    ],
+    "wrong": [
+     "catch",
+     "rescue",
+     "error"
+    ],
+    "output": "oops"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 8: Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "py-fill-raise",
+   "kind": "fill",
+   "skill": "errors",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def check(age):\n    if age < 0:\n        raise ValueError(\"bad age\")\ntry:\n    check(-1)\nexcept ValueError as e:\n    print(e)",
+    "eng": "Signal an error when the age is negative."
+   },
+   "code": {
+    "source": "def check(age):\n    if age < 0:\n        ___ ValueError(\"bad age\")\ntry:\n    check(-1)\nexcept ValueError as e:\n    print(e)",
+    "answer": "raise",
+    "accept": [
+     "raise"
+    ],
+    "wrong": [
+     "throw",
+     "error",
+     "panic"
+    ],
+    "output": "bad age"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 8: Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": -0.3
+  },
+  {
+   "id": "py-order-safe-int",
+   "kind": "order",
+   "skill": "errors",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "text = \"seven\"\ntry:\n    n = int(text)\nexcept ValueError:\n    n = 0\nprint(n)",
+    "eng": "Turn text into a number, or use 0 when it isn't one, then print it."
+   },
+   "code": {
+    "lines": [
+     "text = \"seven\"",
+     "try:",
+     "    n = int(text)",
+     "except ValueError:",
+     "    n = 0",
+     "print(n)"
+    ],
+    "output": "0",
+    "alt": []
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 8: Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.2
+  },
+  {
+   "id": "py-bug-bare-name",
+   "kind": "bug",
+   "skill": "errors",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "try:\n    {\"a\": 1}[\"b\"]\nexcept KeyError:\n    print(\"missing\")",
+    "eng": "This should print missing."
+   },
+   "code": {
+    "lines": [
+     "try:",
+     "    {\"a\": 1}[\"b\"]",
+     "except IndexError:",
+     "    print(\"missing\")"
+    ],
+    "bug": 3,
+    "fix": "except KeyError:",
+    "why": "Looking up a missing dictionary key raises KeyError, not IndexError, so this except never matches.",
+    "expect": "missing",
+    "actual": ""
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 8: Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "py-bug-finally-indent",
+   "kind": "bug",
+   "skill": "errors",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "try:\n    print(4 // 2)\nfinally:\n    print(\"end\")",
+    "eng": "This should print 2 then end."
+   },
+   "code": {
+    "lines": [
+     "try:",
+     "print(4 // 2)",
+     "finally:",
+     "    print(\"end\")"
+    ],
+    "bug": 2,
+    "fix": "    print(4 // 2)",
+    "why": "Code inside try must be indented under it.",
+    "expect": "2\nend",
+    "actual": ""
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 8: Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.4
+  },
+  {
+   "id": "py-write-safe-div",
+   "kind": "write",
+   "skill": "errors",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def safe_div(a, b):\n    try:\n        return a / b\n    except ZeroDivisionError:\n        return None",
+    "eng": "Write safe_div(a, b) that returns a / b, or None if b is zero (use try/except)."
+   },
+   "code": {
+    "solution": "def safe_div(a, b):\n    try:\n        return a / b\n    except ZeroDivisionError:\n        return None",
+    "tests": "assert safe_div(6, 3) == 2\nassert safe_div(1, 0) is None",
+    "starter": "",
+    "accept": [
+     "def safe_div(a, b):\n    try:\n        return a / b\n    except ZeroDivisionError:\n        return None"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 8: Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.6
+  },
+  {
+   "id": "py-write-parse",
+   "kind": "write",
+   "skill": "errors",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def parse_ints(items):\n    out = []\n    for s in items:\n        try:\n            out.append(int(s))\n        except ValueError:\n            pass\n    return out",
+    "eng": "Write parse_ints(items) that converts each string to int, skipping the ones that aren't numbers."
+   },
+   "code": {
+    "solution": "def parse_ints(items):\n    out = []\n    for s in items:\n        try:\n            out.append(int(s))\n        except ValueError:\n            pass\n    return out",
+    "tests": "assert parse_ints([\"1\", \"x\", \"3\"]) == [1, 3]\nassert parse_ints([]) == []",
+    "starter": "",
+    "accept": [
+     "def parse_ints(items):\n    out = []\n    for s in items:\n        try:\n            out.append(int(s))\n        except ValueError:\n            pass\n    return out"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 8: Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.6
+  },
+  {
+   "id": "py-write-require",
+   "kind": "write",
+   "skill": "errors",
+   "cefr": "B1",
+   "cefrEstimated": true,
+   "text": {
+    "python": "def require_positive(n):\n    if n <= 0:\n        raise ValueError(\"must be positive\")\n    return n",
+    "eng": "Write require_positive(n) that returns n, or raises ValueError if n is 0 or less."
+   },
+   "code": {
+    "solution": "def require_positive(n):\n    if n <= 0:\n        raise ValueError(\"must be positive\")\n    return n",
+    "tests": "assert require_positive(3) == 3\ntry:\n    require_positive(0)\n    raise AssertionError(\"no error raised\")\nexcept ValueError:\n    pass",
+    "starter": "",
+    "accept": [
+     "def require_positive(n):\n    if n <= 0:\n        raise ValueError(\"must be positive\")\n    return n"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 8: Errors and exceptions",
+      "url": "https://docs.python.org/3/tutorial/errors.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.6
+  },
+  {
+   "id": "py-class-attr",
+   "kind": "predict",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "class Dog:\n    def __init__(self, name):\n        self.name = name\nd = Dog(\"Rex\")\nprint(d.name)",
+    "eng": "__init__ runs when the object is made and stores name on it."
+   },
+   "code": {
+    "source": "class Dog:\n    def __init__(self, name):\n        self.name = name\nd = Dog(\"Rex\")\nprint(d.name)",
+    "output": "Rex",
+    "wrong": [
+     "name",
+     "Dog",
+     "self.name"
+    ],
+    "explain": "__init__ runs when the object is made and stores name on it."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 9: Classes",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "py-class-method",
+   "kind": "predict",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "class Counter:\n    def __init__(self):\n        self.n = 0\n    def tick(self):\n        self.n += 1\nc = Counter()\nc.tick()\nc.tick()\nprint(c.n)",
+    "eng": "Methods get the object as self, so self.n is this counter's value."
+   },
+   "code": {
+    "source": "class Counter:\n    def __init__(self):\n        self.n = 0\n    def tick(self):\n        self.n += 1\nc = Counter()\nc.tick()\nc.tick()\nprint(c.n)",
+    "output": "2",
+    "wrong": [
+     "1",
+     "0",
+     "None"
+    ],
+    "explain": "Methods get the object as self, so self.n is this counter's value."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 9: Classes",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "py-class-separate",
+   "kind": "predict",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "class Box:\n    def __init__(self, v):\n        self.v = v\na = Box(1)\nb = Box(2)\nprint(a.v, b.v)",
+    "eng": "Each object has its own attributes."
+   },
+   "code": {
+    "source": "class Box:\n    def __init__(self, v):\n        self.v = v\na = Box(1)\nb = Box(2)\nprint(a.v, b.v)",
+    "output": "1 2",
+    "wrong": [
+     "2 2",
+     "1 1",
+     "2 1"
+    ],
+    "explain": "Each object has its own attributes."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 9: Classes",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "py-class-str",
+   "kind": "predict",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "class Point:\n    def __init__(self, x, y):\n        self.x, self.y = x, y\n    def __str__(self):\n        return f\"({self.x}, {self.y})\"\nprint(Point(1, 2))",
+    "eng": "print() uses __str__ to turn the object into text."
+   },
+   "code": {
+    "source": "class Point:\n    def __init__(self, x, y):\n        self.x, self.y = x, y\n    def __str__(self):\n        return f\"({self.x}, {self.y})\"\nprint(Point(1, 2))",
+    "output": "(1, 2)",
+    "wrong": [
+     "<Point object>",
+     "Point",
+     "(x, y)"
+    ],
+    "explain": "print() uses __str__ to turn the object into text."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 9: Classes",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "py-inherit",
+   "kind": "predict",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "class Animal:\n    def speak(self):\n        return \"...\"\nclass Cat(Animal):\n    pass\nprint(Cat().speak())",
+    "eng": "Cat has no speak of its own, so it uses Animal's."
+   },
+   "code": {
+    "source": "class Animal:\n    def speak(self):\n        return \"...\"\nclass Cat(Animal):\n    pass\nprint(Cat().speak())",
+    "output": "...",
+    "wrong": [
+     "meow",
+     "None",
+     "error"
+    ],
+    "explain": "Cat has no speak of its own, so it uses Animal's."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 9: Classes",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "py-override",
+   "kind": "predict",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "class Animal:\n    def speak(self):\n        return \"...\"\nclass Cat(Animal):\n    def speak(self):\n        return \"meow\"\nprint(Cat().speak())",
+    "eng": "A subclass method with the same name replaces the parent's."
+   },
+   "code": {
+    "source": "class Animal:\n    def speak(self):\n        return \"...\"\nclass Cat(Animal):\n    def speak(self):\n        return \"meow\"\nprint(Cat().speak())",
+    "output": "meow",
+    "wrong": [
+     "...",
+     "...meow",
+     "meow..."
+    ],
+    "explain": "A subclass method with the same name replaces the parent's."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 9: Classes",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "py-super",
+   "kind": "predict",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "class A:\n    def hello(self):\n        return \"hi\"\nclass B(A):\n    def hello(self):\n        return super().hello() + \"!!\"\nprint(B().hello())",
+    "eng": "super() calls the parent class's version of the method."
+   },
+   "code": {
+    "source": "class A:\n    def hello(self):\n        return \"hi\"\nclass B(A):\n    def hello(self):\n        return super().hello() + \"!!\"\nprint(B().hello())",
+    "output": "hi!!",
+    "wrong": [
+     "hi!",
+     "hi",
+     "!"
+    ],
+    "explain": "super() calls the parent class's version of the method."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 9: Classes",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "py-isinstance",
+   "kind": "predict",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "class A: pass\nclass B(A): pass\nprint(isinstance(B(), A), isinstance(A(), B))",
+    "eng": "An object of a subclass is also an instance of the parent class."
+   },
+   "code": {
+    "source": "class A: pass\nclass B(A): pass\nprint(isinstance(B(), A), isinstance(A(), B))",
+    "output": "True False",
+    "wrong": [
+     "False True",
+     "False False"
+    ],
+    "explain": "An object of a subclass is also an instance of the parent class."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 9: Classes",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "py-class-variable",
+   "kind": "predict",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "class Item:\n    count = 0\n    def __init__(self):\n        Item.count += 1\nItem(); Item()\nprint(Item.count)",
+    "eng": "A class attribute is shared by every instance."
+   },
+   "code": {
+    "source": "class Item:\n    count = 0\n    def __init__(self):\n        Item.count += 1\nItem(); Item()\nprint(Item.count)",
+    "output": "2",
+    "wrong": [
+     "1",
+     "0",
+     "3"
+    ],
+    "explain": "A class attribute is shared by every instance."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 9: Classes",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "py-dataclass",
+   "kind": "predict",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "from dataclasses import dataclass\n@dataclass\nclass Point:\n    x: int\n    y: int\nprint(Point(1, 2))",
+    "eng": "@dataclass writes __init__ and a readable __repr__ for you."
+   },
+   "code": {
+    "source": "from dataclasses import dataclass\n@dataclass\nclass Point:\n    x: int\n    y: int\nprint(Point(1, 2))",
+    "output": "Point(x=1, y=2)",
+    "wrong": [
+     "Point(1, 2)",
+     "<Point object>",
+     "(1, 2)"
+    ],
+    "explain": "@dataclass writes __init__ and a readable __repr__ for you."
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "dataclasses module",
+      "url": "https://docs.python.org/3/library/dataclasses.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.0
+  },
+  {
+   "id": "py-fill-self",
+   "kind": "fill",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "class Square:\n    def __init__(self, side):\n        self.side = side\n    def perimeter(self):\n        return 4 * self.side\nprint(Square(5).perimeter())",
+    "eng": "Complete the method so it can reach the object's own data."
+   },
+   "code": {
+    "source": "class Square:\n    def __init__(self, side):\n        self.side = side\n    def perimeter(___):\n        return 4 * self.side\nprint(Square(5).perimeter())",
+    "answer": "self",
+    "accept": [
+     "self"
+    ],
+    "wrong": [
+     "this",
+     "me",
+     "obj"
+    ],
+    "output": "20"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 9: Classes",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.7
+  },
+  {
+   "id": "py-fill-init",
+   "kind": "fill",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "class Cup:\n    def __init__(self, ml):\n        self.ml = ml\nprint(Cup(3).ml)",
+    "eng": "Name the method that sets up a new object."
+   },
+   "code": {
+    "source": "class Cup:\n    def ___(self, ml):\n        self.ml = ml\nprint(Cup(3).ml)",
+    "answer": "__init__",
+    "accept": [
+     "__init__"
+    ],
+    "wrong": [
+     "init",
+     "constructor",
+     "__new_object__"
+    ],
+    "output": "3"
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 9: Classes",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 0.7
+  },
+  {
+   "id": "py-order-class",
+   "kind": "order",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "class Greeter:\n    def __init__(self, name):\n        self.name = name\n    def greet(self):\n        return f\"Hello, {self.name}\"\ng = Greeter(\"Ada\")\nprint(g.greet())",
+    "eng": "Define a Greeter with a greet method, make one, and print the greeting."
+   },
+   "code": {
+    "lines": [
+     "class Greeter:",
+     "    def __init__(self, name):",
+     "        self.name = name",
+     "    def greet(self):",
+     "        return f\"Hello, {self.name}\"",
+     "g = Greeter(\"Ada\")",
+     "print(g.greet())"
+    ],
+    "output": "Hello, Ada",
+    "alt": []
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 9: Classes",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.2
+  },
+  {
+   "id": "py-bug-missing-self",
+   "kind": "bug",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "class Stack:\n    def __init__(self):\n        self.items = [1, 2, 3]\n    def size(self):\n        return len(self.items)\nprint(Stack().size())",
+    "eng": "This should print 3."
+   },
+   "code": {
+    "lines": [
+     "class Stack:",
+     "    def __init__(self):",
+     "        self.items = [1, 2, 3]",
+     "    def size():",
+     "        return len(self.items)",
+     "print(Stack().size())"
+    ],
+    "bug": 4,
+    "fix": "    def size(self):",
+    "why": "Methods must take self as their first parameter; otherwise calling one on an object fails.",
+    "expect": "3",
+    "actual": ""
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 9: Classes",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.4
+  },
+  {
+   "id": "py-bug-local-not-attr",
+   "kind": "bug",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "class Account:\n    def __init__(self, start):\n        self.balance = start\nprint(Account(10).balance)",
+    "eng": "This should print 10."
+   },
+   "code": {
+    "lines": [
+     "class Account:",
+     "    def __init__(self, start):",
+     "        balance = start",
+     "print(Account(10).balance)"
+    ],
+    "bug": 3,
+    "fix": "        self.balance = start",
+    "why": "Without self., balance is a local variable that disappears when __init__ ends.",
+    "expect": "10",
+    "actual": ""
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 9: Classes",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.4
+  },
+  {
+   "id": "py-write-rect",
+   "kind": "write",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "class Rect:\n    def __init__(self, width, height):\n        self.width = width\n        self.height = height\n    def area(self):\n        return self.width * self.height",
+    "eng": "Write a class Rect with width and height and a method area() returning width * height."
+   },
+   "code": {
+    "solution": "class Rect:\n    def __init__(self, width, height):\n        self.width = width\n        self.height = height\n    def area(self):\n        return self.width * self.height",
+    "tests": "assert Rect(3, 4).area() == 12\nassert Rect(0, 5).area() == 0",
+    "starter": "",
+    "accept": [
+     "class Rect:\n    def __init__(self, width, height):\n        self.width = width\n        self.height = height\n    def area(self):\n        return self.width * self.height"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 9: Classes",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.6
+  },
+  {
+   "id": "py-write-stack",
+   "kind": "write",
+   "skill": "classes",
+   "cefr": "B2",
+   "cefrEstimated": true,
+   "text": {
+    "python": "class Stack:\n    def __init__(self):\n        self.items = []\n    def push(self, x):\n        self.items.append(x)\n    def pop(self):\n        return self.items.pop()\n    def is_empty(self):\n        return not self.items",
+    "eng": "Write a class Stack with push(x), pop() (returns the last pushed item) and is_empty()."
+   },
+   "code": {
+    "solution": "class Stack:\n    def __init__(self):\n        self.items = []\n    def push(self, x):\n        self.items.append(x)\n    def pop(self):\n        return self.items.pop()\n    def is_empty(self):\n        return not self.items",
+    "tests": "s = Stack()\nassert s.is_empty()\ns.push(1); s.push(2)\nassert s.pop() == 2\nassert not s.is_empty()",
+    "starter": "",
+    "accept": [
+     "class Stack:\n    def __init__(self):\n        self.items = []\n    def push(self, x):\n        self.items.append(x)\n    def pop(self):\n        return self.items.pop()\n    def is_empty(self):\n        return not self.items"
+    ]
+   },
+   "source": {
+    "id": "python-docs",
+    "refs": [
+     {
+      "entry": "Tutorial 9: Classes",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+     }
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "author": "language-study contributors",
+   "reviewStatus": "draft",
+   "verified": "executed",
+   "version": 1,
+   "difficulty": 1.6
+  }
+ ]
+}

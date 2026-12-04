@@ -1,0 +1,164 @@
+@skill conditions | Decisions and equality | A1
+@ref mdn | if...else | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else
+
+=== predict js-if
+explain: 7 > 5 is true, so the block runs.
+wrong: small | (nothing) | true
+---
+const x = 7;
+if (x > 5) {
+  console.log("big");
+}
+
+=== predict js-if-else
+explain: 3 > 5 is false, so else runs.
+wrong: big | big\nsmall | false
+---
+const x = 3;
+if (x > 5) {
+  console.log("big");
+} else {
+  console.log("small");
+}
+
+=== predict js-else-if
+explain: Only the first true branch runs.
+wrong: B | A\nB | C
+---
+const n = 15;
+if (n >= 10) console.log("A");
+else if (n >= 5) console.log("B");
+else console.log("C");
+
+=== predict js-strict-equal
+explain: === compares value AND type, so a number never equals a string.
+wrong: true | "5" | 5
+ref: mdn | Strict equality (===) | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality
+---
+console.log(5 === "5");
+
+=== predict js-loose-equal
+explain: == converts types first, so "5" becomes 5. Prefer ===.
+wrong: false | "5" | error
+ref: mdn | Equality (==) | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Equality
+---
+console.log(5 == "5");
+
+=== predict js-and-or
+explain: && needs both sides true; || needs one.
+wrong: true true | false false | true false
+---
+console.log(true && false, true || false);
+
+=== predict js-not
+explain: ! flips true and false.
+wrong: true | -1 | undefined
+---
+console.log(!true);
+
+=== predict js-falsy
+explain: "" is falsy, like 0, null, undefined and NaN.
+wrong: full | (nothing) | false
+ref: mdn | Falsy | https://developer.mozilla.org/en-US/docs/Glossary/Falsy
+---
+const name = "";
+if (name) console.log("full");
+else console.log("empty");
+
+=== predict js-ternary
+explain: condition ? a : b picks a when the condition is true.
+wrong: even | 7 | true
+ref: mdn | Conditional (ternary) operator | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_operator
+---
+const n = 7;
+console.log(n % 2 === 0 ? "even" : "odd");
+
+=== predict js-switch
+explain: switch jumps to the matching case; break stops it falling into the next one.
+wrong: one\ntwo | other | two
+ref: mdn | switch | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch
+---
+const n = 2;
+switch (n) {
+  case 1: console.log("one"); break;
+  case 2: console.log("two"); break;
+  default: console.log("other");
+}
+
+=== predict js-nan
+explain: NaN is the only value that is not equal to itself.
+wrong: true | NaN | error
+---
+console.log(NaN === NaN);
+
+=== fill js-fill-strict
+task: Compare value and type, so this prints false.
+answer: ===
+wrong: == | = | =>
+expect: false
+---
+console.log(1 ___ "1");
+
+=== fill js-fill-else
+task: Complete the branch that runs when the test fails.
+answer: else
+wrong: otherwise | elif | default
+expect: cold
+---
+const temp = 5;
+if (temp > 20) {
+  console.log("warm");
+} ___ {
+  console.log("cold");
+}
+
+=== order js-order-grade
+task: Print pass when the score is 50 or more, otherwise fail. (Score is 72.)
+expect: pass
+---
+const score = 72;
+if (score >= 50) {
+  console.log("pass");
+} else {
+  console.log("fail");
+}
+
+=== bug js-bug-assign-in-if
+task: n is 3, so this should print not five.
+expect: not five
+bug: 2
+fix: if (n === 5) {
+why: n = 5 assigns 5 to n (which is truthy) instead of comparing; compare with ===.
+---
+let n = 3;
+if (n = 5) {
+  console.log("five");
+} else {
+  console.log("not five");
+}
+
+=== bug js-bug-switch-break
+task: This should print one.
+expect: one
+bug: 3
+fix:   case 1: console.log("one"); break;
+why: Without break, switch falls through into the next case.
+---
+const n = 1;
+switch (n) {
+  case 1: console.log("one");
+  case 2: console.log("two"); break;
+}
+
+=== write js-write-sign
+task: Write sign(n) that returns "positive", "negative" or "zero".
+---
+function sign(n) {
+  if (n > 0) return "positive";
+  if (n < 0) return "negative";
+  return "zero";
+}
+--- tests
+if (sign(5) !== "positive") throw new Error("sign(5)");
+if (sign(-2) !== "negative") throw new Error("sign(-2)");
+if (sign(0) !== "zero") throw new Error("sign(0)");

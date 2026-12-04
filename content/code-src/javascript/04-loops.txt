@@ -1,0 +1,169 @@
+@skill loops | Loops | A2
+@ref mdn | Loops and iteration | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
+
+=== predict js-for
+explain: The loop runs while i < 3: 0, 1, 2.
+wrong: 1\n2\n3 | 0\n1\n2\n3 | 0 1 2
+---
+for (let i = 0; i < 3; i++) {
+  console.log(i);
+}
+
+=== predict js-for-of
+explain: for...of gives each value of the array.
+wrong: 0\n1 | ["a", "b"] | a b
+---
+for (const x of ["a", "b"]) {
+  console.log(x);
+}
+
+=== predict js-for-in-array
+explain: for...in gives the KEYS (indexes, as strings), not the values.
+wrong: a\nb | 1\n2 | a b
+ref: mdn | for...in | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in
+---
+for (const k in ["a", "b"]) {
+  console.log(k);
+}
+
+=== predict js-sum-loop
+explain: The loop adds 1 + 2 + 3 + 4.
+wrong: 4 | 6 | 15
+---
+let total = 0;
+for (let n = 1; n <= 4; n++) total += n;
+console.log(total);
+
+=== predict js-while
+explain: It counts down 3, 2, 1 and stops at 0.
+wrong: 3\n2\n1\n0 | 2\n1\n0 | 3
+---
+let n = 3;
+while (n > 0) {
+  console.log(n);
+  n--;
+}
+
+=== predict js-break
+explain: break leaves the loop at once.
+wrong: 0\n1\n2\n3 | 3 | 0\n1\n2\n3\n4
+---
+for (let i = 0; i < 5; i++) {
+  if (i === 3) break;
+  console.log(i);
+}
+
+=== predict js-continue
+explain: continue skips to the next round.
+wrong: 1 | 0\n1\n2 | 0
+---
+for (let i = 0; i < 3; i++) {
+  if (i === 1) continue;
+  console.log(i);
+}
+
+=== predict js-do-while
+explain: do...while runs the body once before checking.
+wrong: (nothing) | 10\n11 | 11
+ref: mdn | do...while | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/do...while
+---
+let n = 10;
+do {
+  console.log(n);
+  n++;
+} while (n < 5);
+
+=== predict js-nested
+explain: The inner loop runs fully for each outer round: 2 × 3.
+wrong: 5 | 2 | 3
+---
+let count = 0;
+for (let a = 0; a < 2; a++)
+  for (let b = 0; b < 3; b++) count++;
+console.log(count);
+
+=== predict js-entries
+explain: entries() gives [index, value] pairs.
+wrong: a\nb | 1 a\n2 b | [0, 'a']
+---
+for (const [i, v] of ["a", "b"].entries()) {
+  console.log(i, v);
+}
+
+=== fill js-fill-of
+task: Loop over the values of the array.
+answer: of
+wrong: in | from | each
+expect: 3\n4
+---
+for (const n ___ [3, 4]) {
+  console.log(n);
+}
+
+=== fill js-fill-break
+task: Stop at the first negative number, so only 4 and 2 print.
+answer: break
+wrong: stop | exit | return false
+expect: 4\n2
+---
+for (const n of [4, 2, -1, 7]) {
+  if (n < 0) ___;
+  console.log(n);
+}
+
+=== order js-order-countdown
+task: Count down from 3 to 1, then print go.
+expect: 3\n2\n1\ngo
+---
+let n = 3;
+while (n > 0) {
+  console.log(n);
+  n--;
+}
+console.log("go");
+
+=== bug js-bug-off-by-one
+task: This should print 1 to 5.
+expect: 1\n2\n3\n4\n5
+bug: 1
+fix: for (let i = 1; i <= 5; i++) {
+why: i < 5 stops at 4; use <= 5 to include 5.
+---
+for (let i = 1; i < 5; i++) {
+  console.log(i);
+}
+
+=== bug js-bug-for-in
+task: This should print 30 (10 + 20).
+expect: 30
+bug: 2
+fix: for (const n of nums) total += n;
+why: for...in gives the indexes as strings ("0", "1"), so total becomes the text "001"; for...of gives the values.
+---
+const nums = [10, 20]; let total = 0;
+for (const n in nums) total += n;
+console.log(total);
+
+=== write js-write-factorial
+task: Write factorial(n) that returns 1 × 2 × … × n using a loop (factorial(0) is 1).
+---
+function factorial(n) {
+  let result = 1;
+  for (let i = 2; i <= n; i++) result *= i;
+  return result;
+}
+--- tests
+if (factorial(0) !== 1) throw new Error("factorial(0) should be 1");
+if (factorial(5) !== 120) throw new Error("factorial(5) should be 120");
+
+=== write js-write-count-vowels
+task: Write countVowels(s) that returns how many of a, e, i, o, u are in s (lower case).
+---
+function countVowels(s) {
+  let n = 0;
+  for (const ch of s) if ("aeiou".includes(ch)) n++;
+  return n;
+}
+--- tests
+if (countVowels("banana") !== 3) throw new Error("banana has 3");
+if (countVowels("rhythm") !== 0) throw new Error("rhythm has 0");
