@@ -405,7 +405,11 @@ def cmd_courses(args):
 
 def cmd_enroll(args):
     me = request("/me")
-    goal = args.goal or ask(f"goal {me['options']['goals']} [conversation] > ", "conversation")
+    goal = args.goal
+    while goal not in me["options"]["goals"]:
+        if goal:
+            print(dim(f"   pick one of: {', '.join(me['options']['goals'])}"))
+        goal = ask(f"goal {me['options']['goals']} [conversation] > ", "conversation")
     minutes = args.minutes or int(ask("daily minutes [10] > ", "10"))
     interests = args.interests.split(",") if args.interests else [t for t in (ask(f"topics, comma separated {me['options']['topics']} > ", "") or "").split(",") if t]
     request("/me/courses", {"courseId": args.course, "goal": goal, "dailyMinutes": minutes, "interests": [t.strip() for t in interests]})
